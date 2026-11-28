@@ -1,0 +1,363 @@
+{
+ "date": "2026-11-29",
+ "seen": [
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "KDDIスマートドローン・大林組",
+   "url": "https://prtimes.jp/main/html/rd/p/000000046.000171663.html"
+  },
+  {
+   "term": "無人化施工",
+   "theme": "建設DX・AX",
+   "source": "KDDIスマートドローン・大林組",
+   "url": "https://prtimes.jp/main/html/rd/p/000000046.000171663.html"
+  },
+  {
+   "term": "ドローン監視",
+   "theme": "建設DX・AX",
+   "source": "KDDIスマートドローン・大林組",
+   "url": "https://prtimes.jp/main/html/rd/p/000000046.000171663.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "Mulk International",
+   "url": "https://observerdubai.com/mulk-international-unveils-next-generation-robotic-construction-factory-powered-by-uniqube-os/"
+  },
+  {
+   "term": "オフサイト建築",
+   "theme": "建設DX・AX",
+   "source": "Mulk International",
+   "url": "https://observerdubai.com/mulk-international-unveils-next-generation-robotic-construction-factory-powered-by-uniqube-os/"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "ノブシテック",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html"
+  },
+  {
+   "term": "検針",
+   "theme": "不動産・ビル管理DX",
+   "source": "ノブシテック",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html"
+  },
+  {
+   "term": "浸水想定データ",
+   "theme": "不動産・ビル管理DX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00092.html"
+  },
+  {
+   "term": "不動産オープンデータ",
+   "theme": "不動産・ビル管理DX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00092.html"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "Ring Verity",
+   "url": "https://propertyindustryeye.com/ai-answers-out-of-hours-repairs-and-fly-tip-reports"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "アンドパッド",
+   "url": "https://andpad.jp/news/20261124"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "アンドパッド",
+   "url": "https://andpad.jp/news/20261124"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "ブラニュー",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/26/news056.html"
+  },
+  {
+   "term": "入退去点検",
+   "theme": "不動産・ビル管理DX",
+   "source": "PropX",
+   "url": "https://www.landlordtoday.co.uk/breaking-news/2026/11/new-inventory-and-inspection-platform-launched/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000046.000171663.html",
+   "title": "大林組の能登復旧工事で無人建機とドローンの常時監視を実証",
+   "source": "KDDIスマートドローン",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工",
+    "ドローン監視",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2026年8月に輪島市の道路復旧現場で、2台のドローンによる常時監視とAIの立ち入り検知、物資輸送を実証した。検知精度や費用は示されていない。"
+  },
+  {
+   "url": "https://www.obayashi.co.jp/thinking/detail/project90.html",
+   "title": "能登半島・国道249号の災害復旧で使う先端技術",
+   "source": "大林組",
+   "published": "2025-03-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "輪島市の国道249号の啓開作業で、建機に後付けする遠隔操縦装置を使い、約1キロ離れた操縦室から無人化施工を行ったことを紹介する。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001085.html",
+   "title": "i-Construction 2.0の策定",
+   "source": "国土交通省",
+   "published": "2024-04-16",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2040年度までに建設現場の省人化を少なくとも3割、生産性を1.5倍にする目標を掲げ、施工、データ連携、施工管理の自動化を柱とした。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html",
+   "title": "ビルメンテナンス会社向けAIサービス「ビルメンNEXT」提供開始",
+   "source": "ノブシテック",
+   "published": "2026-11-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "検針",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "外部のAIを社内の情報につなぐ支援と、作業管理・検針のアプリを提供する。作業報告アプリは開発中で、導入社数は示されていない。"
+  },
+  {
+   "url": "https://www.j-bma.or.jp/data/115554",
+   "title": "ビルメンテナンス業界の第56回実態調査結果",
+   "source": "全国ビルメンテナンス協会",
+   "published": "2026-04-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "経営上の悩みは「現場従業員が集まりにくい」が88.5%で13年連続の1位。若返りの難しさは74.1%。回答は1060事業所。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00092.html",
+   "title": "不動産情報ライブラリに内水の浸水想定区域を追加",
+   "source": "国土交通省",
+   "published": "2026-11-25",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "浸水想定データ",
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "雨水出水（内水）浸水想定区域を地図とAPIで提供開始し、住所検索などの機能も改修した。対象市町村数は発表ページに示されていない。"
+  },
+  {
+   "url": "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt032/",
+   "title": "内水の浸水想定区域APIの説明",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "浸水想定データ",
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "地図タイルを指定し、市町村名や浸水深の区分をGeoJSONなどで取得する。一部の区域は分割のため原典と形が一致しない場合がある。"
+  },
+  {
+   "url": "https://www.reinfolib.mlit.go.jp/help/apiManual/",
+   "title": "不動産情報ライブラリのAPI操作説明",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "APIの一覧と利用方法を案内する。利用には申請が必要で、審査と承認を経てAPIキーが発行される。"
+  },
+  {
+   "url": "https://www.reinfolib.mlit.go.jp/help/termsOfUse/",
+   "title": "不動産情報ライブラリの利用規約",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "全地域を網羅しない情報があり、重要事項説明や建築確認などの手続への利用は保証せず、参考情報としての利用を想定する。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/totikensangyo16_hh_000205.html",
+   "title": "重要事項説明に水害ハザードマップを追加",
+   "source": "国土交通省",
+   "published": "2020-07-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "浸水想定データ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2020年8月28日の施行で、水害ハザードマップ上の物件所在地を重要事項説明の対象に追加した。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/totikensangyo/const/sosei_const_fr3_000074.html",
+   "title": "水害リスク情報の重要事項説明の解説",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "浸水想定データ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "洪水、雨水出水、高潮のハザードマップの最新版で物件の位置を示し、区域外でも水害リスクがないと誤認させない配慮を求める。"
+  },
+  {
+   "url": "https://observerdubai.com/mulk-international-unveils-next-generation-robotic-construction-factory-powered-by-uniqube-os/",
+   "title": "Mulk、ロボットを使う建築工場を公表",
+   "source": "Mulk International",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "オフサイト建築",
+    "BIM"
+   ],
+   "region": "中東",
+   "used": "主な話題",
+   "summary": "図面やBIMを製造指示に変えるソフトと、軽量鉄骨やプレキャストの自動化生産を掲げた。生産能力の数字は予測。"
+  },
+  {
+   "url": "https://mid-east.info/mulk-internationals-uniqube-pioneers-new-approach-to-industrial-construction-with-advanced-cold-formed-steel-technology/",
+   "title": "UNIQUBE、軽量鉄骨を使う工業化建築の取り組み",
+   "source": "Mulk International",
+   "published": "2026-11-19",
+   "theme": "建設DX・AX",
+   "terms": [
+    "オフサイト建築"
+   ],
+   "region": "中東",
+   "used": "主な話題",
+   "summary": "実証用工場の建屋は完成し、ロボット設備の据え付けと試運転は今後60日で行う予定、ソフトは開発中と説明した。"
+  },
+  {
+   "url": "https://propertyindustryeye.com/ai-answers-out-of-hours-repairs-and-fly-tip-reports",
+   "title": "時間外の修繕と不法投棄の通報をAIが受付",
+   "source": "Ring Verity",
+   "published": "2026-11-26",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "短信",
+   "summary": "住宅協会や自治体向けに、電話をAIが受けて緊急度に応じて当番へ引き継ぐサービスを開始した。精度や導入先は示されていない。"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/awaabs-law-guidance-for-social-landlords/awaabs-law-guidance-for-social-landlords-timeframes-for-repairs-in-the-social-rented-sector",
+   "title": "アワーブ法の修繕期限の指針",
+   "source": "英国政府",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "短信",
+   "summary": "イングランドの社会住宅の貸し手に、緊急の危険は24時間以内の調査と安全対策を求める。"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords/awaabs-law-phase-2-guidance-for-social-landlords",
+   "title": "アワーブ法の第2段階の指針",
+   "source": "英国政府",
+   "published": "2026-07-31",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "短信",
+   "summary": "2026年11月30日から、寒さ、暑さ、転倒、構造の崩壊、火災、電気、衛生の危険に対象が広がる。"
+  },
+  {
+   "url": "https://andpad.jp/news/20261124",
+   "title": "アンドパッド、住宅会社向け「住宅経営AI」を提供開始",
+   "source": "アンドパッド",
+   "published": "2026-11-24",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "原価管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "住宅建築の業務データを統合し、予実のずれや粗利低下の検知、数量拾いなどの特化型AIと伴走支援を提供する。価格や効果の実績は示されていない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/26/news056.html",
+   "title": "ブラニュー、CAREECON Plusに工事台帳機能",
+   "source": "ブラニュー",
+   "published": "2026-10-16",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "出面表から労務費を集計し、請求書などをAI-OCRで読み取って、計画、出来高、実績原価を比較する。価格や読み取り精度は示されていない。"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-11-17-inform-launches-spatial-ai-built-to-change-how-properties-are-inspected-valued-and-insured",
+   "title": "動画から建物の3D記録を作る物件調査AI",
+   "source": "Inform",
+   "published": "2026-11-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "入退去点検"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "物件の動画から部屋や寸法を3Dで再構成し、各データに根拠の画像を結び付けるサービスを発表した。精度の数値と価格は示されていない。"
+  },
+  {
+   "url": "https://www.landlordtoday.co.uk/breaking-news/2026/11/new-inventory-and-inspection-platform-launched/",
+   "title": "賃貸物件の点検・インベントリ作成サービス",
+   "source": "PropX",
+   "published": "2026-11-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "入退去点検",
+    "賃貸管理"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "室内写真からAIが物品と状態を提案し、担当者が確認して入退去時の状態を比較する。代理店向けは月27ポンドから。"
+  }
+ ]
+}
