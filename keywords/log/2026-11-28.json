@@ -1,0 +1,65 @@
+{
+ "date": "2026-11-28",
+ "seen": [
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "西松建設・EdgeLab",
+   "url": "https://prtimes.jp/main/html/rd/p/000000021.000159943.html"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "西松建設・EdgeLab",
+   "url": "https://prtimes.jp/main/html/rd/p/000000021.000159943.html"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "コンクルー",
+   "url": "https://www.zaikei.co.jp/releases/3737011/"
+  },
+  {
+   "term": "BIM図面審査",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/jutakukentiku/build/content/001989777.pdf"
+  },
+  {
+   "term": "内訳を示す見積",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/273678.pdf"
+  },
+  {
+   "term": "資材単価・仕入れ見積",
+   "theme": "建設DX・AX",
+   "source": "ブラニュー",
+   "url": "https://prtimes.jp/main/html/rd/p/000000099.000031431.html"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001367.html"
+  },
+  {
+   "term": "月極駐車場の管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "GMO ReTech",
+   "url": "https://gmoretech.com/news20261126/"
+  },
+  {
+   "term": "既存建物の活用",
+   "theme": "不動産・ビル管理DX",
+   "source": "gooddaysホールディングス・三菱地所",
+   "url": "https://prtimes.jp/main/html/rd/p/000000143.000046420.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "DeNA",
+   "url": "https://dena.com/jp/news/5481/"
+  }
+ ]
+}

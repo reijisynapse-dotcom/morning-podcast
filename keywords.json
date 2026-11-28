@@ -1,0 +1,180 @@
+{
+ "updated": "2026-11-28",
+ "themes": [
+  "建設DX・AX",
+  "不動産・ビル管理DX",
+  "AIエージェントの業務活用",
+  "データ基盤・オントロジー",
+  "AI駆動のプロジェクト管理・要件定義"
+ ],
+ "notes": [],
+ "proposals": [],
+ "keywords": [
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active"
+  },
+  {
+   "term": "PM/BM",
+   "theme": "不動産・ビル管理DX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "プロジェクト管理",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "要件定義",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "kind": "base",
+   "added": "2026-11-28",
+   "last_seen": null,
+   "status": "active"
+  },
+  {
+   "term": "内訳を示す見積",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active",
+   "initial": true
+  },
+  {
+   "term": "BIM図面審査",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active",
+   "initial": true
+  },
+  {
+   "term": "資材単価・仕入れ見積",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active",
+   "initial": true
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active",
+   "initial": true
+  },
+  {
+   "term": "既存建物の活用",
+   "theme": "不動産・ビル管理DX",
+   "kind": "added",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active",
+   "initial": true
+  },
+  {
+   "term": "月極駐車場の管理",
+   "theme": "不動産・ビル管理DX",
+   "kind": "added",
+   "added": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "status": "active",
+   "initial": true
+  }
+ ]
+}
