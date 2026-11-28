@@ -1,7 +1,9 @@
 """episodes/*.json から docs/ (音声・RSS・一覧ページ) を作る。
 使い方: pip install pyopenjtalk-plus soundfile numpy pillow  (ffmpeg が必要) → python3 tools/publish.py
-既にある MP3 は作り直さない。作り直すときは docs/audio/<日付>.mp3 を消す。"""
+既にある MP3 は作り直さない。作り直すときは docs/audio/<日付>.mp3 を消す。
+音声は最新の回から audio_keep_days 日分だけ配信する (GitHub Pages の容量上限対策)。古い回は参照記事だけ一覧に残す。"""
 import json, re, subprocess, tempfile, html
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,7 +38,7 @@ def synth(ep, out):
     with tempfile.TemporaryDirectory() as d:
         wav = Path(d) / "a.wav"; sf.write(wav, audio, sr)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav),
-            "-af", "loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", "44100", "-b:a", "64k",
+            "-af", "loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", "44100", "-b:a", "48k",
             "-metadata", "title=" + ep["title"], str(out)], check=True)
     ep["duration"] = round(t, 1)
 
@@ -62,10 +64,14 @@ def cover():
 
 def main():
     AUDIO.mkdir(parents=True, exist_ok=True); cover(); (DOCS / ".nojekyll").touch()
-    eps = []
-    for path in sorted((ROOT / "episodes").glob("*.json"), reverse=True):
+    eps, archived = [], []
+    paths = sorted((ROOT / "episodes").glob("*.json"), reverse=True)
+    oldest = date.fromisoformat(paths[0].stem[:10]) - timedelta(days=CFG["audio_keep_days"] - 1)
+    for path in paths:
         ep = json.loads(path.read_text()); ep["id"] = path.stem
         mp3 = AUDIO / f"{path.stem}.mp3"
+        if date.fromisoformat(path.stem[:10]) < oldest:
+            mp3.unlink(missing_ok=True); archived.append(ep); continue
         if not mp3.exists() or "duration" not in ep:
             synth(ep, mp3)
             path.write_text(json.dumps({k: v for k, v in ep.items() if k != "id"}, ensure_ascii=False, indent=1))
@@ -90,6 +96,7 @@ def main():
 """)
     blocks = "".join(f"""<section id="d{ep['id']}"><h2>{e(ep['title'])}</h2>
 <audio controls preload="none" src="audio/{ep['id']}.mp3"></audio>{notes_short(ep)}</section>""" for ep in eps)
+    blocks += "".join(f"""<section id="d{ep['id']}"><h2>{e(ep['title'])}</h2>{notes_short(ep)}</section>""" for ep in archived)
     (DOCS / "index.html").write_text(f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>{e(CFG['show_title'])}</title><style>
@@ -99,7 +106,8 @@ a{{overflow-wrap:anywhere}}small{{opacity:.75;display:block}}</style></head><bod
 <h1>{e(CFG['show_title'])}</h1><p>{e(CFG['description'])}</p>
 <p>ポッドキャストアプリに追加するURL:<br><a href="feed.xml">{BASE}feed.xml</a></p>
 {blocks}<small>{e(CFG['voice_credit'])}</small></body></html>""")
-    print("episodes:", len(eps))
+    for ep in eps: print(ep["id"], mmss(ep["duration"]), f"{ep['size']/1e6:.1f}MB")
+    print("episodes:", len(eps), "archived:", len(archived))
 
 def notes_short(ep):
     return "".join(f"<h3>{mmss(c['start'])} {e(c['title'])}</h3><ul>" +
