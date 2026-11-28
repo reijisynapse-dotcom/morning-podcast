@@ -61,5 +61,194 @@
    "source": "DeNA",
    "url": "https://dena.com/jp/news/5481/"
   }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000021.000159943.html",
+   "title": "西松建設とEdgeLab、取り組み開始の発表",
+   "source": "西松建設・EdgeLab",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "BIMに蓄積した現場所長の気づきをAIで整理し、現場をまたいで使う実証を始めると発表した。対象現場数、期間、効果の数値は公表されていない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/27/news081.html",
+   "title": "BIMに蓄積した所長の気付きをAIでノウハウ化",
+   "source": "BUILT",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "西松建設とEdgeLabの実証を伝える記事。BIMの記録を取り込み、若手がチャットから他の現場の知見を参照する流れを扱う。"
+  },
+  {
+   "url": "https://www.mhlw.go.jp/content/11801000/001765483.pdf",
+   "title": "建設業就業者の現状（国土交通省資料）",
+   "source": "国土交通省",
+   "published": "2026-11-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2025年の建設業就業者は55歳以上が36.6%、29歳以下が11.9%。技術の引き継ぎの背景となる年齢構成を示す。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/jutakukentiku/build/content/001989777.pdf",
+   "title": "建築BIMの取り組みとBIM図面審査",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM図面審査",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "建築確認でBIMから作った図面を使う審査が2026年4月に始まり、2029年春にはBIMデータを使う審査の導入が予定されている。"
+  },
+  {
+   "url": "https://aps.autodesk.com/ja/blog/xinshii-autodesk-forma-intasutorikurautonitsuite",
+   "title": "新しいAutodesk Formaの名称について",
+   "source": "Autodesk",
+   "published": "2026-03-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "建設向けのクラウド製品群がAutodesk Formaの名称に統合されたことを説明する。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3737011/",
+   "title": "コンクルー、図面積算を建設DX展で初公開",
+   "source": "コンクルー",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "図面からAIが数量を拾う機能を建設DX展で初公開すると発表した。開発中で、料金や精度の第三者検証は示されていない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000099.000031431.html",
+   "title": "ブラニュー、CAREECON Plusに「仕入れアシスト」",
+   "source": "ブラニュー",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "資材単価・仕入れ見積",
+    "見積"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "現場から複数の仕入れ先へ見積をまとめて依頼し、回答を比較表にする機能の提供を始めた。一部の機能は経営管理機能が必要。"
+  },
+  {
+   "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/273678.pdf",
+   "title": "改正建設業法の全面施行について（国土交通省通知、福岡県掲載）",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "内訳を示す見積"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2025年12月に全面施行された改正法を通知。材料費や労務費などの内訳を示す見積書の努力義務や、著しく低い見積の禁止を含む。"
+  },
+  {
+   "url": "https://nikkenren.com/sougou/notice/pdf/Materialspamph_quarter_202607.pdf",
+   "title": "建設資材高騰・労務費の上昇等の現状 2026年夏版",
+   "source": "日本建設業連合会",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "資材単価・仕入れ見積"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "建設資材の物価は2021年6月比で39%、直近2年で9%上昇した。建設物価調査会の推計に基づく。"
+  },
+  {
+   "url": "https://gmoretech.com/news20261126/",
+   "title": "GMO ReTech、入居者アプリと「いえらぶParking」の連携",
+   "source": "GMO ReTech",
+   "published": "2026-11-26",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "月極駐車場の管理",
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "入居者アプリから付帯駐車場と近隣の月極駐車場の空きを確認できる連携。両サービスを契約する管理会社が対象で、追加料金はない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000143.000046420.html",
+   "title": "gooddaysホールディングスと三菱地所が業務提携",
+   "source": "gooddaysホールディングス・三菱地所",
+   "published": "2026-11-27",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "既存建物の活用"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "既存建物の改修による価値向上と、商業施設運営へのIT・DX活用を検討する提携。施策、時期、数値目標は示されていない。"
+  },
+  {
+   "url": "https://dena.com/jp/news/5481/",
+   "title": "DeNA、「AI社員 by DeNA」を外部企業に提供",
+   "source": "DeNA",
+   "published": "2026-11-20",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "AIエージェントに専用アカウントと権限を持たせて業務を任せるサービス。操作記録、承認、利用量の上限などの運用設計を示した。"
+  },
+  {
+   "url": "https://jp.smartconstruction.com/news/kensetsudx",
+   "title": "EARTHBRAIN、第6回建設DX展への出展内容",
+   "source": "EARTHBRAIN",
+   "published": "2026-11-19",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "建設DX展で、AIエージェントによる3Dモデリング、写真から危険要因を見つける支援アプリ、工事書類を作るAIを紹介する。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001367.html",
+   "title": "建設分野のフィジカルAIコンソーシアム会員募集",
+   "source": "国土交通省",
+   "published": "2026-10-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "土木分野のフィジカルAIについて、データや開発基盤、安全、評価などの共通課題に産学官で取り組む会員を募集した。"
+  }
  ]
 }
