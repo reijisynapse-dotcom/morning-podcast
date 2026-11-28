@@ -8,7 +8,10 @@
 - 生成: `python3 tools/publish.py`（依存関係は同ファイルの冒頭を参照）
 - GitHub Pages の公開元: `main` ブランチの `/docs`
 
-## 音声のライセンス
+## 音声
 
-HTS Voice "Mei" © 2009-2013 Nagoya Institute of Technology, MMDAgent Project Team.
-[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) / http://www.mmdagent.jp/
+VOICEVOX:青山龍星
+
+- ソフトウェア利用規約: https://voicevox.hiroshiba.jp/term/
+- 音声モデル・音声ライブラリの規約: https://github.com/VOICEVOX/voicevox_vvm
+- 生成に使うファイルはリポジトリに含めず、`tools/setup_voice.sh` で取得する

@@ -38,7 +38,7 @@
 
 ## 読み上げやすい台本
 - 一文は60字程度まで。かっこ書き、記号、URLを本文に入れない。
-- 英字の社名や略語は読みを確認し、読み違えるものは `tools/readings.json` に追加する。
+- 英字の社名や略語、難しい固有名詞は `python3 tools/publish.py --yomi "文"` で読みを確認し、読み違えるものは `tools/readings.json` に追加する。
 - 同じ文末が続かないようにする。話題の切り替わりは言葉で示す。
 
 ## ファイル形式
@@ -49,6 +49,6 @@
 - `start` と `duration` は書かない（生成時に入る）。
 
 ## 生成と公開
-1. `tools/publish.py` 冒頭の依存関係を入れて `python3 tools/publish.py` を実行する。
+1. `sh tools/setup_voice.sh` の後に `python3 tools/publish.py` を実行する（長い回は生成に10分ほどかかるので、タイムアウトに注意する）。
 2. 表示される長さが10〜18分に収まることを確認する。外れたら台本を直し、該当MP3を消して再実行する。
 3. `episodes/`、`docs/`、`tools/readings.json` の変更をコミットして `main` に push する。force push はしない。

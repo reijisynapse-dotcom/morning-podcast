@@ -1,8 +1,9 @@
 """episodes/*.json から docs/ (音声・RSS・一覧ページ) を作る。
-使い方: pip install pyopenjtalk-plus soundfile numpy pillow  (ffmpeg が必要) → python3 tools/publish.py
+使い方: sh tools/setup_voice.sh  (音声の取得。ffmpeg が必要) → python3 tools/publish.py
+読みの確認: python3 tools/publish.py --yomi "確認したい文"
 既にある MP3 は作り直さない。作り直すときは docs/audio/<日付>.mp3 を消す。
 音声は最新の回から audio_keep_days 日分だけ配信する (GitHub Pages の容量上限対策)。古い回は参照記事だけ一覧に残す。"""
-import json, re, subprocess, tempfile, html
+import glob, io, json, os, re, subprocess, sys, tempfile, html
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -11,6 +12,7 @@ DOCS = ROOT / "docs"; AUDIO = DOCS / "audio"
 CFG = json.loads((ROOT / "tools/config.json").read_text())
 READINGS = json.loads((ROOT / "tools/readings.json").read_text())
 BASE = CFG["base_url"]
+_voice = None
 e = html.escape
 
 def mmss(s): return f"{int(s)//60}:{int(s)%60:02d}"
@@ -19,9 +21,24 @@ def speakable(s):
     for a, b in READINGS: s = s.replace(a, b)
     return s.replace("「", "、").replace("」", "、")
 
+def voice():
+    global _voice
+    if _voice is None:
+        from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
+        d = os.environ.get("VOICE_DIR") or str(Path.home() / ".cache/morning-podcast-voice")
+        ort = Onnxruntime.load_once(filename=glob.glob(d + "/ort/*/lib/libvoicevox_onnxruntime.so.*")[0])
+        _voice = Synthesizer(ort, OpenJtalk(d + "/dict/open_jtalk_dic_utf_8-1.11"))
+        with VoiceModelFile.open(d + "/" + CFG["voice"]["model"]) as m: _voice.load_voice_model(m)
+    return _voice
+
+def query(text):
+    q = voice().create_audio_query(speakable(text), CFG["voice"]["style_id"])
+    q.speed_scale = CFG["voice"]["speed"]
+    return q
+
 def synth(ep, out):
-    import numpy as np, soundfile as sf, pyopenjtalk
-    parts, t, sr = [], 0.0, 48000
+    import numpy as np, soundfile as sf
+    parts, t, sr = [], 0.0, 24000
     def silence(sec):
         nonlocal t
         parts.append(np.zeros(int(sr * sec))); t += sec
@@ -29,11 +46,12 @@ def synth(ep, out):
         ch["start"] = round(t, 2)
         for para in ch["script"]:
             for sent in re.findall(r"[^。]+。?", para):
-                x, sr = pyopenjtalk.tts(speakable(sent), speed=1.08)
-                parts.append(x / 32768.0); t += len(x) / sr
-                silence(0.28)
-            silence(0.35)
-        silence(0.9)
+                wav = voice().synthesis(query(sent), CFG["voice"]["style_id"])
+                x, sr = sf.read(io.BytesIO(wav))
+                parts.append(x); t += len(x) / sr
+                silence(0.2)
+            silence(0.4)
+        silence(0.8)
     audio = np.concatenate(parts); audio = audio / np.abs(audio).max() * 0.95
     with tempfile.TemporaryDirectory() as d:
         wav = Path(d) / "a.wav"; sf.write(wav, audio, sr)
@@ -63,6 +81,9 @@ def cover():
     im.save(out, quality=88)
 
 def main():
+    if sys.argv[1:2] == ["--yomi"]:
+        for p in query(sys.argv[2]).accent_phrases: print("".join(m.text for m in p.moras), end=" ")
+        print(); return
     AUDIO.mkdir(parents=True, exist_ok=True); cover(); (DOCS / ".nojekyll").touch()
     eps, archived = [], []
     paths = sorted((ROOT / "episodes").glob("*.json"), reverse=True)
