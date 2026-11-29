@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "themes": [
   "建設DX・AX",
   "不動産・ビル管理DX",
@@ -15,7 +15,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "status": "active"
   },
   {
@@ -31,7 +31,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": null,
+   "last_seen": "2026-11-29",
    "status": "active"
   },
   {
@@ -39,7 +39,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": null,
+   "last_seen": "2026-11-29",
    "status": "active"
   },
   {
@@ -47,7 +47,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "status": "active"
   },
   {
@@ -71,7 +71,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": null,
+   "last_seen": "2026-11-29",
    "status": "active"
   },
   {
@@ -87,7 +87,7 @@
    "theme": "AIエージェントの業務活用",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "status": "active"
   },
   {
