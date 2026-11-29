@@ -1,0 +1,396 @@
+{
+ "date": "2026-11-30",
+ "seen": [
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Arent",
+   "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "GovTech Singapore",
+   "url": "https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "source": "GovTech Singapore",
+   "url": "https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "JTC",
+   "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/panasonic-first-partner-to-develop-and-test-smart-facility-management-solutions-in-pdd"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "source": "ゴムマリ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000111.000185093.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "KENCOPA",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/25/news071.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "Legend Robot",
+   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411485/0/en/legend-robot-expands-global-construction-robotics-footprint-to-500-projects-and-10-million-m.html"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "アンビションDXホールディングス",
+   "url": "https://www.zaikei.co.jp/releases/3713145/"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "Zen Intelligence",
+   "url": "https://prtimes.jp/main/html/rd/p/000000014.000108083.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "SynapSpark・ソフトバンク",
+   "url": "https://www.zaikei.co.jp/releases/3737909/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html",
+   "title": "建設向けAIドッキング基盤「現場ドック」を発表",
+   "source": "Arent",
+   "published": "2026-11-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "AIエージェント",
+    "積算",
+    "原価管理",
+    "BIM",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "チャットの会話からAIが各製品への入力を提案し、担当者の承認で反映する構想。2026年12月から順次提供し、チャットは2027年春の予定。価格と効果の数値は示されていない。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00272.html",
+   "title": "改正建設業法の一部施行とICT指針の公表",
+   "source": "国土交通省",
+   "published": "2024-12-13",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "特定建設業者と公共工事の受注者に、情報通信技術を使う現場管理と下請への指導の努力義務を設けた改正法の施行と、指針の公表を知らせる。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/totikensangyo/const/content/001855479.pdf",
+   "title": "ICT指針の概要",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "元請と下請の書類のやり取りの合理化、下請などとの連携、データ連携を含む、現場管理でのICT活用の考え方をまとめる。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/totikensangyo/const/totikensangyo_const_tk1_000193.html",
+   "title": "第三次・担い手3法の解説ページ",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "改正法の公布と施行の時期、現場の生産性向上に関する措置を一覧で示す。"
+  },
+  {
+   "url": "https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/",
+   "title": "シングテルと政府技術庁、スマートビルの覚書",
+   "source": "GovTech Singapore",
+   "published": "2026-11-26",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "ロボット連携",
+    "設備管理"
+   ],
+   "region": "アジア",
+   "used": "主な話題",
+   "summary": "建設中の本社ビルに建物システムの統合基盤を導入し、AI活用を探る覚書。完成は2028年末の予定。基盤は既存設備を置き換えず、それ自体はAIではないと説明する。"
+  },
+  {
+   "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/panasonic-first-partner-to-develop-and-test-smart-facility-management-solutions-in-pdd",
+   "title": "パナソニック、プンゴル地区で施設管理の開発と検証へ",
+   "source": "JTC",
+   "published": "2026-07-09",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "スマートビル"
+   ],
+   "region": "アジア",
+   "used": "主な話題",
+   "summary": "プンゴル・デジタル地区で、AIを使うインフラと施設管理の仕組みを開発し検証する覚書。同地区の基盤は2万超のセンサーやシステムのデータを集める。"
+  },
+  {
+   "url": "https://www.developer.tech.gov.sg/products/categories/sensor-platforms-and-internet-of-things/open-digital-platform/how-it-works",
+   "title": "オープン・デジタル・プラットフォームの開発者向け説明",
+   "source": "GovTech Singapore",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "アジア",
+   "used": "未使用",
+   "summary": "建物や地区のシステムをつなぐ基盤について、開発者向けのAPIや部品などの構成を説明する。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000111.000185093.html",
+   "title": "営業向け「見積作成AIエージェント」を提供開始",
+   "source": "ゴムマリ",
+   "published": "2026-11-26",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "見積"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "依頼メールと仕様書から過去の見積を探し、定価と照合して見積案と確認点を返す。初期50万円から、月額10万円から。数値は自社の検証による。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3736992/",
+   "title": "業務ごとの「AIエージェント導入」を提供開始",
+   "source": "ゴムマリ",
+   "published": "2026-11-27",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "判断のルールを文書化して業務用のAIエージェントを構築し、毎月基準を見直すサービス。初期50万円から、月額10万円から。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/25/news071.html",
+   "title": "図面から絵工程を自動生成する機能を発表",
+   "source": "KENCOPA",
+   "published": "2026-11-24",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "図面と工程表をもとにAIが建機や資材の配置を描く機能。2026年度中の提供予定で、作成時間の約9割削減は聞き取りに基づく推定値。"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411485/0/en/legend-robot-expands-global-construction-robotics-footprint-to-500-projects-and-10-million-m.html",
+   "title": "建築ロボット企業が海外展開の状況を発表",
+   "source": "Legend Robot",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット"
+   ],
+   "region": "アジア",
+   "used": "短信",
+   "summary": "2026年5月時点で500件超の案件を支援し、20超の国と地域に展開したとする。塗装ロボットの施工能力は自社試験の数値。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/25/news072.html",
+   "title": "現場向けチャットを現場OSにする計画",
+   "source": "L is B",
+   "published": "2026-09-17",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "ビジネスチャットにAIを加える計画と、BIMデータを積算や工程管理につなぐ3社の構想を紹介する記事。記事の1ページ目を確認した。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000027.000056155.html",
+   "title": "建設特化AIモデルのAPIを応募企業に提供",
+   "source": "ONESTRUCTION",
+   "published": "2026-11-04",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "公共工事の仕様書や法令を追加学習した日本語モデルを、GENIAC-PRIZEの応募企業向けにAPIで提供する。精度の数値は社内評価。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000168.000124536.html",
+   "title": "建設業向けAIエージェント2種を提供開始",
+   "source": "JAPAN AI",
+   "published": "2026-09-01",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "現場写真の台帳作成と、現地調査の記録から調査シートの下書きを作る機能。結果は利用者が確認する。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000014.000108083.html",
+   "title": "現場を歩いて撮る施工管理支援AIを提供開始",
+   "source": "Zen Intelligence",
+   "published": "2026-04-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "カメラで撮影した現場から、安全指摘、工程の把握、品質検査などを支援するとする。効果の数値は示されていない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000022.000166783.html",
+   "title": "丸田組が工程管理AIエージェントを導入",
+   "source": "KENCOPA",
+   "published": "2026-08-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "技能継承",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "北海道の建設会社が工程表の作成と運用を支援する製品の利用を始めた。効果は期待の段階。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3713145/",
+   "title": "賃貸管理の電話一次対応をAIで実証",
+   "source": "アンビションDXホールディングス",
+   "published": "2026-11-12",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付",
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "管理物件の入居者からの電話をAIが受け、修繕の聞き取りや担当者への引き継ぎを行う実証を始めた。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000423.000014691.html",
+   "title": "賃貸の修繕でオーナー説明を支援する新機能",
+   "source": "イタンジ",
+   "published": "2026-07-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "過去の修繕履歴と見積を照合し、単価の差や工事の重複を示す機能を2026年8月から提供すると発表した。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3737909/",
+   "title": "ビルOSを使う運営の展示を予告",
+   "source": "SynapSpark・ソフトバンク",
+   "published": "2026-11-27",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "ロボット連携"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "12月の展示会で、ビルOSと映像解析、清掃ロボット連携、省エネ制御を紹介する予定。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/26/news084.html",
+   "title": "道路陥没を踏まえたインフラ管理の講演",
+   "source": "国際圧入学会",
+   "published": "2026-02-20",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "インフラの維持管理は技術だけでなく、体制、予算、人材、住民の理解を合わせて考える必要があるとする講演の紹介。1ページ目を確認した。"
+  },
+  {
+   "url": "https://www.deadfront.ai/blog/november-2026-ai-construction-roundup",
+   "title": "建設AIの月次まとめ記事",
+   "source": "DeadFront",
+   "published": "2026-11-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "積算ソフト会社による図面拾いの試験で、汎用AIモデルの得点が2%から34%だったことなど、建設AIの話題をまとめる。"
+  },
+  {
+   "url": "https://en.antaranews.com/news/445775/sany-set-to-debut-ai-agents-and-robotic-machinery-at-its-largest-ever-bauma-china-showcase",
+   "title": "建機大手がAIエージェントとロボット建機を出展予告",
+   "source": "SANY",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI"
+   ],
+   "region": "アジア",
+   "used": "未使用",
+   "summary": "上海の建機展で、AIエージェントとロボット化した機械を組み合わせて見せるとする企業発表。"
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/gstarsoft-showcases-a-practical-path-from-cad-to-bim-at-bim-world-munich-2026-302951230.html",
+   "title": "CADからBIMへの移行手段を展示会で紹介",
+   "source": "Gstarsoft",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "ミュンヘンの展示会で、2次元CADの資産を生かしてBIMに移る製品群を紹介する企業発表。"
+  }
+ ]
+}
