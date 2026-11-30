@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-01",
+ "seen": [
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "日立製作所",
+   "url": "https://news.mynavi.jp/techplus/article/20261130-5446162/"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "日本オラクル",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/10/news087.html"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "Databricks",
+   "url": "https://www.databricks.com/blog/announcing-ga-genie-ontology"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "コアコンセプト・テクノロジー",
+   "url": "https://prtimes.jp/main/html/rd/p/000000025.000177686.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "コアコンセプト・テクノロジー",
+   "url": "https://prtimes.jp/main/html/rd/p/000000025.000177686.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "リバスタ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news062.html"
+  },
+  {
+   "term": "危険予知",
+   "theme": "建設DX・AX",
+   "source": "リバスタ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news062.html"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "デル・テクノロジーズ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news076.html"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "Plentific",
+   "url": "https://theintermediary.co.uk/2026/11/plentific-launches-ai-platform-for-housing-repairs/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "COHO",
+   "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/11/agents-can-use-existing-ai-tools-alongside-new-property-management-platform/"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "FutureMain",
+   "url": "https://www.prnewswire.com/news-releases/futuremain-launches-industrial-vertical-ai-solution-exrbm-2-0--expanding-from-predictive-maintenance-to-asset-management-optimization-302951592.html"
+  },
+  {
+   "term": "AI警備",
+   "theme": "不動産・ビル管理DX",
+   "source": "アジラ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news070.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://news.mynavi.jp/techplus/article/20261130-5446162/",
+   "title": "日立が製造業向けの設計製造ナレッジ基盤を提供開始",
+   "source": "日立製作所",
+   "published": "2026-11-30",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "データ基盤",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "設計書や不具合情報などを統合オントロジーと生成AIで結ぶ基盤。自社グループの実証で検索時間などの削減を挙げるが、測定期間や母数は記事にない。"
+  },
+  {
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/19/news008.html",
+   "title": "オントロジーの意味と製品ごとの違いを整理する解説",
+   "source": "アイティメディア",
+   "published": "2026-11-19",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "オントロジーとナレッジグラフの違いを説明し、意味の定義にとどまる製品と業務操作まで扱う製品を筆者の分類で比べる。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000025.000177686.html",
+   "title": "施主の要望の反映漏れをBIMとAIで確かめるデモ動画",
+   "source": "コアコンセプト・テクノロジー",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "議事録の要望を判定条件に変え、設計データと照合して結果を3Dで示す活用イメージ。製品の提供開始ではなく、精度の数値はない。"
+  },
+  {
+   "url": "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/",
+   "title": "建物データの情報要件を定める標準IDSの説明",
+   "source": "buildingSMART",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "IDSはIFCモデルに必要な属性や値を機械が読める形で定め、自動点検を可能にする標準。1.0版は2024年6月に承認された。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news062.html",
+   "title": "危険予知活動を支えるAI機能の試験版",
+   "source": "リバスタ",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "危険予知"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "当日の作業と現場状況から危険と対策の候補を示し、職長が選ぶ機能。10月から複数の現場で試行中で、効果の数値はない。"
+  },
+  {
+   "url": "https://www.mhlw.go.jp/stf/newpage_73382.html",
+   "title": "令和7年の労働災害発生状況（確定値）",
+   "source": "厚生労働省",
+   "published": "2026-05-27",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2025年の労働災害の死亡者は全産業で700人、建設業は214人で前年より18人減った。"
+  },
+  {
+   "url": "https://www.gov.uk/government/news/social-tenants-get-stronger-protections-from-unsafe-homes",
+   "title": "英国でアワーブ法の第2段階が施行",
+   "source": "英国政府",
+   "published": "2026-11-30",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "公的賃貸住宅で期限付きの対応が必要な危険の範囲を、寒さや暑さ、転倒、火災、電気、衛生などに広げた。"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords/awaabs-law-phase-2-guidance-for-social-landlords",
+   "title": "アワーブ法の第2段階の事業者向け指針",
+   "source": "英国政府",
+   "published": "2026-07-31",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "緊急の危険は24時間以内、深刻な危険は10営業日以内の調査などの期限と、記録の残し方を示す非法定の指針。"
+  },
+  {
+   "url": "https://uk.news.yahoo.com/awaabs-law-rules-forcing-landlords-114450800.html",
+   "title": "アワーブ法の背景と今回の変更点の解説",
+   "source": "ITV News",
+   "published": "2026-11-30",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "住宅のカビが原因で2020年に子どもが亡くなったことが法律の背景。第2段階の期限と、2027年ごろの第3段階を紹介する。"
+  },
+  {
+   "url": "https://theintermediary.co.uk/2026/11/plentific-launches-ai-platform-for-housing-repairs/",
+   "title": "社会住宅の修繕管理向けAI機能を発表",
+   "source": "Plentific",
+   "published": "2026-11-20",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付",
+    "AIエージェント"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "修繕の報告の分類、日程調整、請求までの確認をAIで支える機能。担当者の監督を残すとし、価格や実績の数値は示されていない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news070.html",
+   "title": "梅田の大規模オフィスビルにAI警備を正式導入",
+   "source": "アジラ",
+   "published": "2026-11-26",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "PM/BM"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "既設の防犯カメラ映像を常時解析し、転倒や暴力、長時間の滞留を検知して通知する。精度の数値は示されていない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news083.html",
+   "title": "首都高の専用通信網で道路保守の技術を検証",
+   "source": "ホロラボ",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "3次元の再現空間とスマートグラスの映像共有による遠隔支援を、ローカル5G環境で9月から検証している。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html",
+   "title": "設計事務所が全設計者のBIM利用を目指す取り組み",
+   "source": "久米設計",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "社内のBIM利用率を2027年度に100パーセントとする計画を講演で紹介した。記事の後半は会員限定で未確認。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news076.html",
+   "title": "ゼネコンがBIMとAI向けの標準端末を採用",
+   "source": "デル・テクノロジーズ",
+   "published": "2026-11-18",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "熊谷組が持ち運べるワークステーションを標準端末にした。今後は熟練の技術を形式知化し、AIで継承する基盤を進める方針。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/10/news087.html",
+   "title": "建設向けのデータ基盤を講演で紹介",
+   "source": "日本オラクル",
+   "published": "2026-11-10",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "プロジェクト管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "工程、コスト、契約などのデータを関連付けてAIを活用する建設向け製品群を、10月の講演内容として紹介する記事。"
+  },
+  {
+   "url": "https://www.databricks.com/blog/announcing-ga-genie-ontology",
+   "title": "業務知識をAIに渡すオントロジー機能を一般提供",
+   "source": "Databricks",
+   "published": "2026-11-11",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "データ基盤",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "社内の資料や分析から業務の文脈を集め、人が定義を管理する機能を一般提供した。性能比較は自社実施の結果。"
+  },
+  {
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2609/11/news027.html",
+   "title": "日立が設計ルールを抽出するシステムを提供",
+   "source": "日立製作所",
+   "published": "2026-09-11",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "過去の知見から設計ルールを抽出し、3次元の設計データの違反箇所を示す仕組み。効果は試作版での実証結果。"
+  },
+  {
+   "url": "https://www.unite.ai/trimble-expands-connect-with-construction-ai-and-agentic-scheduling/",
+   "title": "建設向け共通データ環境にAI機能を追加",
+   "source": "Trimble",
+   "published": "2026-11-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント",
+    "データ基盤"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "検査や調達、工程の支援機能を発表した。提供中のものと、限定提供や開発中のものが混在する。"
+  },
+  {
+   "url": "https://www.gov.uk/government/news/safer-homes-for-4m-tenants-with-quicker-action-on-dangerous-homes",
+   "title": "アワーブ法の第2段階の施行日を公表",
+   "source": "英国政府",
+   "published": "2026-07-13",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "第2段階を11月30日に施行すると告知し、追加する危険の分野と対応期限を示した。"
+  },
+  {
+   "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/11/agents-can-use-existing-ai-tools-alongside-new-property-management-platform/",
+   "title": "賃貸管理データに外部のAIをつなぐ機能",
+   "source": "COHO",
+   "published": "2026-11-04",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "利用中の対話型AIを管理ソフトの実データに接続できる機能を発表した。利用枠や追加料金の詳細は不明。"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411850/0/en/braiin-enters-us-6-5-billion-global-market-through-strategic-partnership-with-mk-tech-to-introduce-rental-iq-into-the-us-uk-and-canada.html",
+   "title": "賃貸の入居審査支援サービスの海外展開で提携",
+   "source": "Braiin",
+   "published": "2026-11-30",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "豪州の家賃負担力を確認するサービスを米英加に広げる提携を発表した。開始時期と現地価格は未定。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/futuremain-launches-industrial-vertical-ai-solution-exrbm-2-0--expanding-from-predictive-maintenance-to-asset-management-optimization-302951592.html",
+   "title": "産業設備の予知保全を資産管理へ広げる製品",
+   "source": "FutureMain",
+   "published": "2026-11-30",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理"
+   ],
+   "region": "アジア",
+   "used": "未使用",
+   "summary": "回転機器の故障診断に、残りの寿命の予測や保全業務との連携を加えると発表した。精度の数値はない。"
+  },
+  {
+   "url": "https://wisevoter.com/world/2026/11/26/hong-kong-ai-marketplace-construction-firms",
+   "title": "香港の業界団体が建設向けAIの市場を計画",
+   "source": "香港建造業議会",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "アジア",
+   "used": "未使用",
+   "summary": "現場で試したAIを中小企業が利用できる場を2026年末までに始める計画を、二次報道が伝えた。仕様や価格は未定。"
+  },
+  {
+   "url": "https://wisevoter.com/world/us/2026/11/30/saydoo-launches-contractor-ai-management-platform",
+   "title": "小規模建設業者向けのAI管理ツール",
+   "source": "SayDoo",
+   "published": "2026-11-30",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "会話形式で社内記録の検索やタスク管理をするツールを発表した。試用先は共同創業者が関わる会社。"
+  }
+ ]
+}
