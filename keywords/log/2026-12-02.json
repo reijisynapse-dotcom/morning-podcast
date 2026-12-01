@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-02",
+ "seen": [
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "XNOVA",
+   "url": "https://prtimes.jp/main/html/rd/p/000000009.000086773.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "XNOVA",
+   "url": "https://prtimes.jp/main/html/rd/p/000000009.000086773.html"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001374.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "DATAFLUCT",
+   "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "DATAFLUCT",
+   "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "DATAFLUCT",
+   "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "Re-Leased",
+   "url": "https://www.prnewswire.com/news-releases/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate-302954001.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Re-Leased",
+   "url": "https://www.prnewswire.com/news-releases/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate-302954001.html"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "Buildots",
+   "url": "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "久米設計",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html"
+  },
+  {
+   "term": "BIM図面審査",
+   "theme": "建設DX・AX",
+   "source": "久米設計",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "西尾レントオール",
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news084.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "ゴムマリ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000117.000185093.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000009.000086773.html",
+   "title": "清水建設とXNOVAが四足歩行の現場巡回ロボットで基本合意",
+   "source": "XNOVA",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "施工管理",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "巡回ロボットの開発支援を発表。清水建設の現場へ年内に提供し、基盤の現場犬は2027年4月から本格提供する予定。月額は1体30万円程度。精度などの数値はない。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001374.html",
+   "title": "建設分野のフィジカルAI活用推進コンソーシアムの設立総会を開催",
+   "source": "国土交通省",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "河川や道路などの土木分野で社会実装を進める産学官組織の設立総会を12月1日に開くとの告知。会員は11月25日時点で213者。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/tec/content/002020345.pdf",
+   "title": "建設分野におけるフィジカルAI戦略の中間とりまとめ概要案",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "建設ロボット",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "フィジカルAIの定義、機械施工や点検など重点8分野、2030年頃と2040年頃を想定した進め方を示す案の段階の資料。"
+  },
+  {
+   "url": "https://nex-gate.jp/magazine/news/physical-ai-consortium-2026-20261009",
+   "title": "国交省が建設分野のフィジカルAIコンソーシアムの会員募集を開始",
+   "source": "ネクスゲート",
+   "published": "2026-10-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "10月時点の公募内容の紹介。一般会員とプロジェクト会員の区分や、当分の間は会費を徴収しないことなどを伝える。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html",
+   "title": "竹中工務店とDATAFLUCTがAIエージェントでビル管理業務を実証",
+   "source": "DATAFLUCT",
+   "published": "2026-12-01",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント",
+    "スマートビル",
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "計測データから月次エネルギー報告を作る実証で、担当者の作業は月約8時間から約5分と発表。測り方は聞き取りと出力確認の時間の比較。価格や提供時期はない。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate-302954001.html",
+   "title": "商業用不動産管理のRe-Leasedが出資を受けエージェント型AIを開発",
+   "source": "Re-Leased",
+   "published": "2026-12-01",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "FTV Capital主導で1億2000万ドルの出資を発表。完了は年末までの予定。業務の流れを調整する新製品は試験中で、来年早期の提供開始を予定する。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
+   "title": "Buildotsが企業全体の工事データをそろえる新製品を発表",
+   "source": "Buildots",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "データ基盤",
+    "施工管理"
+   ],
+   "region": "その他",
+   "used": "短信",
+   "summary": "複数の工事を同じ基準で測った記録につなぎ、比較やAIへの質問を可能にする製品。価格や効果を裏づける数値は示していない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html",
+   "title": "久米設計が2027年度以降のBIM利用率100％を目指す",
+   "source": "アイティメディア",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "BIM図面審査"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "7月の講演に基づく記事。社内のBIM利用者の割合を2025年度末の約3割から段階的に引き上げる計画を伝える。後半は会員限定で未確認。"
+  },
+  {
+   "url": "https://londonlovesproperty.com/urgent-repairs-dominate-common-property-management-call-outs/",
+   "title": "物件管理の作業指示は緊急修繕や保守が中心との自社集計",
+   "source": "Rushbrook",
+   "published": "2026-12-01",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "欧州",
+   "used": "短信",
+   "summary": "90日間の完了した作業指示を分類し、ガスとボイラー関係が24.5％で最多と公表。総件数は示されず、1社のデータ。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news084.html",
+   "title": "建機レンタル2社が電動の牽引運搬台車の試作機を共同開発",
+   "source": "西尾レントオール",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "西尾レントオールとレンタルのニッケンが、多目的電動台車を活用した小口径トンネル向けの試作機を開発。寸法や発売時期は記事にない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000117.000185093.html",
+   "title": "ゴムマリが管理台帳を点検するAIエージェントを提供開始",
+   "source": "ゴムマリ",
+   "published": "2026-12-01",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "各部署の資料を台帳に反映し、ルールに照らして点検と通知を行う。初期構築は50万円から、保守は月10万円から。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000187005.html",
+   "title": "賃貸管理会社向けのAIエージェントサービスを提供開始",
+   "source": "プロップドックス",
+   "published": "2026-07-29",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "アンビションDXホールディングスと組んだ賃貸管理会社向けサービス。現場の作業時間を最大8割減らすことを目標に掲げる。"
+  }
+ ]
+}
