@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-03",
+ "seen": [
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "ケンテム",
+   "url": "https://www.zaikei.co.jp/releases/3740935/"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "ケンテム",
+   "url": "https://www.zaikei.co.jp/releases/3740935/"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "日立ソリューションズ",
+   "url": "https://www.zaikei.co.jp/releases/3743654/"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "日立ソリューションズ",
+   "url": "https://www.zaikei.co.jp/releases/3743654/"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "日立ソリューションズ",
+   "url": "https://www.zaikei.co.jp/releases/3743654/"
+  },
+  {
+   "term": "点群",
+   "theme": "建設DX・AX",
+   "source": "Take Over Geospatial",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news091.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "Take Over Geospatial",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news091.html"
+  },
+  {
+   "term": "生コン配車",
+   "theme": "建設DX・AX",
+   "source": "Siam City Concrete",
+   "url": "https://laotiantimes.com/2026/12/02/siam-city-concrete-air-digital-launch-thailands-first-ai-powered-rmc-intelligent-system-in-phuket"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "source": "スペースデータ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000303.000080352.html"
+  },
+  {
+   "term": "シミュレーション",
+   "theme": "不動産・ビル管理DX",
+   "source": "スペースデータ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000303.000080352.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "Honeywell Technologies",
+   "url": "https://www.honeywell.com/us/en/news/press-releases/2026/11/honeywell-technologies-expands-autonomous-building-operations-with-ebi-one"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "Honeywell Technologies",
+   "url": "https://www.honeywell.com/us/en/news/press-releases/2026/11/honeywell-technologies-expands-autonomous-building-operations-with-ebi-one"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "いい生活",
+   "url": "https://prtimes.jp/main/html/rd/p/000000276.000003214.html"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "ソリットリンク",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000191110.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.zaikei.co.jp/releases/3743654/",
+   "title": "建設業向けAIエージェントに文書作成支援機能を追加",
+   "source": "日立ソリューションズ",
+   "published": "2026-12-01",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "施工管理",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "帳票様式と元資料から転記案を作り、対話で修正し、引用元を追跡できる機能を12月2日から販売。特許出願中。価格や精度、導入実績の数値はない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news091.html",
+   "title": "イタリアの高速道路19.6キロを車線閉鎖なしで車載計測",
+   "source": "Take Over Geospatial",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "点群",
+    "BIM"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "11月25日の発表を12月2日に紹介した記事。A56の約19.6キロを車載計測、ドローン、地上スキャナーで測り、点群とCADを作成。精度の数値は会社発表で第三者検証は不明。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000186209.html",
+   "title": "Take Overが日本法人を設立",
+   "source": "Take over Geospatial株式会社",
+   "published": "2026-07-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "点群"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "イタリアの空間情報企業が2026年2月に日本法人を設立したとの発表。橋梁や道路などの計測、点群処理、BIMやGISデータ作成を手がける。背景の参照に使用。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000303.000080352.html",
+   "title": "商業施設の人流とAIカメラ・ロボット配置を仮想空間で検証",
+   "source": "スペースデータ",
+   "published": "2026-12-02",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携",
+    "シミュレーション"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "吹き抜けの広場と約200mのモールを再現し、24種類の来館者でAIカメラの画角やロボットの動きを事前に試せる。設定にもとづく試算段階で、実測検証や価格は未記載。"
+  },
+  {
+   "url": "https://laotiantimes.com/2026/12/02/siam-city-concrete-air-digital-launch-thailands-first-ai-powered-rmc-intelligent-system-in-phuket",
+   "title": "タイの生コンの受注と配車を統合するAIシステム",
+   "source": "Siam City Concrete、AiR Digital",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "生コン配車"
+   ],
+   "region": "アジア",
+   "used": "主な話題",
+   "summary": "プーケットで受注、配車、配送を統合するシステムが稼働。PR Newswire配信文を載せた広告記事で、台数や削減効果などの数値はない。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3740935/",
+   "title": "積算データと施工管理基準を照合するサービス",
+   "source": "ケンテム",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "積算データの工種と施工管理基準を自動で照合し、写真撮影計画をクラウドで作成。12月21日開始、契約者向けで無償。効果の数値はない。"
+  },
+  {
+   "url": "https://www.honeywell.com/us/en/news/press-releases/2026/11/honeywell-technologies-expands-autonomous-building-operations-with-ebi-one",
+   "title": "ビル運用基盤の新版にAIによるアラーム支援",
+   "source": "Honeywell Technologies",
+   "published": "2026-11-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "設備管理"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "ビル統合管理基盤の新版でアラームの分類や自然言語での問い合わせを提供。発表が10日で期間外のため見送り。効果の数値はない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000276.000003214.html",
+   "title": "修繕・退去立会の一元管理サービスを2026年内に提供予定",
+   "source": "いい生活",
+   "published": "2026-09-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付",
+    "見積"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "見積書のAI-OCR取り込みなどを備えた修繕業務の共通基盤を予告。発表が9月で期間外のため見送り。効果は定性的。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000191110.html",
+   "title": "賃貸管理会社向けAIコールセンターの提供開始",
+   "source": "ソリットリンク",
+   "published": "2026-09-29",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "入居者の電話を受け、修繕手配や見積案の作成まで支援する。発表が9月で期間外のため見送り。料金や精度は未記載。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000013.000111264.html",
+   "title": "事業用不動産のDX・AI活用コンサルティング",
+   "source": "ラクビル",
+   "published": "2026-07-30",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "PM/BM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "管理会社やオーナー向けに構想から定着まで支援するサービス。発表が7月で期間外のため見送り。数値の根拠は未記載。"
+  }
+ ]
+}
