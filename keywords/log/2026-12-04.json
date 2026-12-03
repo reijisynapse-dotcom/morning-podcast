@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-04",
+ "seen": [
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "ONESTRUCTION",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news094.html"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "source": "ONESTRUCTION",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news094.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "ONESTRUCTION",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news094.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Beyont",
+   "url": "https://news.build-app.jp/article/44012"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "アマゾン ウェブ サービス",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+  },
+  {
+   "term": "要件定義",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "ULSコンサルティング",
+   "url": "https://www.ulsconsulting.co.jp/news/press/2026-11-24.html"
+  },
+  {
+   "term": "仕様駆動開発",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "ULSコンサルティング",
+   "url": "https://www.ulsconsulting.co.jp/news/press/2026-11-24.html"
+  },
+  {
+   "term": "要件定義",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "TechTarget",
+   "url": "https://techtarget.itmedia.co.jp/tt/article/2612/03/2000003628/"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "Dealroom",
+   "url": "https://dealroom.co/news/177354-plus-partners-leads-1-2m-round-in-real-estate-ai-startup-kelo/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "GMO ReTech",
+   "url": "https://gmoretech.com/news20261203"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "鉄建建設",
+   "url": "https://prtimes.jp/main/html/rd/p/000000052.000141073.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "三井不動産",
+   "url": "https://www.re-port.net/article/news/0000081790/"
+  },
+  {
+   "term": "プロジェクト管理",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "Trimble",
+   "url": "https://www.prnewswire.com/news-releases/trimble-launches-new-ai-accelerated-scheduling-solution-to-help-contractors-protect-project-milestones-302932621.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news094.html",
+   "title": "図面の数量拾いから発注までをつなぐ建設特化AIを展示",
+   "source": "ONESTRUCTION",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "見積",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "分散した図面や書類の横断参照、数量拾い、3Dモデル化、見積依頼と比較を扱うクラウドサービスの展示紹介。利用先ごとの試行段階。"
+  },
+  {
+   "url": "https://news.build-app.jp/article/44012",
+   "title": "清水建設のAIエージェント内製研修をBeyontが支援",
+   "source": "Beyont",
+   "published": "2026-11-25",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "3組織の14人が約2か月で5つのエージェントを研修環境で作成。申請業務では月200分が10分になるとの試算。本番運用前。"
+  },
+  {
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/02/2000003595/",
+   "title": "清水建設のAIエージェント内製で見えた課題",
+   "source": "キーマンズネット",
+   "published": "2026-12-02",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "ツールの習熟の難しさ、専門役が聞き取って作る体制の必要性、推進する人員の限りなどの課題を紹介。"
+  },
+  {
+   "url": "https://techtarget.itmedia.co.jp/tt/article/2612/03/2000003628/",
+   "title": "AIで実装が速くなる一方、上流工程の遅れが手戻りを生むという論考",
+   "source": "TechTarget",
+   "published": "2026-12-03",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "要件定義",
+    "プロジェクト管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "課題定義や設計、部門調整が手つかずだと前提のずれで手戻りが起きると論じ、工程ごとに良い状態を定めるよう提案。"
+  },
+  {
+   "url": "https://www.ulsconsulting.co.jp/news/press/2026-11-24.html",
+   "title": "仕様駆動開発を軸にAI駆動開発への移行を支援",
+   "source": "ULSコンサルティング",
+   "published": "2026-11-24",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "要件定義",
+    "仕様駆動開発",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "仕様書を唯一の正本とし、ひな形、25種以上のスキル、15種以上の自動品質判定で大企業の開発プロセス移行を支援。価格や効果の数値はない。"
+  },
+  {
+   "url": "https://aws.amazon.com/jp/blogs/news/ai-driven-development-life-cycle",
+   "title": "AI駆動開発ライフサイクルの解説",
+   "source": "アマゾン ウェブ サービス",
+   "published": "2025-08-08",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "要件定義",
+    "仕様駆動開発"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "AIが計画を作って質問し、人が検証してから実装する進め方を、開始、構築、運用の3段階で説明。"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+   "title": "チームで共有するKiro Crewなど開発者向け発表",
+   "source": "アマゾン ウェブ サービス",
+   "published": "2026-11-30",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "チーム共有のAIエージェントの仕組みを発表。別の報道は記憶と手順書の共有、予算枠、監査記録を紹介。提供区分の記載は確認できない。"
+  },
+  {
+   "url": "https://dealroom.co/news/177354-plus-partners-leads-1-2m-round-in-real-estate-ai-startup-kelo/",
+   "title": "不動産運営のAIエージェント企業Keloが120万ユーロを調達",
+   "source": "Dealroom",
+   "published": "2026-12-01",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント",
+    "PM/BM",
+    "修繕受付"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "スペインの企業が既存システムにつなぐ不動産運営のAIエージェントを開発。会社ごとの決まりを学んで業務を実行する。利用実績の数値は会社発表。"
+  },
+  {
+   "url": "https://gmoretech.com/news20261203",
+   "title": "賃貸マンション管理会社が入居者アプリを導入",
+   "source": "GMO ReTech",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "東京都心で賃貸マンションを管理する会社が11月4日から運用。問い合わせや一斉案内、更新意向の確認に使う。効果の数値はない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000432.000014691.html",
+   "title": "不動産事業者のDXとAI活用の推進状況調査",
+   "source": "イタンジ",
+   "published": "2026-09-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "不動産関連事業者1100件の回答で、DXに取り組むのは50.2%、生成AIを業務で使うのは49.7%。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000392.000014691.html",
+   "title": "賃貸管理の入居者対応にAIの回答案機能",
+   "source": "イタンジ",
+   "published": "2026-03-31",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "入居者の問い合わせに、物件情報と過去のやり取りを参照した回答案を示す機能。"
+  },
+  {
+   "url": "https://www.re-port.net/article/news/0000081790/",
+   "title": "ビル設備の遠隔監視と生成AIの実証",
+   "source": "三井不動産",
+   "published": "2026-05-12",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "日本橋のオフィスビルで、カメラによる設備の遠隔監視と、生成AIによる検索や報告書作成を実証すると4社が発表。"
+  },
+  {
+   "url": "https://kd-file.jp/wp/13941/",
+   "title": "国交省が年度内のAI実証事業を検討",
+   "source": "国土交通省",
+   "published": "2026-05-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "点群"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "現場施工、データ連携、維持管理など6領域で提案を募る想定で検討中との記事。"
+  },
+  {
+   "url": "https://www.zenchin.com/news/content-5934.php",
+   "title": "不動産の契約書類づくりでAI活用を実証",
+   "source": "国土交通省",
+   "published": "2026-08-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "売買や賃貸の契約書、重要事項説明書などの作成でAI活用を検証する事業を本格始動。確認できたのは公開部分のみ。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000052.000141073.html",
+   "title": "現場データと会話を分析する施工管理支援AIの実証",
+   "source": "鉄建建設",
+   "published": "2026-06-22",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "センサーなどの現場データと会話内容を生成AIが分析し、注意事項や申し送りを示す仕組みの実証を開始。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000018.000119417.html",
+   "title": "建設業向けAIエージェントを提供開始",
+   "source": "現場Hub",
+   "published": "2026-10-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理",
+    "見積",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "報告書、原価集計、見積書作成などを進め、データ変更や社外送付の前に人が確認する仕組み。"
+  },
+  {
+   "url": "https://constructionmaguk.co.uk/bridgit-launches-the-first-ai-agents-built-for-workforce-planning/",
+   "title": "建設の要員計画向けAIエージェント",
+   "source": "Bridgit",
+   "published": "2026-08-13",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "プロジェクト管理",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "チーム編成案や空き人員の配置提案などを行うエージェントを発表。"
+  },
+  {
+   "url": "https://www.forconstructionpros.com/construction-technology/automation-and-ai/product/22973562/planradar-planradar-launches-ai-agents-for-construction-workflows",
+   "title": "建設業務向けの自動化エージェント",
+   "source": "PlanRadar",
+   "published": "2026-09-05",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "プロジェクト管理"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "言葉の指示やひな形からエージェントを作り、情報照会への回答案などを自動化する機能。"
+  },
+  {
+   "url": "https://tradearabia.com/News/490338/Construction-professionals-trust-AI-with-complex-work-but-not-the-final-say",
+   "title": "建設の専門家はAIに最終判断を任せることに慎重という調査",
+   "source": "PlanRadar",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "2330人の調査で、準備や助言に比べ、AI自身の判断への信頼は低いと報告。"
+  },
+  {
+   "url": "https://highways.today/2026/12/03/construction-wants-artificial-intelligence-not-artificial-judgement/",
+   "title": "建設でAIに任せる範囲を考える論考",
+   "source": "Highways Today",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "情報の準備はAIに任せ、判断と承認は人が担うべきだとする論考。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/trimble-launches-new-ai-accelerated-scheduling-solution-to-help-contractors-protect-project-milestones-302932621.html",
+   "title": "工程のリスクをAIが評価し調整案を出す機能",
+   "source": "Trimble",
+   "published": "2026-11-09",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "プロジェクト管理",
+    "施工管理"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "工程表を現場データとつなぎ、AIがリスクを評価して調整案を示し、チームが承認する。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/contractors-shadow-ai-employees-cybersecurity/876169/",
+   "title": "米国の建設会社のAI利用状況調査",
+   "source": "Jones Walker",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "経営層や管理職125人の調査で、回答企業はすべてAIを使い、97%が利用増を見込むと紹介。"
+  }
+ ]
+}
