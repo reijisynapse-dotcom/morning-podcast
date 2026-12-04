@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-05",
+ "seen": [
+  {
+   "term": "無人化施工",
+   "theme": "建設DX・AX",
+   "source": "清水建設",
+   "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026052.html"
+  },
+  {
+   "term": "危険予知",
+   "theme": "建設DX・AX",
+   "source": "竹中土木",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/04/news068.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "竹中土木",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/04/news068.html"
+  },
+  {
+   "term": "重機の人検知",
+   "theme": "建設DX・AX",
+   "source": "Construction Briefing",
+   "url": "https://www.constructionbriefing.com/news/irish-contractor-makes-ai-human-detection-mandatory/8137869.article"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "大成建設",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news081.html"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "三菱地所ホーム",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/03/news055.html"
+  },
+  {
+   "term": "修繕手配",
+   "theme": "不動産・ビル管理DX",
+   "source": "PaiBox",
+   "url": "https://www.prnewswire.com/news-releases/paibox-and-thumbtack-partner-to-connect-property-managers-and-local-pros-through-ai-302956480.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "設備保全総合研究所",
+   "url": "https://www.zaikei.co.jp/releases/3747967/"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "三菱電機ビルソリューションズ",
+   "url": "https://www.zaikei.co.jp/releases/3722073/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026052.html",
+   "title": "清水建設、山岳トンネルの支保工建込みを1人で行う仕組みを適用",
+   "source": "清水建設",
+   "published": "2026-11-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "安芸トンネルで、切羽直下に入らず1人で支保工を建て込む支援システムを使う。別現場の実証で精度と作業時間を確認したとする。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news069.html",
+   "title": "安芸トンネルの支保工建込み省人化の解説記事",
+   "source": "BUILT",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "清水建設の発表をもとに、カメラ計測と画面の誘導で建て込む手順と、掘削での導入予定を伝えている。"
+  },
+  {
+   "url": "https://www.mhlw.go.jp/stf/newpage_40441.html",
+   "title": "山岳トンネルの切羽の肌落ち災害防止ガイドライン",
+   "source": "厚生労働省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "切羽への立ち入りを原則禁止とし、作業の機械化や遠隔化を進めるよう求める指針。解説は2024年3月の改正版を確認した。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/04/news068.html",
+   "title": "竹中土木、仮想空間に当日の現場を再現する危険予知活動",
+   "source": "竹中土木",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "危険予知",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "堤防工事のブロック積みで、作業員がゴーグルを着けて重機の動きを見ながら危険と対策を話し合った。定量的な効果は示されていない。"
+  },
+  {
+   "url": "https://www.constructionbriefing.com/news/irish-contractor-makes-ai-human-detection-mandatory/8137869.article",
+   "title": "アイルランドの建設会社が建機の人検知システムを必須に",
+   "source": "Construction Briefing",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "重機の人検知"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "2027年1月から対象の建機にAIの人検知システムが必要になると報じた。供給会社の発表に基づく内容で、検知精度や費用は示されていない。"
+  },
+  {
+   "url": "https://press.hse.gov.uk/2025/10/23/protecting-workers-from-workplace-transport-getting-the-basics-right/",
+   "title": "職場の車両事故を防ぐための基本対策",
+   "source": "英国安全衛生庁",
+   "published": "2025-10-23",
+   "theme": "建設DX・AX",
+   "terms": [
+    "重機の人検知"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "車両にはねられる事故が仕事中の死亡の16%を占めるとし、人と車両の分離などの対策を示している。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news081.html",
+   "title": "大成建設、施工へ引き継ぐBIMデータの自動チェックを構築",
+   "source": "大成建設",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "クラウド上のモデルを社内ガイドラインに基づき自動で点検する仕組みを検証した。対象項目の拡大と実務展開は今後の課題。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/03/news055.html",
+   "title": "三菱地所ホーム、技術マニュアルのAI検索に向けた共同プロジェクト",
+   "source": "三菱地所ホーム",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "分散した約9000件の技術資料を整理し、根拠を示して答える検索の仕組みを目指す。時期や精度の目標は示されていない。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/paibox-and-thumbtack-partner-to-connect-property-managers-and-local-pros-through-ai-302956480.html",
+   "title": "米国の修繕管理AIと業者紹介サービスが提携",
+   "source": "PaiBox",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕手配"
+   ],
+   "region": "米国",
+   "used": "短信",
+   "summary": "物件管理者向けの修繕AIが近隣の業者へ見積もりを依頼できるようになった。料金や効果の数値は示されていない。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3747967/",
+   "title": "保全クラウドに協力会社と報告をやり取りする機能",
+   "source": "設備保全総合研究所",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "協力会社が個別IDなしで専用リンクから報告を送り、発注側の確認後に記録へ登録する機能を追加した。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3722073/",
+   "title": "昇降機の保守技術者向け生成AIを開発",
+   "source": "三菱電機ビルソリューションズ",
+   "published": "2026-11-18",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "技術資料を参照して根拠とともに答えるアプリを開発し、2026年12月から保守点検業務で使い始めるとした。"
+  },
+  {
+   "url": "https://www.re-port.net/article/news/0000082696/",
+   "title": "水回りを清掃するロボットのオフィスビル実証",
+   "source": "日鉄興和不動産",
+   "published": "2026-08-24",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "海外製の清掃ロボットを自社ビルに導入し、国内の環境への適合性と遠隔運用を検証する。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000192.000073738.html",
+   "title": "外部管理者方式のマンション向けAIサービス",
+   "source": "コネプラ",
+   "published": "2025-08-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "PM/BM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "問い合わせ対応や資料作成を支えるサービスの先行募集を発表した。現在の提供状況は確認していない。"
+  },
+  {
+   "url": "https://press.hse.gov.uk/2026/07/01/latest-annual-work-related-fatalities-published-2/",
+   "title": "英国の2025年度の労働死亡災害の公表",
+   "source": "英国安全衛生庁",
+   "published": "2026-07-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "危険予知"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "グレートブリテンの仕事中の事故死は126人で、うち建設業は25人だった。最多の型は墜落。"
+  },
+  {
+   "url": "https://bricks-bytes.com/daily-blueprint/02-dec-2026/",
+   "title": "海外の建設テックと市況の日次まとめ",
+   "source": "Bricks & Bytes",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "遠隔操作の土工会社の資金調達や、建機の人検知の義務化などをまとめて紹介している。"
+  }
+ ]
+}
