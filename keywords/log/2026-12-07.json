@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-07",
+ "seen": [
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "ラスティックシステム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000022.000042697.html"
+  },
+  {
+   "term": "写真判定",
+   "theme": "建設DX・AX",
+   "source": "ラスティックシステム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000022.000042697.html"
+  },
+  {
+   "term": "遠隔臨場",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_000881.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "大宇建設",
+   "url": "https://mbiz.heraldcorp.com/article/10958982"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "大宇建設",
+   "url": "https://mbiz.heraldcorp.com/article/10958982"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "Thermosphr",
+   "url": "https://techfundingnews.com/thermosphr-raises-9m-building-energy-autopilot/"
+  },
+  {
+   "term": "空調自動制御",
+   "theme": "不動産・ビル管理DX",
+   "source": "Thermosphr",
+   "url": "https://techfundingnews.com/thermosphr-raises-9m-building-energy-autopilot/"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "ソフトバンク",
+   "url": "https://ascii.jp/elem/000/004/457/4457545/"
+  },
+  {
+   "term": "ヒューマノイド",
+   "theme": "不動産・ビル管理DX",
+   "source": "三菱地所",
+   "url": "https://www.re-port.net/article/news/0000083522/"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "ゴムマリ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000127.000185093.html"
+  },
+  {
+   "term": "受注入力",
+   "theme": "AIエージェントの業務活用",
+   "source": "ゴムマリ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000127.000185093.html"
+  },
+  {
+   "term": "エージェント費用管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "Amazon Web Services",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000022.000042697.html",
+   "title": "施工・点検写真をAIが一次判定するサービス",
+   "source": "ラスティックシステム",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "写真判定"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "スマホで撮った写真をAIが項目ごとに合否判定し、管理者が最終承認する。写真に写らない不良は別の点検が必要で、精度の数値は示されていない。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_000881.html",
+   "title": "直轄土木工事で遠隔臨場を本格実施",
+   "source": "国土交通省",
+   "published": "2022-03-29",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "遠隔臨場"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "映像と音声を使う段階確認や立会を2022年度から本格実施。移動時間や待ち時間の短縮が確認されたとしている。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/content/001473363.pdf",
+   "title": "遠隔臨場の報道発表資料",
+   "source": "国土交通省",
+   "published": "2022-03-29",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "遠隔臨場"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "対象工事、費用の扱い、確認項目ごとの適用の目安を示す。映像や音だけで判定できない項目は区別している。"
+  },
+  {
+   "url": "https://mbiz.heraldcorp.com/article/10958982",
+   "title": "大宇建設が自律測量ロボットと図面解析AIを推進",
+   "source": "大宇建設",
+   "published": "2026-12-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "測量ロボット",
+    "図面解析"
+   ],
+   "region": "アジア",
+   "used": "主な話題",
+   "summary": "開発中の自律測量ロボットと、プラント図面の計器や配管の接続を読むAIを紹介。図面解析は技術者が最終確認する。効果の数値はない。"
+  },
+  {
+   "url": "https://techfundingnews.com/thermosphr-raises-9m-building-energy-autopilot/",
+   "title": "ビル空調を自動調整するAI企業が900万ユーロ調達",
+   "source": "Thermosphr",
+   "published": "2026-12-02",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "スマートビル",
+    "空調自動制御"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "既存の中央監視につなぎ、天気予報などから需要を予測して機器設定を更新する。平均30%の省エネは会社の説明。"
+  },
+  {
+   "url": "https://build-up.ec.europa.eu/en/resources-and-tools/articles/what-makes-building-smart-technologies-driving-energy-efficiency",
+   "title": "欧州の指令が求める建物の自動制御システムの解説",
+   "source": "BUILD UP",
+   "published": "2025-03-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "空調自動制御"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "改正指令では、住宅以外で設備出力290kW超は2024年末から、70kW超は2029年末までに、実施可能な場合は自動制御システムを備える。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000127.000185093.html",
+   "title": "注文書を読み取り受注入力するAIエージェント",
+   "source": "ゴムマリ",
+   "published": "2026-12-03",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "受注入力"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "形式の違う注文書から品番や単価を読み、台帳と照合して取込データを作る。不一致は人が判断する。精度の数値はない。"
+  },
+  {
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+   "title": "AIエージェントの費用を可視化する機能",
+   "source": "Amazon Web Services",
+   "published": "2026-12-01",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェント費用管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "利用単位ごとの推定費用と内訳を示し、しきい値で警告する。プレビュー版で米国の3リージョンが対象。"
+  },
+  {
+   "url": "https://ascii.jp/elem/000/004/457/4457545/",
+   "title": "建物OSを軸にした自律型ビルの展示",
+   "source": "ソフトバンク",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "設備やセンサーのデータを建物OSに集める構想を展示。開発中のAIは今年度末までのベータ版提供が目標。"
+  },
+  {
+   "url": "https://www.re-port.net/article/news/0000083522/",
+   "title": "ヒューマノイドによる荷役作業をオフィスで検証",
+   "source": "三菱地所",
+   "published": "2026-12-02",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ヒューマノイド",
+    "ロボット連携"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "二足歩行型と車輪型の2機種で運搬や配置の作業を公開。初期の検証で、性能や導入時期は示されていない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000024.000136146.html",
+   "title": "工務店向けにボタン操作で使えるAIを提供",
+   "source": "Make House",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "見積",
+    "工程管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "営業や見積など6分野の質問をボタンで選ぶと文書や集計を出力する。精度や効果の数値はない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000430.000041550.html",
+   "title": "SalesforceとAWSがAI業務ツールの連携を拡大",
+   "source": "セールスフォース・ジャパン",
+   "published": "2026-12-04",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "データ基盤"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "営業情報や分析データをAWSのAIツールから使う連携などを発表。提供段階は機能ごとに異なる。"
+  },
+  {
+   "url": "https://www.proptechbuzz.com/blog/kimco-realty-vendor-compliance-mri-paymode",
+   "title": "協力会社の保険確認と支払いを連動させた事例",
+   "source": "NetVendor",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "PM/BM"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "保険の期限切れを検知すると請求の支払いを保留する仕組みの導入事例。販売会社側の紹介記事で、効果は自社の数値。"
+  },
+  {
+   "url": "https://wisevoter.com/world/2026/12/04/ten-questions-future-intelligent-buildings",
+   "title": "知能化建物の研究課題を10問に整理した論文の紹介",
+   "source": "Wisevoter",
+   "published": "2026-12-04",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "省エネやデータ保護などの未解決の問いを整理し、利用者中心の設計を訴える論文の紹介記事。実測値はない。"
+  }
+ ]
+}
