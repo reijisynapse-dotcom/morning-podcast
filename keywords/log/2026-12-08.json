@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-08",
+ "seen": [
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "Amazon Web Services",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "Amazon Web Services",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Amazon Web Services",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+  },
+  {
+   "term": "業務知識グラフ",
+   "theme": "データ基盤・オントロジー",
+   "source": "Amazon Web Services",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "Databricks",
+   "url": "https://www.databricks.com/blog/announcing-ga-genie-ontology"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "大林組",
+   "url": "https://www.obayashi.co.jp/news/detail/news20261201_1.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "大林組",
+   "url": "https://www.obayashi.co.jp/news/detail/news20261201_1.html"
+  },
+  {
+   "term": "ビル遠隔監視",
+   "theme": "不動産・ビル管理DX",
+   "source": "大林組",
+   "url": "https://www.obayashi.co.jp/news/detail/news20261201_1.html"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "source": "CONOC",
+   "url": "https://prtimes.jp/main/html/rd/p/000000086.000012493.html"
+  },
+  {
+   "term": "資材単価・仕入れ見積",
+   "theme": "建設DX・AX",
+   "source": "CONOC",
+   "url": "https://prtimes.jp/main/html/rd/p/000000086.000012493.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "All3",
+   "url": "https://www.constructionbriefing.com/news/four-legged-construction-robots-set-for-live-site-debut/8138235.article"
+  },
+  {
+   "term": "オフサイト建築",
+   "theme": "建設DX・AX",
+   "source": "All3",
+   "url": "https://www.constructionbriefing.com/news/four-legged-construction-robots-set-for-live-site-debut/8138235.article"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+   "title": "AWSが業務知識のグラフを作るAWS Contextを一般提供",
+   "source": "Amazon Web Services",
+   "published": "2026-12-01",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "オントロジー",
+    "業務知識グラフ",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "データや文書から用語の意味やルールを表すグラフを作り、エージェントがMCPで参照する。変更は方針と人の確認で管理し、提供は米国2地域とアイルランド。"
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+   "title": "AWSがエージェント向けのデータ新機能を解説",
+   "source": "Amazon Web Services",
+   "published": "2026-12-02",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "手書きの指示で業務の文脈を与える限界を背景に挙げる。BBVAの試験で正答率が54%から最大97%になったとの担当者の話を掲載している。"
+  },
+  {
+   "url": "https://aws.amazon.com/data/context/features/",
+   "title": "AWS Contextの機能と対応データ源",
+   "source": "Amazon Web Services",
+   "published": null,
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "オントロジー"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "対応する構造化データと文書の接続先、自動構築の手がかり、人によるレビュー、利用者権限に沿った絞り込みを示す。オントロジー機能はプレビュー。"
+  },
+  {
+   "url": "https://dev.classmethod.jp/en/articles/20261201-aws-context-is-now-generally-available/",
+   "title": "AWS Contextの一般提供と料金・接続の解説",
+   "source": "クラスメソッド",
+   "published": "2026-12-02",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "接続方法やMCPのツール、料金体系を整理。一部のグラフ作成と保存は無料で、検索などの操作は従量課金と説明している。"
+  },
+  {
+   "url": "https://www.databricks.com/blog/announcing-ga-genie-ontology",
+   "title": "DatabricksがGenie Ontologyを一般提供",
+   "source": "Databricks",
+   "published": "2026-11-11",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "エージェント向けの業務知識の層を一般提供。知識を学習しつつ人が定義を統制する仕組みで、一部の接続機能はベータ。"
+  },
+  {
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-context--ontology-accelarator-generally-available/",
+   "title": "AWSがオントロジー作成を支援するOSSを公開",
+   "source": "Amazon Web Services",
+   "published": "2026-07-31",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "AIがオントロジーの草案を作り、専門家が確認して知識グラフに保存するオープンソースのツールを公開した。"
+  },
+  {
+   "url": "https://www.obayashi.co.jp/news/detail/news20261201_1.html",
+   "title": "大林組とオプライゾンがクラウド型ビル管理システムを開発",
+   "source": "大林組",
+   "published": "2026-12-01",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "スマートビル",
+    "ビル遠隔監視"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "空調や電力などの運転データをクラウドに集め、複数ビルを遠隔で監視・制御する。既存の中央監視を更新せず接続でき、効果の数値や料金は示されていない。"
+  },
+  {
+   "url": "https://www.obayashi.co.jp/news/detail/news20230320_3.html",
+   "title": "大林組と日立ソリューションズが合弁会社オプライゾンを設立",
+   "source": "大林組",
+   "published": "2023-04-05",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "スマートビル向けサービスを担う合弁会社を2023年に設立。システムの導入支援から運用・保守までを手がけるとした。"
+  },
+  {
+   "url": "https://www.obayashi.co.jp/news/detail/news20221003_1.html",
+   "title": "大林組がスマートビル基盤WELCS placeを開発",
+   "source": "大林組",
+   "published": "2022-10-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "複数企業と連携し、データでつながる複数のアプリを一つの画面で動かすスマートビル基盤を開発した。"
+  },
+  {
+   "url": "https://japan-ai.co.jp/news/press/2026/12/20261207/",
+   "title": "建設向けの概算提示と仕入れ単価管理のAIエージェント",
+   "source": "JAPAN AI",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "見積",
+    "資材単価・仕入れ見積",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "過去の見積書から概算を示すエージェントと、請求書から単価表を作るエージェントを提供開始。結果は下書きで、最終判断は利用者が行う。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000086.000012493.html",
+   "title": "CONOCが見積と仕入れのAIエージェントを提供開始",
+   "source": "CONOC",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "見積",
+    "資材単価・仕入れ見積"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "参照できる工事が5件未満なら金額を出さない。まず対象を限って提供し、料金や精度の数値は示されていない。"
+  },
+  {
+   "url": "https://www.constructionbriefing.com/news/four-legged-construction-robots-set-for-live-site-debut/8138235.article",
+   "title": "All3が四足の施工ロボットをドイツの現場へ投入予定",
+   "source": "Construction Briefing",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "オフサイト建築"
+   ],
+   "region": "欧州",
+   "used": "短信",
+   "summary": "2027年から可搬100kgの四足ロボットを展開する計画。費用や工期の削減率は会社の主張で、最初の案件は見込み段階。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000158.000007782.html",
+   "title": "賃貸管理の入居者電話をAIが一次受けする実証",
+   "source": "アンビションDXホールディングス",
+   "published": "2026-11-12",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "修繕などの電話をAIが聞き取り、必要に応じて人に引き継ぐ実証を開始。本格導入の時期は示されていない。"
+  }
+ ]
+}
