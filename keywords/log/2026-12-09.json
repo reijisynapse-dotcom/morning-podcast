@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-09",
+ "seen": [
+  {
+   "term": "無人化施工",
+   "theme": "建設DX・AX",
+   "source": "日刊建設工業新聞",
+   "url": "https://www.decn.co.jp/?p=190352"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "日刊建設工業新聞",
+   "url": "https://www.decn.co.jp/?p=190352"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "パナソニック エレクトリックワークス",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/07/news072.html"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "パナソニック エレクトリックワークス",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/07/news072.html"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "source": "大成建設",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/08/news057.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "大成建設",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/08/news057.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "ITmedia NEWS",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Salesforce",
+   "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+  },
+  {
+   "term": "エージェント費用管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "Salesforce",
+   "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+  },
+  {
+   "term": "オフサイト建築",
+   "theme": "建設DX・AX",
+   "source": "日刊建設工業新聞",
+   "url": "https://www.decn.co.jp/?p=190386"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "日刊建設工業新聞",
+   "url": "https://www.decn.co.jp/?p=190386"
+  },
+  {
+   "term": "BIM図面審査",
+   "theme": "建設DX・AX",
+   "source": "Dubai Municipality",
+   "url": "https://www.emirates247.com/uae/dubai-municipality-to-issue-ai-powered-villa-building-permits-in-seconds-from-2027/8598"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "Propii",
+   "url": "https://lifestyle.capitolhilltimes.com/story/1054324/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imns-single-family-rental-west/"
+  },
+  {
+   "term": "入退去点検",
+   "theme": "不動産・ビル管理DX",
+   "source": "Propii",
+   "url": "https://lifestyle.capitolhilltimes.com/story/1054324/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imns-single-family-rental-west/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.decn.co.jp/?p=190352",
+   "title": "筑波大・土研などが複数建機の自動施工を公開実証",
+   "source": "日刊建設工業新聞",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工",
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "造成現場で建機4台を自動で動かし、掘削から敷きならしまでを実施した。発注から建機制御までを一貫させた。締め固めは今後の課題。"
+  },
+  {
+   "url": "https://www.kensetsunews.com/archives/1318842",
+   "title": "建機への指示書式と制御信号の共通化を現場で実証",
+   "source": "建設通信新聞",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "建機の種類や作業順を共通書式で指示し、共通制御信号で4台を動かした。現場の土工量のうち370立方メートル分で挑戦した。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2509/03/news063.html",
+   "title": "2025年の複数建機による自動施工の公開実験",
+   "source": "ITmedia BUILT",
+   "published": "2025-09-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "土木研究所の実験フィールドで公開。各社の独自開発が普及の壁とされ、共通の指示書式と制御信号を提案した。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/07/news072.html",
+   "title": "図面から電設記号を拾うAI「Pick Buddy」",
+   "source": "パナソニック エレクトリックワークス",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "見積",
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "PDF図面の記号をAIが検出し人が確認する。同社検証で拾い出し時間を約44%削減。12月15日開始予定で月額5000円から。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/08/news057.html",
+   "title": "大成建設が植栽に自動給水する自走ロボットを開発",
+   "source": "大成建設",
+   "published": "2026-12-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携",
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "エレベーターやセキュリティゲートと連携して複数階を巡回し、専用の接続口を介して植栽へ給水する。1施設で稼働。"
+  },
+  {
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+   "title": "AI大手など4社がエージェントの相互運用で協力",
+   "source": "ITmedia NEWS",
+   "published": "2026-12-08",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "知識の置き場、手順や指示、成果物を複数のエージェントで使えるようにする取り組み。仕様や日程は示されていない。"
+  },
+  {
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news078.html",
+   "title": "AIエージェントの課金と相互運用に関する2027年予測",
+   "source": "Forrester",
+   "published": "2026-12-07",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェント費用管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "相互運用の標準が未熟で、複数アプリをまたぐ自律型エージェントの利用企業は10%未満にとどまると予測する。"
+  },
+  {
+   "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+   "title": "Salesforceが外部エージェント利用の料金体系を公表",
+   "source": "Salesforce",
+   "published": "2026-12-02",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェント費用管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "個人向けは対象版で追加料金なし（回数枠あり）、組織を代表するエージェントは操作ごとの従量課金。現時点では未課金。"
+  },
+  {
+   "url": "https://www.decn.co.jp/?p=190386",
+   "title": "政府が成長分野の建設工事の供給力確保策を決定",
+   "source": "日刊建設工業新聞",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "見積",
+    "BIM",
+    "オフサイト建築"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "相談窓口の設置、BIMの前倒し活用、オフサイト施工の促進などを盛り込んだ。電気工事の労務費相場も調査する。"
+  },
+  {
+   "url": "https://www.emirates247.com/uae/dubai-municipality-to-issue-ai-powered-villa-building-permits-in-seconds-from-2027/8598",
+   "title": "ドバイが戸建て住宅の建築許可審査にAIを導入へ",
+   "source": "Dubai Municipality",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM図面審査",
+    "図面解析"
+   ],
+   "region": "中東",
+   "used": "短信",
+   "summary": "AIが設計図を確認して誤りや規則への適合を調べる。2027年1〜3月の開始予定。冒頭部分のみ確認。"
+  },
+  {
+   "url": "https://lifestyle.capitolhilltimes.com/story/1054324/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imns-single-family-rental-west/",
+   "title": "賃貸の修繕受付と退去精算を支援するAIを展示",
+   "source": "Propii",
+   "published": "2026-12-07",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕受付",
+    "入退去点検",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "入居者の文章や動画、電話から作業指示を作り、訪問の要否を判断すると自社発表で説明している。"
+  },
+  {
+   "url": "https://wisevoter.com/world/2026/12/08/trimble-connect-scheduling-ai-launch",
+   "title": "Trimbleの工程作成AIを紹介する記事",
+   "source": "Trimble",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "プロジェクト管理"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "既存の工程表を取り込み現場データと結ぶ機能を北米で提供と紹介。同社の発表自体は11月で、新規性が薄く見送った。"
+  },
+  {
+   "url": "https://www.yardi.com/news/press-releases/yardi-delivers-ai-agents-for-every-multifamily-role-and-workflow/",
+   "title": "Yardiが集合住宅向けのAIエージェントを拡充",
+   "source": "Yardi",
+   "published": "2026-06-15",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "募集、入居者対応、保守、経理にエージェントを提供するとの6月の発表。"
+  },
+  {
+   "url": "https://constructionlinks.ca/news/contech-weekly-187-ai-agents-in-construction/",
+   "title": "建設テックの週次まとめ",
+   "source": "Construction Links",
+   "published": "2026-12-06",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "内装の数量拾いや工程作成のAIエージェントなど、各社の発表を一覧にしている。"
+  },
+  {
+   "url": "https://bricks-bytes.com/funding-ma/latest-construction-technology-funding-rounds-7th-dec-2026/",
+   "title": "建設テックの資金調達の週次まとめ",
+   "source": "Bricks & Bytes",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "無人化施工"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "遠隔監督の建機で土工を請け負う企業など、6件の資金調達を紹介している。"
+  },
+  {
+   "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+   "title": "Salesforceが外部AIからの接続基盤を拡張",
+   "source": "Salesforce",
+   "published": "2026-12-03",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "MCPサーバーなどの提供予定と、パートナー企業との連携を発表した。"
+  },
+  {
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+   "title": "AWSのエージェント関連発表をIDCが分析",
+   "source": "IDC",
+   "published": "2026-12-07",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "エージェントの成果は権限や管理の設計に左右されるとの見方を紹介。会員限定で途中まで確認。"
+  }
+ ]
+}
