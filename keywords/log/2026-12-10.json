@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-10",
+ "seen": [
+  {
+   "term": "大規模修繕の発注",
+   "theme": "不動産・ビル管理DX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/house03_hh_000288.html"
+  },
+  {
+   "term": "PM/BM",
+   "theme": "不動産・ビル管理DX",
+   "source": "公正取引委員会",
+   "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/sep/260928_daiyon.manshon.html"
+  },
+  {
+   "term": "既存建物の活用",
+   "theme": "不動産・ビル管理DX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/house03_hh_000287.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "KDDIスマートドローン",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news076.html"
+  },
+  {
+   "term": "屋内点検ドローン",
+   "theme": "不動産・ビル管理DX",
+   "source": "KDDIスマートドローン",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news076.html"
+  },
+  {
+   "term": "危険予知",
+   "theme": "建設DX・AX",
+   "source": "リバスタ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news067.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "リバスタ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news067.html"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "Miter",
+   "url": "https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Miter",
+   "url": "https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "日刊建設工業新聞",
+   "url": "https://www.decn.co.jp/?p=190585"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "Buildots",
+   "url": "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html"
+  },
+  {
+   "term": "修繕手配",
+   "theme": "不動産・ビル管理DX",
+   "source": "いい生活",
+   "url": "https://voix.jp/biz/?p=182681"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "いい生活",
+   "url": "https://voix.jp/biz/?p=182681"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "日立ソリューションズ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/07/news046.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.mlit.go.jp/report/press/house03_hh_000288.html",
+   "title": "マンション大規模修繕の発注適正化検討会、第2回を開催へ",
+   "source": "国土交通省",
+   "published": "2026-12-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "大規模修繕の発注",
+    "PM/BM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "12月10日に第2回会合を開く。事務局の個別ヒアリング結果や関係団体・有識者ヒアリングが議題。非公開で、資料は後日公開予定。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/house03_hh_000280.html",
+   "title": "マンション大規模修繕の発注適正化検討会を設置",
+   "source": "国土交通省",
+   "published": "2026-09-29",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "大規模修繕の発注"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "管理組合が留意すべき事項と適切な事業者の確保策を議論する検討会を設置し、10月19日に第1回を開くと発表した。"
+  },
+  {
+   "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/sep/260928_daiyon.manshon.html",
+   "title": "関東のマンション大規模修繕工事の受注調整に排除措置命令",
+   "source": "公正取引委員会",
+   "published": "2026-09-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "大規模修繕の発注",
+    "PM/BM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "設計コンサル業者に委託して発注される修繕工事で、施工業者が受注予定者を決めていたと認定。コンサル業者が予算情報を伝え、受注額の一定割合の手数料を受け取っていた。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/house03_hh_000287.html",
+   "title": "マンションストック長寿命化等モデル事業、第3回で9件採択",
+   "source": "国土交通省",
+   "published": "2026-12-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "既存建物の活用"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "高経年マンションの再生や長寿命化の先導的な取り組みを支援する事業で、19件の応募から9件を採択した。"
+  },
+  {
+   "url": "https://conshift.net/2026/10/20/post-1407/",
+   "title": "修繕談合を受け国交省の検討会が初会合",
+   "source": "Conshift",
+   "published": "2026-10-20",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "大規模修繕の発注"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "課徴金総額約16億円、171棟の公表、2017年の注意喚起、設計監理方式が約8割という調査結果などを整理している。"
+  },
+  {
+   "url": "https://f-mikata.jp/rosette-657",
+   "title": "修繕談合と大規模修繕の発注の今後",
+   "source": "不動産会社のミカタ",
+   "published": "2026-10-23",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "大規模修繕の発注"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "検討会の初会合と公取委の処分を解説。中間とりまとめは2027年3月下旬ごろの予定とし、設計監理方式の割合なども紹介している。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news076.html",
+   "title": "屋内点検用の小型AIドローン、予約受付を開始",
+   "source": "KDDIスマートドローン",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "屋内点検ドローン"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "重さ785グラムで約40センチの開口部を通過でき、暗所飛行や上空での携帯回線に対応。橋梁や風車の内部で検証した。発売は2027年2月以降の予定で価格は未公表。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news067.html",
+   "title": "現場カメラの画像を建設現場のサイネージに自動表示",
+   "source": "リバスタ",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "危険予知",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "リバスタのサイネージとセーフィーのクラウド録画を連携し、朝礼や危険予知活動で現場画像を共有できるようにする。提供は2027年初頭の予定。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html",
+   "title": "米マイター、建設会社の給与・原価事務を担うAIを発表",
+   "source": "Miter",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "給与、勤怠、原価のデータを使い、質問への回答や一括更新を行うAI助手を既存利用者に無償提供。変更前に人の承認を待ち、変更履歴を記録する。"
+  },
+  {
+   "url": "https://www.decn.co.jp/?p=190585",
+   "title": "成長戦略実行計画案に建設人材確保とフィジカルAI導入",
+   "source": "日刊建設工業新聞",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "政府が実行計画案をまとめ、建設分野の人材確保やフィジカルAIの導入推進を明記した。2030年までに技術者・事務の業務4.8万人分の削減を目標とする。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
+   "title": "建設の全案件を同じ基準で記録するデータ基盤を提供",
+   "source": "Buildots",
+   "published": "2026-12-01",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "複数の工事の進捗データを同じ方法で計測・比較できる企業向けの基盤を提供開始した。AI分析役が全案件のデータを横断して答えられるようにした。"
+  },
+  {
+   "url": "https://voix.jp/biz/?p=182681",
+   "title": "いい生活、退去立会から修繕発注までを一元管理するサービス",
+   "source": "いい生活",
+   "published": "2026-11-24",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕手配",
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "退去立会の精算入力と電子署名、協力会社への一括見積依頼と発注を一つの仕組みで扱う。見積書のAI-OCR取り込みは2026年度中の予定。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/07/news046.html",
+   "title": "日立ソリューションズ、建設文書の転記をAIが提案し根拠も記録",
+   "source": "日立ソリューションズ",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "帳票と引用元の資料を登録すると、AIが記入項目と転記内容を提案し、引用元と修正履歴を確認できる。人が1項目ずつ採否を判断する方式。"
+  }
+ ]
+}
