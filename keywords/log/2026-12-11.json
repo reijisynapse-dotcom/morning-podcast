@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-11",
+ "seen": [
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "MetaMoJi",
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "MetaMoJi",
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html"
+  },
+  {
+   "term": "危険予知",
+   "theme": "建設DX・AX",
+   "source": "MetaMoJi",
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html"
+  },
+  {
+   "term": "施工計画書",
+   "theme": "建設DX・AX",
+   "source": "MetaMoJi",
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html"
+  },
+  {
+   "term": "要件定義",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "バク",
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000181649.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Google",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+  },
+  {
+   "term": "エージェントの権限管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "Google",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "Propii",
+   "url": "https://www.einpresswire.com/article/961029365/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imn-s-single-family-rental-west"
+  },
+  {
+   "term": "修繕受付",
+   "theme": "不動産・ビル管理DX",
+   "source": "Propii",
+   "url": "https://www.einpresswire.com/article/961029365/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imn-s-single-family-rental-west"
+  },
+  {
+   "term": "入退去点検",
+   "theme": "不動産・ビル管理DX",
+   "source": "Propii",
+   "url": "https://www.einpresswire.com/article/961029365/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imn-s-single-family-rental-west"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "竹中工務店",
+   "url": "https://www.takenaka.co.jp/news/2026/12/01/"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "竹中工務店",
+   "url": "https://www.takenaka.co.jp/news/2026/12/01/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "Construction Dive",
+   "url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/"
+  },
+  {
+   "term": "墨出し",
+   "theme": "建設DX・AX",
+   "source": "Construction Dive",
+   "url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/"
+  },
+  {
+   "term": "プロジェクト管理",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "ALICE Technologies",
+   "url": "https://www.constructiondive.com/press-release/20261202-alice-technologies-launches-alice-agent-to-build-refine-and-configure-con-1/"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "Buildots",
+   "url": "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html"
+  },
+  {
+   "term": "検針",
+   "theme": "不動産・ビル管理DX",
+   "source": "ノブシテック",
+   "url": "https://news.dellows.jp/1410138/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html",
+   "title": "メタモジが建設AI「デッカイ」の開発構想を発表",
+   "source": "MetaMoJi",
+   "published": "2026-12-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "技能継承",
+    "施工管理",
+    "危険予知",
+    "施工計画書"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "次世代の施工管理アプリに組み込む建設AIの構想。施工計画書の作成や設計図書の照合を支援し、承認時のベテランの判断を構造化して若手が再利用できるようにする。試行企業の募集を開始、提供時期と価格は未定。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000181649.html",
+   "title": "要件定義AIエージェント「コバク」、NTTデータグループで実証",
+   "source": "バク",
+   "published": "2026-12-08",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "要件定義",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "数理最適化や量子アニーリングなど専門分野の開発で約4か月の実証を行い、要件の構造化に適用できる可能性を確認したと発表。結果は定性的で数値や価格は示されていない。"
+  },
+  {
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "title": "グーグルがWorkspaceにGeminiエージェントと「ミニ」を導入（英語）",
+   "source": "Google",
+   "published": "2026-12-09",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェントの権限管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "目的を伝えると複数のアプリをまたいで作業を進めるエージェントと、部署や役割ごとの専用エージェント「ミニ」を発表。チーム用のミニは専用アカウントを持ち、共有されたデータだけを扱う。ミニは試験提供で価格は非公表。"
+  },
+  {
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+   "title": "Geminiエージェントを企業に広く提供（英語）",
+   "source": "Google",
+   "published": "2026-12-09",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "CEOによる発表。企業向けのGeminiエージェントを世界で段階的に提供すると説明し、導入企業の例を挙げた。"
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+   "title": "Geminiエージェントの新機能と管理機能（英語）",
+   "source": "Google",
+   "published": "2026-12-09",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェントの権限管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "管理画面での承認ルール、利用量と費用、監査記録の確認、対象プラン、他社モデルの選択などを説明。ミニの提供時期の記述はWorkspaceのページと少し異なる。"
+  },
+  {
+   "url": "https://www.einpresswire.com/article/961029365/propii-shows-ai-maintenance-workflows-and-a-move-out-dispute-and-collections-center-at-imn-s-single-family-rental-west",
+   "title": "米プロピー、戸建て賃貸の修繕対応AIと退去精算機能を紹介（英語）",
+   "source": "Propii",
+   "published": "2026-12-07",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付",
+    "入退去点検"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "入居者の動画やメッセージからAIが作業依頼と原因の見立て、部品と人件費の見積もりを示し、持ち主の承認で発注する。退去時の点検結果を記録し費用の争いに使う。効果の数値や価格はない。"
+  },
+  {
+   "url": "https://www.takenaka.co.jp/news/2026/12/01/",
+   "title": "竹中工務店がAIエージェントでビル管理業務の効率化を実証",
+   "source": "竹中工務店",
+   "published": "2026-12-01",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "スマートビル",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "東京本店で約3万5000点の設備データを使い、AIが報告書を作成して職員が承認する実証を実施。月次のエネルギー報告は約8時間から確認約5分に。未使用の会議室予約578件を自動で取り消した。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/",
+   "title": "米DPRの現場ロボット導入担当者へのインタビュー（英語）",
+   "source": "Construction Dive",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "墨出し"
+   ],
+   "region": "米国",
+   "used": "短信",
+   "summary": "墨出しロボットと現況記録に注力し、自律重機は価値が不明確として大規模導入していない。社内専門家への相談、安全な場での検証、現場の一部での試行という順に進めると語った。"
+  },
+  {
+   "url": "https://www.constructiondive.com/press-release/20261202-alice-technologies-launches-alice-agent-to-build-refine-and-configure-con-1/",
+   "title": "工程表を言葉で編集するAIエージェントの一般提供（英語）",
+   "source": "ALICE Technologies",
+   "published": "2026-12-03",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "プロジェクト管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "建設工程の変更を自然な言葉で指示すると変更案を作り、計画担当者の承認後に反映する機能を既存利用者に追加料金なしで提供。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
+   "title": "建設会社の全案件を同じ尺度でそろえるデータ基盤（英語）",
+   "source": "Buildots",
+   "published": "2026-12-01",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "複数の工事を同じ方法で計測し、会社全体の記録としてそろえてAIで比較・質問できるようにする製品を発表。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000037.000166783.html",
+   "title": "図面から工程の配置図を自動で作るAIエージェント",
+   "source": "KENCOPA",
+   "published": "2026-11-24",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "2次元図面から作業範囲やクレーン、資材の配置を図に起こす機能を発表。削減効果は聞き取りによる見込みで、提供は今年度中の予定。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000158.000007782.html",
+   "title": "賃貸管理でAIが入居者の電話を一次受付する実証",
+   "source": "アンビションDXホールディングス",
+   "published": "2026-11-12",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "修繕や故障の連絡をAIが受けて要点を聞き取り、必要に応じて人に引き継ぐ実証を開始。期間や成果の数値は示されていない。"
+  },
+  {
+   "url": "https://proptechconnect.com/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute",
+   "title": "既存ビルの余った電力と床をAIの計算拠点に（英語）",
+   "source": "PropTech Connect",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "既存建物の活用"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "商業ビルの余剰電力と空き床にGPU設備を置く事業の会社が4100万ドルを調達したと報じた。拠点数や顧客は非公表。"
+  },
+  {
+   "url": "https://news.dellows.jp/1410138/",
+   "title": "ビルメンテナンス会社向けの作業管理と検針のAIサービス",
+   "source": "ノブシテック",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "検針",
+    "PM/BM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "定期清掃や点検の月間予定づくりと、スマートフォンでの検針記録を支援するサービス。検針は100メーターあたり月3000円。"
+  }
+ ]
+}
