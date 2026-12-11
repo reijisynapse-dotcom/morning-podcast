@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-12",
+ "seen": [
+  {
+   "term": "工程表",
+   "theme": "建設DX・AX",
+   "source": "ウェッブアイ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news062.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "ウェッブアイ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news062.html"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "ウェッブアイ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news062.html"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "エピックエーアイ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000136350.html"
+  },
+  {
+   "term": "AI警備",
+   "theme": "不動産・ビル管理DX",
+   "source": "三井不動産",
+   "url": "https://www.media-ir.com/news/?p=191008"
+  },
+  {
+   "term": "ビル遠隔監視",
+   "theme": "不動産・ビル管理DX",
+   "source": "三井不動産",
+   "url": "https://www.media-ir.com/news/?p=191008"
+  },
+  {
+   "term": "工程表",
+   "theme": "建設DX・AX",
+   "source": "トリンブル",
+   "url": "https://heavyequipmentguide.ca/article/45143/trimble-adds-ai-to-trimble-connect-platform"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "トリンブル",
+   "url": "https://heavyequipmentguide.ca/article/45143/trimble-adds-ai-to-trimble-connect-platform"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "バイルドッツ",
+   "url": "https://www.prnewswire.com/il/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://conshift.net/gov/mlit-physical-ai-consortium-kickoff-202611/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://conshift.net/gov/mlit-physical-ai-consortium-kickoff-202611/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "ヴォノヴィア",
+   "url": "https://www.vonovia.com/en/press/press-releases/2026/vonovia-supports-ai-innovation-in-the-property-sector-proptech-start-up-immoly-launches-a-management-platform-for-landlords"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "トリンブル",
+   "url": "https://aecmag.com/ai/trimble-adds-ai-driven-takeoff-and-estimating-tools-for-mep-contractors/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news062.html",
+   "title": "ウェッブアイが工程表AIを紹介、PDF工程表のデータ化と設備の詳細工程の生成",
+   "source": "ウェッブアイ",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "工程表",
+    "施工管理",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "PDFの工程表を編集可能なデータに変え、設備工事の階別の詳細工程や初期工程のたたき台を作るAIを紹介。各社データの活用範囲は検証中で、効果の数字や提供時期は示されていない。"
+  },
+  {
+   "url": "https://heavyequipmentguide.ca/article/45143/trimble-adds-ai-to-trimble-connect-platform",
+   "title": "トリンブルが建設クラウドにAIを追加、工程管理の機能を提供",
+   "source": "トリンブル",
+   "published": "2026-12-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "工程表",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "建設クラウドにAIの機能群を加え、工程管理は基準工程表と現場情報をつなぐ。別の記事は12月8日付で北米提供と伝え、日付と地域が食い違う。トリンブル自身の発表は確認できていない。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000136350.html",
+   "title": "エピックエーアイの検図AI「匠の検図」、検証が20社を超える",
+   "source": "エピックエーアイ",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "図面と仕様書などを読み、図面間の矛盾や社内基準との不一致を指摘する検図AI。採否の判断が次回に生きる。手戻り減少は狙いとして述べられ、実測の成果や価格は示されていない。"
+  },
+  {
+   "url": "https://www.media-ir.com/news/?p=191008",
+   "title": "三井不動産、警備ロボットとAIカメラを8拠点に順次導入",
+   "source": "三井不動産",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AI警備",
+    "ビル遠隔監視"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "警備ロボットの映像とAIカメラの異常検知を防災センターに集め、警備員が対応を判断する。名前が出た拠点は2つで、時期や費用、精度は示されていない。"
+  },
+  {
+   "url": "https://www.prnewswire.com/il/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
+   "title": "バイルドッツが全工事をそろえて比べる「エンタープライズ」を提供",
+   "source": "バイルドッツ",
+   "published": "2026-12-01",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤"
+   ],
+   "region": "米国",
+   "used": "短信",
+   "summary": "複数の工事を同じ物差しで記録し、他社の水準と比べられるようにする製品。利用企業は100社超とするが社名や成果の数字はない。12月1日の発表。"
+  },
+  {
+   "url": "https://conshift.net/gov/mlit-physical-ai-consortium-kickoff-202611/",
+   "title": "国交省が建設分野のフィジカルAIのコンソーシアムを設立（建設専門紙の報道）",
+   "source": "ConShift",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "官民学の組織が河川や道路の工事での自動建機やロボット活用を進める。11月25日時点で213者が登録、12月1日に設立総会の予定。総会の結果と国の発表は未確認。"
+  },
+  {
+   "url": "https://www.vonovia.com/en/press/press-releases/2026/vonovia-supports-ai-innovation-in-the-property-sector-proptech-start-up-immoly-launches-a-management-platform-for-landlords",
+   "title": "ヴォノヴィア支援の新興企業が賃貸管理のAIを開始",
+   "source": "ヴォノヴィア",
+   "published": "2026-08-13",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "ベルリンの新興企業が、小規模な家主向けに書類や手続きを自動で進めるAIの管理基盤を始める。8月の発表で古く、数字や提供時期もないため扱わなかった。"
+  },
+  {
+   "url": "https://aecmag.com/ai/trimble-adds-ai-driven-takeoff-and-estimating-tools-for-mep-contractors/",
+   "title": "トリンブル、設備工事の積算ソフトにAIの拾い出しを追加",
+   "source": "トリンブル",
+   "published": "2026-07-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "設備工事の積算ソフトに、記号の認識や数量の自動計算、自然な言葉での問い合わせを加えた。7月の記事で古いため扱わなかった。時間短縮の数字は会社の主張。"
+  }
+ ]
+}
