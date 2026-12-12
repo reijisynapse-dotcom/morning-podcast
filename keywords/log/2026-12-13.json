@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-13",
+ "seen": [
+  {
+   "term": "BIM図面審査",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001172.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001172.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "東洋建設",
+   "url": "https://www.toyo-const.co.jp/topics/technicalnews-28214"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "東洋建設",
+   "url": "https://www.toyo-const.co.jp/topics/technicalnews-28214"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "Benetics AI",
+   "url": "https://www.constructiondive.com/press-release/20261209-chatgpt-and-claude-get-access-to-jobsite-data-through-benetics-ai/"
+  },
+  {
+   "term": "オフサイト建築",
+   "theme": "建設DX・AX",
+   "source": "Stratus",
+   "url": "https://www.constructiondive.com/press-release/20261210-stratus-introduces-fabos-one-system-of-record-for-mep-and-industrial-fabri-1/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "Dwelly",
+   "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/ai-lettings-platform-plays-up-importance-of-tech-to-sector/"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Dwelly",
+   "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/ai-lettings-platform-plays-up-importance-of-tech-to-sector/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "日本情報クリエイト",
+   "url": "https://prtimes.jp/main/html/rd/p/000000288.000015053.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "清水建設",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html"
+  },
+  {
+   "term": "内訳を示す見積",
+   "theme": "建設DX・AX",
+   "source": "イタンジ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000014691.html"
+  },
+  {
+   "term": "粉じん対策",
+   "theme": "建設DX・AX",
+   "source": "東洋建設",
+   "url": "https://www.toyo-const.co.jp/topics/technicalnews-28214"
+  },
+  {
+   "term": "顔認証入退室",
+   "theme": "不動産・ビル管理DX",
+   "source": "ビットキー",
+   "url": "https://digimaga.jp/85664/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001172.html",
+   "title": "建築BIM環境整備部会を12月15日に開催",
+   "source": "国土交通省",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "BIM図面審査"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "第26回の部会を12月15日にウェブで開く。BIMのデータを使う審査の導入や標準化に向けた取り組みの報告が議題の予定。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/jutakukentiku/build/content/002028712.pdf",
+   "title": "BIM審査の取り組みと図面審査の半年の利用状況",
+   "source": "国土交通省",
+   "published": "2026-10-28",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM図面審査",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "4〜9月のBIM図面審査の相談と申請は70件。構造や省エネ、消防を含む利用は少なく、制度の利点は十分に発揮されていないと評価した。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/jutakukentiku/build/content/001989777.pdf",
+   "title": "BIM図面審査の仕組みと2026年度の取り組み",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM図面審査"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "PDF図書と誓約書、参考用のIFCを提出し、基準に沿って作った範囲は図面間の整合性確認を省略する仕組みを説明した部会資料。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001151.html",
+   "title": "BIMデータ審査の基本構想をとりまとめ",
+   "source": "国土交通省",
+   "published": "2026-09-18",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "BIM図面審査"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "BIMのデータそのものを使う建築確認の審査を2029年春に始めるための基本構想を公表した。"
+  },
+  {
+   "url": "https://www.toyo-const.co.jp/topics/technicalnews-28214",
+   "title": "生成AIで粉じんを判定し散水を自動制御",
+   "source": "東洋建設",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "車両の通過を検知し、カメラ画像を生成AIで判定して散水装置を動かす。現場実証で一連の動作を確認したが、精度などの数値は示していない。"
+  },
+  {
+   "url": "https://digital-construction.jp/news/3127",
+   "title": "文章の指示で現場映像を監視する仕組みを開発",
+   "source": "東洋建設",
+   "published": "2026-02-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "画像と言葉を扱うAIを使い、監視の条件を文章で指示できる映像分析システムを紹介した記事。"
+  },
+  {
+   "url": "https://www.constructiondive.com/press-release/20261209-chatgpt-and-claude-get-access-to-jobsite-data-through-benetics-ai/",
+   "title": "対話AIから現場データを読み書きする機能を提供",
+   "source": "Benetics AI",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "外部の対話AIから現場のタスクや図面、写真、書類を扱える接続機能を、有料プランの追加料金なしで提供すると発表した。"
+  },
+  {
+   "url": "https://www.constructiondive.com/press-release/20261210-stratus-introduces-fabos-one-system-of-record-for-mep-and-industrial-fabri-1/",
+   "title": "設備部材の工場製作を一元管理する仕組みを発表",
+   "source": "Stratus",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "オフサイト建築",
+    "BIM"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "3次元モデルから製作データを作り、材料計画から現場の取り付けまでをつなぐ。価格や提供開始日は示していない。"
+  },
+  {
+   "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/ai-lettings-platform-plays-up-importance-of-tech-to-sector/",
+   "title": "英国の賃貸会社がAIエージェントの効果を公表",
+   "source": "Dwelly",
+   "published": "2026-12-09",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "申し出から契約署名まで平均19日が11日になったなどとする自社データを示した。第三者の検証はない。"
+  },
+  {
+   "url": "https://thenextweb.com/news/dwelly-raises-170m-to-turn-uk-lettings-agencies-into-software",
+   "title": "賃貸会社を買収しAI化する事業の資金調達",
+   "source": "The Next Web",
+   "published": "2026-07-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "賃貸仲介会社を買収して自社ソフトに移す事業モデルと、1億7000万ドルの調達、管理物件数の自社説明を報じた。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000288.000015053.html",
+   "title": "賃貸管理ソフトと24時間駆け付けサービスを連携",
+   "source": "日本情報クリエイト",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "管理ソフトから駆け付けサービス会社へ契約や解約の情報を送れる機能を、12月1日から提供している。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news095.html",
+   "title": "設計事務所がBIM全社展開で新たな覚書",
+   "source": "オートデスク・梓設計",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "BIMの標準化と共通データ環境の整備を進め、蓄積データへのAI活用を検証する提携を結んだ。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00374.html",
+   "title": "技術者制度の検討会を12月15日に開催",
+   "source": "国土交通省",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "適正な施工確保のための技術者制度の第9回検討会を開く。施工管理の実態調査の概要などが議題の予定。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html",
+   "title": "四足の巡回ロボットを月額30万円程度で展開",
+   "source": "清水建設",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "事前の3次元スキャンをもとに現場を巡回し、資機材や進捗を把握するロボットの続報記事。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news081.html",
+   "title": "設計から施工へ渡すBIMデータを自動で確認",
+   "source": "大成建設",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "クラウド上のモデルを社内の指針に沿って自動で点検する仕組みを検証した。実務への展開はこれから。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000014691.html",
+   "title": "原状回復の工事見積をAIで読み取る機能",
+   "source": "イタンジ",
+   "published": "2026-08-27",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "内訳を示す見積"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "施工会社ごとに形式が違う見積のPDFを読み取り、修繕履歴のデータにする機能を提供した。"
+  },
+  {
+   "url": "https://digimaga.jp/85664/",
+   "title": "玄関に後付けする顔認証端末",
+   "source": "ビットキー",
+   "published": "2026-12-02",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "既設のスマートロックと連携する電池式の顔認証端末の発表を紹介した記事。出荷は2027年夏頃の予定とされる。"
+  }
+ ]
+}
