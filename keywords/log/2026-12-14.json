@@ -1,0 +1,473 @@
+{
+ "date": "2026-12-14",
+ "seen": [
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Web担当者Forum",
+   "url": "https://webtan.impress.co.jp/e/2026/12/11/53661"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/solutions/real-estate/"
+  },
+  {
+   "term": "仮想ステージング",
+   "theme": "不動産・ビル管理DX",
+   "source": "OpenAI",
+   "url": "https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work"
+  },
+  {
+   "term": "不動産オープンデータ",
+   "theme": "不動産・ビル管理DX",
+   "source": "エステートテクノロジーズ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000078.000050271.html"
+  },
+  {
+   "term": "価格推定",
+   "theme": "不動産・ビル管理DX",
+   "source": "エステートテクノロジーズ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000078.000050271.html"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "source": "コモングラウンド・コンソーシアム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000004.000187738.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "コモングラウンド・コンソーシアム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000004.000187738.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "ProjectTeam",
+   "url": "https://www.einpresswire.com/article/960709532/projectteam-inc-extends-ai-powered-construction-management-to-microsoft-365-copilot"
+  },
+  {
+   "term": "電子黒板",
+   "theme": "建設DX・AX",
+   "source": "ブラニュー",
+   "url": "https://prtimes.jp/main/html/rd/p/000000101.000031431.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "清水建設",
+   "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026050.html"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "アーキロイド",
+   "url": "https://www.zaikei.co.jp/releases/3744226/"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "建設通信新聞",
+   "url": "https://www.kensetsunews.com/archives/1318644"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.housingwire.com/articles/chatgpt-real-estate-agent-plugin/",
+   "title": "OpenAIが不動産仲介向けのプラグインを公開",
+   "source": "HousingWire",
+   "published": "2026-12-11",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント",
+    "仮想ステージング"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "住宅仲介向けに、紹介文作成や追客、期限管理などを外部サービスとつないで行う機能。業界団体の調査では、AIを毎日使うエージェントは23%。"
+  },
+  {
+   "url": "https://openai.com/business/solutions/real-estate/",
+   "title": "OpenAIの不動産向けChatGPTの紹介ページ",
+   "source": "OpenAI",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "不動産業向けの用途と連携アプリを紹介。出力は専門的な判断と会社の要件に照らして見直すよう案内している。"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work",
+   "title": "不動産の業務でChatGPTを使う手順",
+   "source": "OpenAI",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント",
+    "仮想ステージング"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "無料版を含むプランで利用できる。物件情報や日付の確認、加工画像への仮想ステージングの明記を求めている。"
+  },
+  {
+   "url": "https://inman.com/2026/12/11/openai-launches-chatgpt-for-real-estate",
+   "title": "不動産向けChatGPTへの業界の反応",
+   "source": "Inman",
+   "published": "2026-12-11",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "MLSの経営者が、回答の出典や物件を扱う会社の表示に懸念を示した。連携アプリは23。"
+  },
+  {
+   "url": "https://www.realestatenews.com/2026/12/10/chatgpt-for-real-estate-launches-with-popular-agent-tools",
+   "title": "不動産向けChatGPTと顧客管理ツールの連携",
+   "source": "Real Estate News",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "同じ発表の紹介。顧客管理サービスのログイン権限の範囲でデータを扱うと説明している。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000078.000050271.html",
+   "title": "日本の不動産データを生成AIから使う「Dr.Asset MCP」",
+   "source": "エステートテクノロジーズ",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ",
+    "価格推定"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "生成AIから価格推定や相場確認を行える接続機能を無料で提供。推定値は鑑定評価や価格査定ではないとしている。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00076.html",
+   "title": "国交省の地理空間MCPサーバー試作版",
+   "source": "国土交通省",
+   "published": "2026-02-26",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "不動産情報ライブラリの25種類のデータをAIで扱える試作版を公開した。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000004.000187738.html",
+   "title": "人・ロボット・AIの空間情報共有を目指す社団法人の設立",
+   "source": "コモングラウンド・コンソーシアム",
+   "published": "2026-12-07",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携",
+    "スマートビル",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "データ形式や座標、時刻をそろえる基盤を開発し、2027年度に10拠点以上の実験環境を目指す。"
+  },
+  {
+   "url": "https://www.kensetsunews.com/archives/1319260",
+   "title": "建設・不動産各社が参画する「環境AI」の団体",
+   "source": "建設通信新聞",
+   "published": "2026-12-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携",
+    "スマートビル"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "竹中工務店、東急、野村不動産ホールディングスなどが参画。12月7日時点で12の企業・団体が入会を申し込んだ。"
+  },
+  {
+   "url": "https://www.tokyu.co.jp/company/news/detail/59916.html",
+   "title": "渋谷の拠点に空間を重ねて共同作業する施設",
+   "source": "東急",
+   "published": "2026-01-27",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "離れた拠点の人が同じ空間にいるように共同作業する技術を、渋谷の拠点に設置した。"
+  },
+  {
+   "url": "https://webtan.impress.co.jp/e/2026/12/11/53661",
+   "title": "ビルコムが36体のAIエージェントを業務に活用",
+   "source": "Web担当者Forum",
+   "published": "2026-12-11",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "事業部門に沿って役割を分けた36体を運用。記者との面会数が約3倍になったと同社は説明している。"
+  },
+  {
+   "url": "https://www.einpresswire.com/article/960709532/projectteam-inc-extends-ai-powered-construction-management-to-microsoft-365-copilot",
+   "title": "建設管理ソフトがMicrosoft 365 Copilotに対応",
+   "source": "ProjectTeam",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "短信",
+   "summary": "Copilotから担当項目の確認や質疑書の作成ができる。利用者の権限の範囲で参照し、変更は履歴に残る。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000101.000031431.html",
+   "title": "CAREECON Plusの施工管理に電子黒板を追加",
+   "source": "ブラニュー",
+   "published": "2026-12-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "電子黒板"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "スマートフォン1台で黒板情報を合成した工事写真を撮れる。電子納品への対応時期は未定。"
+  },
+  {
+   "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026050.html",
+   "title": "清水建設の4足歩行の現場巡回ロボット",
+   "source": "清水建設",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "資機材や作業員の配置、工事の進み具合を確認する巡回ロボット。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news096.html",
+   "title": "竹中工務店のビルOSデータをAIエージェントが分析",
+   "source": "BUILT",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "月次のエネルギー報告の作業短縮や会議室予約の分析を実証。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/08/news086.html",
+   "title": "ビル設備とサービスロボットの連携サービスを海外展開",
+   "source": "三菱電機ビルソリューションズ",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携"
+   ],
+   "region": "アジア",
+   "used": "未使用",
+   "summary": "2027年4月にマレーシアなど4地域で発売予定。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://www.re-port.net/article/news/0000083617/",
+   "title": "三井不動産が警備ロボットとAIカメラを8拠点に導入",
+   "source": "三井不動産",
+   "published": "2026-12-10",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "人とロボットの役割を分けた警備体制を順次導入する。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000423.000014691.html",
+   "title": "賃貸管理システムにオーナー説明の支援機能",
+   "source": "イタンジ",
+   "published": "2026-07-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "修繕の対応履歴の表示と、オーナー向け説明文の提案機能を追加すると発表した。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000158.000007782.html",
+   "title": "賃貸管理の電話一次受付をAIで行う実証",
+   "source": "アンビションDXホールディングス",
+   "published": "2026-11-12",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "入居者の電話にAIが一次対応し、担当者へ引き継ぐ実証を始めた。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3744226/",
+   "title": "図面PDFから木造住宅を概算する「住宅積算AI」",
+   "source": "アーキロイド",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析",
+    "内訳を示す見積"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "木造2階建てまでの図面から数量を拾い内訳明細を作る。詳細見積の代わりにはならないとしている。"
+  },
+  {
+   "url": "https://news.build-app.jp/article/44233",
+   "title": "住宅積算AIと、図面からBIMを作るAIの紹介",
+   "source": "BuildApp News",
+   "published": "2026-12-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "住宅の概算サービスと、2D図面などから建物のBIMモデル案を作る機能を紹介している。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000164.000143568.html",
+   "title": "数量拾いと内訳書の検算を行う「積算AI」",
+   "source": "ジンベイ",
+   "published": "2026-12-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析",
+    "内訳を示す見積"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "図面から数量を拾い、内訳書との差を示す機能。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/10/news090.html",
+   "title": "住宅向けの積算代行サービス",
+   "source": "アンドパッド",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "図面特化AIの算出を人が全件確認する積算代行。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000014.000152114.html",
+   "title": "BIMモデル案を一括生成するAIの先行検証",
+   "source": "ACIMUS",
+   "published": "2026-06-17",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "専門家の確認を前提に、BIMモデル案を生成する機能の検証参加企業を募集した。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news094.html",
+   "title": "図面の数量拾いと調達を支援するクラウドの展示",
+   "source": "ONESTRUCTION",
+   "published": "2026-12-03",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "分散した図面や書類の検索、数量拾い、見積比較を支援するサービス。以前の回で紹介済み。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000412.000053429.html",
+   "title": "建設業向けAIエージェントに文書作成支援",
+   "source": "日立ソリューションズ",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "AIエージェント",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "施工計画書などの文書作成を支援する機能を追加した。"
+  },
+  {
+   "url": "https://www.kensetsunews.com/archives/1318644",
+   "title": "建設DXアワードで技術伝承AIが最優秀賞",
+   "source": "建設通信新聞",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "建設業向けの技術伝承AIが最優秀賞となり、ゼネコンとの実証を検討する権利を得た。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000074.000014770.html",
+   "title": "AI査定システムに賃料査定書の作成機能",
+   "source": "コラビット",
+   "published": "2025-09-12",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "査定システムに賃料査定書を作る機能を追加した。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000117.000031809.html",
+   "title": "賃貸仲介業務をAIで自動化する実証",
+   "source": "スペースリー",
+   "published": "2025-05-20",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "生成AIとAIエージェントで賃貸仲介の業務を自動化する実証を始めると発表した。"
+  }
+ ]
+}
