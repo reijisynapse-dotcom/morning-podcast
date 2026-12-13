@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "themes": [
   "建設DX・AX",
   "不動産・ビル管理DX",
@@ -8,8 +8,7 @@
   "AI駆動のプロジェクト管理・要件定義"
  ],
  "notes": [
-  "直近7日の観測は建設DX・AXと不動産・ビル管理DXに集中（126件中106件）。AIエージェント、データ基盤、プロジェクト管理・要件定義の曜日は、各テーマの語で追加検索して材料を厚くする。",
-  "発信元は国土交通省が8件で最多。省庁の新着確認に加え、民間・海外の一次情報も広げる。"
+  "直近7日の観測95件中73件が建設DX・AXと不動産・ビル管理DX。AI駆動のプロジェクト管理・要件定義は2件、データ基盤・オントロジーは7件なので、該当の曜日は国内・海外で言い換えた語でも追加検索し、材料を厚くする。"
  ],
  "proposals": [],
  "keywords": [
@@ -18,7 +17,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-12",
    "status": "active"
   },
   {
@@ -26,7 +25,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
    "status": "active"
   },
   {
@@ -34,7 +33,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-10",
    "status": "active"
   },
   {
@@ -42,7 +41,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-13",
    "status": "active"
   },
   {
@@ -50,7 +49,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-13",
    "status": "active"
   },
   {
@@ -58,7 +57,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-12",
    "status": "active"
   },
   {
@@ -66,7 +65,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": null,
+   "last_seen": "2026-12-10",
    "status": "active"
   },
   {
@@ -74,7 +73,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "status": "active"
   },
   {
@@ -82,7 +81,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-13",
    "status": "active"
   },
   {
@@ -90,7 +89,7 @@
    "theme": "AIエージェントの業務活用",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-13",
    "status": "active"
   },
   {
@@ -98,7 +97,7 @@
    "theme": "データ基盤・オントロジー",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-12",
    "status": "active"
   },
   {
@@ -106,7 +105,7 @@
    "theme": "データ基盤・オントロジー",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
    "status": "active"
   },
   {
@@ -114,7 +113,7 @@
    "theme": "AI駆動のプロジェクト管理・要件定義",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-11",
    "status": "active"
   },
   {
@@ -122,7 +121,7 @@
    "theme": "AI駆動のプロジェクト管理・要件定義",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-11",
    "status": "active"
   },
   {
@@ -130,7 +129,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-13",
    "status": "active",
    "initial": true
   },
@@ -139,7 +138,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-13",
    "status": "active",
    "initial": true
   },
@@ -148,7 +147,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-08",
    "status": "active",
    "initial": true
   },
@@ -157,7 +156,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-13",
    "status": "active",
    "initial": true
   },
@@ -166,7 +165,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "status": "active",
    "initial": true
   },
@@ -184,7 +183,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-11",
    "status": "active"
   },
   {
@@ -192,7 +191,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "status": "active"
   },
   {
@@ -200,7 +199,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-13",
    "status": "active"
   },
   {
@@ -208,7 +207,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "status": "active"
   },
   {
@@ -217,6 +216,46 @@
    "kind": "added",
    "added": "2026-12-06",
    "last_seen": "2026-12-06",
+   "status": "active"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-12-13",
+   "last_seen": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "term": "危険予知",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-12-13",
+   "last_seen": "2026-12-11",
+   "status": "active"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "kind": "added",
+   "added": "2026-12-13",
+   "last_seen": "2026-12-09",
+   "status": "active"
+  },
+  {
+   "term": "入退去点検",
+   "theme": "不動産・ビル管理DX",
+   "kind": "added",
+   "added": "2026-12-13",
+   "last_seen": "2026-12-11",
+   "status": "active"
+  },
+  {
+   "term": "エージェント費用管理",
+   "theme": "AIエージェントの業務活用",
+   "kind": "added",
+   "added": "2026-12-13",
+   "last_seen": "2026-12-09",
    "status": "active"
   }
  ]
