@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-15",
+ "seen": [
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "YSLソリューション",
+   "url": "https://yslappsmedia.chex.jp/news/202612-pressrelease/"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "YSLソリューション",
+   "url": "https://yslappsmedia.chex.jp/news/202612-pressrelease/"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "Quollio Technologies",
+   "url": "https://prtimes.jp/main/html/rd/p/000000045.000090718.html"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "Boomi",
+   "url": "https://it.impress.co.jp/articles/-/30110"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "Denodo",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420579/0/en/denodo-platform-9-6-expands-business-understanding-for-enterprise-ai.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Denodo",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420579/0/en/denodo-platform-9-6-expands-business-understanding-for-enterprise-ai.html"
+  },
+  {
+   "term": "空調自動制御",
+   "theme": "不動産・ビル管理DX",
+   "source": "Facilities Dive",
+   "url": "https://www.facilitiesdive.com/news/doe-makes-47m-available-for-hvac-other-building-innovations/877223/"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "日刊建設工業新聞",
+   "url": "https://www.decn.co.jp/?p=191070"
+  },
+  {
+   "term": "危険予知",
+   "theme": "建設DX・AX",
+   "source": "BUILT",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/14/news075.html"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "Business Standard",
+   "url": "https://business-standard.com/amp/economy/news/centre-looks-to-automate-building-plan-checks-with-ai-for-instant-approvals-126121401021_1.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "BUILT",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "ジンベイ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000164.000143568.html"
+  },
+  {
+   "term": "検針",
+   "theme": "不動産・ビル管理DX",
+   "source": "ノブシテック",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://yslappsmedia.chex.jp/news/202612-pressrelease/",
+   "title": "防火区画の貫通処理をBIMと施工管理アプリで管理",
+   "source": "YSLソリューション",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "竹中工務店など3社が、設備BIMと施工管理アプリを連携させる仕組みを開発。約40か所のモデルケースで管理と検査の時間が約4割減ったとする。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/common/001351092.pdf",
+   "title": "防火区画を貫通する管の構造に関する調査報告",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "貫通部には不燃材料、一定の管径、大臣認定のいずれかの対応が必要と整理した研究報告。認定では加熱で膨らむ充填材の利用が多い。"
+  },
+  {
+   "url": "https://www.kensetsunews.com/archives/1319257",
+   "title": "政府のAI行動計画で建設の導入目標と支援要件",
+   "source": "建設通信新聞",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2030年に建設業のAI導入率5割超を目標とし、大規模な支援事業では施工管理でのBIMやAIの活用を要件にしていく方針。"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420579/0/en/denodo-platform-9-6-expands-business-understanding-for-enterprise-ai.html",
+   "title": "Denodo Platform 9.6の発表",
+   "source": "Denodo",
+   "published": "2026-12-14",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "オントロジー",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "指標の定義と知識グラフを拡張し、業務手順をAIエージェントに渡す機能や利用量の把握を追加。提供時期と価格は示していない。"
+  },
+  {
+   "url": "https://it.impress.co.jp/articles/-/30110",
+   "title": "データ連携を担うエージェント群「Boomi Autopilot」",
+   "source": "Boomi",
+   "published": "2026-12-10",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "オントロジー",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "データの流れと依存関係をグラフで描き、連携の設計や運用を支援する。最初は監視のみで、権限と操作記録を管理する。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000045.000090718.html",
+   "title": "社内文書からオントロジーを作るサービス",
+   "source": "Quollio Technologies",
+   "published": "2026-12-09",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "データ基盤"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "文書から用語と関係をAIが抽出し、人が承認して登録する。変更分だけの再取り込みに対応し、料金は個別見積もり。"
+  },
+  {
+   "url": "https://dev.classmethod.jp/articles/ontology_and_semantic/",
+   "title": "オントロジーとセマンティックレイヤーの違いの解説",
+   "source": "クラスメソッド",
+   "published": "2026-12-09",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "データ基盤"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "指標の計算ルールをそろえる層と、概念と関係を定義して推論する仕組みの違いを例で整理し、指標の定義から始める進め方を勧める。"
+  },
+  {
+   "url": "https://www.facilitiesdive.com/news/doe-makes-47m-available-for-hvac-other-building-innovations/877223/",
+   "title": "米エネルギー省が建物技術に最大4700万ドルの公募",
+   "source": "Facilities Dive",
+   "published": "2026-12-14",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "空調自動制御"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "AIによるビル制御と診断、次世代の冷暖房、建設・建材の3分野。締め切りは2027年2月26日で、費用の一部負担が必要。"
+  },
+  {
+   "url": "https://www.energy.gov/cmei/buildings/articles/doe-intends-issue-funding-opportunity-innovations-optimize-building",
+   "title": "建物の運用を最適化する技術の公募予告",
+   "source": "米エネルギー省",
+   "published": "2022-10-27",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "2022年の別の公募予告。建物がアメリカのエネルギー消費の約39%を占めると説明している。"
+  },
+  {
+   "url": "https://www.decn.co.jp/?p=191070",
+   "title": "トラック運送の適正原価、ダンプは一般比9％増の案",
+   "source": "日刊建設工業新聞",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "国交省の提言案で、ダンプは一般車より9%、生コン車は22%高い水準。2027年夏に告示し、2028年6月までに施行する予定。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/14/news065.html",
+   "title": "安全書類の不備を調べるグリーンサイトのAI機能",
+   "source": "BUILT",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "添付書類と登録情報をAIが照合し、是正依頼の文面も作る。人が確認して送る。2027年1月28日に提供予定。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/14/news075.html",
+   "title": "ヒヤリハット報告に電子マネーを付与する仕組み",
+   "source": "BUILT",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "危険予知"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "安藤ハザマとL is Bが、現場向けチャットと電子マネーを連携。12の現場で検証中。"
+  },
+  {
+   "url": "https://business-standard.com/amp/economy/news/centre-looks-to-automate-building-plan-checks-with-ai-for-instant-approvals-126121401021_1.html",
+   "title": "インドがAIによる建築図面の自動審査を検討",
+   "source": "Business Standard",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "図面解析"
+   ],
+   "region": "アジア",
+   "used": "短信",
+   "summary": "住宅都市省が州と、基準に合う図面を即時に許可する仕組みを検討。承認期間を段階的に短くする考え。"
+  },
+  {
+   "url": "https://wrenews.com/cushman-wakefield-optiml-real-estate-advisory-technology",
+   "title": "Cushman & WakefieldがOptimlを調査業務に活用",
+   "source": "WRE",
+   "published": "2026-12-14",
+   "theme": "不動産・ビル管理DX",
+   "terms": [],
+   "region": "欧州",
+   "used": "短信",
+   "summary": "取得前の調査などで改修案の費用と省エネ性能評価への影響を比較。ある案件は55物件が対象。提供元の発表。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html",
+   "title": "清水建設の4足歩行の巡回ロボット",
+   "source": "BUILT",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "図面と事前の3Dスキャンをもとに自律巡回し、資機材や工程の状況を記録する。月額30万円程度の見通し。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/14/news070.html",
+   "title": "スマートグラスによる遠隔支援の検証キット",
+   "source": "BUILT",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "遠隔臨場"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "ホロラボが、グラスの映像をTeamsで共有する3か月の検証キットを提供。税別100万円から内容で変動。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/14/news010.html",
+   "title": "公共建設入札の不調・不落の傾向（連載）",
+   "source": "BUILT",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "入札情報サービスの集計をもとに、案件の規模や工種ごとの偏りを解説。建築と設備の不調・不落は土木より多い。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/14/news041.html",
+   "title": "使用済み水素タンクを雨水の貯留に再利用",
+   "source": "BUILT",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "大林組が燃料電池車のタンク8本で雨水浸透の仕組みを構築。耐久性などは長期の観測で確かめる。"
+  },
+  {
+   "url": "https://www.sbbit.jp/article/cont1/189065",
+   "title": "政府のAI行動計画の分野別目標",
+   "source": "ビジネス+IT",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "建設では2030年に4万8000人分の業務削減とAI導入率5割超を目指す。本文は一部のみ閲覧できた。"
+  },
+  {
+   "url": "https://www.kensetsunews.com/sokuho/1317673",
+   "title": "建設分野のAI導入目標の事前報道",
+   "source": "建設通信新聞",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "政府が2030年の建設業のAI導入率を50%とする目標をまとめる方向と報じた。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000164.000143568.html",
+   "title": "図面から数量を拾い積算を検算するAI",
+   "source": "ジンベイ",
+   "published": "2026-12-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "数量の拾い出しと、内訳書と図面の数量差の確認を行う。単価の設定や金額の妥当性判断は対象外。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000040.000115057.html",
+   "title": "設備保全クラウドに協力会社との連携機能",
+   "source": "設備保全総合研究所",
+   "published": "2026-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "協力会社が追加IDなしで報告でき、発注側が確認して保全記録にする。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html",
+   "title": "ビルメンテナンス会社向けのAI活用サービス",
+   "source": "ノブシテック",
+   "published": "2026-11-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "検針",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "メールや作業記録を生成AIにつなぎ、作業管理や検針を支援する。送信前に人が確認する。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000060.000082787.html",
+   "title": "業務知識のオントロジー構築と現場定着の支援",
+   "source": "SiNCE",
+   "published": "2026-10-01",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "社内の用語や判断基準を整理し、技術者が現場に入って業務への組み込みを支援するサービス。"
+  },
+  {
+   "url": "https://constructionlinks.ca/news/contech-weekly-187-ai-agents-in-construction/",
+   "title": "建設テックの週間まとめ",
+   "source": "Construction Links Network",
+   "published": "2026-12-06",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "数量拾いのAIや工程のAI、建機の制御連携などを一覧で紹介。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000187005.html",
+   "title": "賃貸管理会社向けのAIエージェント",
+   "source": "プロップドックス",
+   "published": "2026-07-29",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "審査書類や契約書の確認などを支援する。時間削減の数値は自社の実績値。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000187120.html",
+   "title": "賃貸住宅の入居者向けAIアプリ",
+   "source": "クラウド管理会社",
+   "published": "2026-07-23",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "ごみ出し情報、多言語のAIチャット、点検の通知などをまとめて提供する。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000042.000046040.html",
+   "title": "不動産仲介向けCRMのAIエージェント",
+   "source": "カナリー",
+   "published": "2025-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "顧客情報の更新や物件確認、返信文の作成を支援する機能を追加。"
+  }
+ ]
+}
