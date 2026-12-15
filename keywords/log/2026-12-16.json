@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-16",
+ "seen": [
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "BuildOps",
+   "url": "https://www.financialcontent.com/article/accwirecq-2026-12-15-buildops-ends-2026-among-americas-fastest-growing-companies-with-ai-agents-for-commercial-contractors-arriving-in-january"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "BuildOps",
+   "url": "https://www.financialcontent.com/article/accwirecq-2026-12-15-buildops-ends-2026-among-americas-fastest-growing-companies-with-ai-agents-for-commercial-contractors-arriving-in-january"
+  },
+  {
+   "term": "代金回収",
+   "theme": "建設DX・AX",
+   "source": "BuildOps",
+   "url": "https://www.financialcontent.com/article/accwirecq-2026-12-15-buildops-ends-2026-among-americas-fastest-growing-companies-with-ai-agents-for-commercial-contractors-arriving-in-january"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Wipfli",
+   "url": "https://signalnewsbinghamton.com/press-releases/168567/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct/"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "Wipfli",
+   "url": "https://signalnewsbinghamton.com/press-releases/168567/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "Survey Reports",
+   "url": "https://www.dreamnews.jp/press/0000371956"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "Survey Reports",
+   "url": "https://www.dreamnews.jp/press/0000371956"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "建設システム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000098.000046790.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "建設システム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000098.000046790.html"
+  },
+  {
+   "term": "撮影計画",
+   "theme": "建設DX・AX",
+   "source": "建設システム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000098.000046790.html"
+  },
+  {
+   "term": "写真判定",
+   "theme": "建設DX・AX",
+   "source": "建設システム",
+   "url": "https://prtimes.jp/main/html/rd/p/000000098.000046790.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.financialcontent.com/article/accwirecq-2026-12-15-buildops-ends-2026-among-americas-fastest-growing-companies-with-ai-agents-for-commercial-contractors-arriving-in-january",
+   "title": "米国の建設ソフトBuildOps、専門工事会社向けAIエージェントを2027年1月に提供",
+   "source": "BuildOps",
+   "published": "2026-12-15",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "原価管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "専門工事会社の見積もり漏れや請求の問題をAIが見つけ、修正案を人の承認に回す。全体は2027年1月提供で、一部は先行利用中。数値は自社発表。"
+  },
+  {
+   "url": "https://signalnewsbinghamton.com/press-releases/168567/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct/",
+   "title": "米国のWipfli、会計ソフト内で工事ごとの採算を調べるAIエージェント",
+   "source": "Wipfli",
+   "published": "2026-12-15",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "原価管理"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "Sage Intacct内のコパイロット経由で、工事の利益、残り原価、請求を質問して調べる。Procoreのデータも使える。米国で提供開始、効果の数値はない。"
+  },
+  {
+   "url": "https://www.dreamnews.jp/press/0000371956",
+   "title": "日本の建設ロボット市場の調査報告書の案内",
+   "source": "Survey Reports",
+   "published": "2026-12-15",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "調査会社の販売案内。i-Construction 2.0の2025年度成果として自動施工4→9件、遠隔施工21→41件を引用。市場規模の数字はなく、一次資料では未確認。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000098.000046790.html",
+   "title": "建設システム、積算データ照合を12月21日に提供開始",
+   "source": "建設システム",
+   "published": "2026-11-30",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "積算データの工種体系と施工管理基準を自動照合し、写真の撮影計画を作る無償機能。同社クラウドの契約者向けで、提供開始は12月21日。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/content/002020388.pdf",
+   "title": "国交省のインフラ分野AI実装方針と建設分野フィジカルAI戦略（中間とりまとめ）",
+   "source": "国土交通省",
+   "published": "2026-09-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "AIの現場活用、データ連携、フィジカルAI導入を柱とする方針。重点8分野を挙げ、2040年度までに省人化3割と生産性1.5倍を目標とする。背景確認のみで台本では扱わず。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/content/002050086.pdf",
+   "title": "第26回建築BIM環境整備部会の開催案内",
+   "source": "国土交通省",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "12月15日開催のWeb会議の案内。BIMデータ審査と標準化の取組報告が議題。12月13日の回で扱い済みのため今回は使わず。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000040.000166783.html",
+   "title": "KENCOPA代表が建設業のAI活用を語る番組出演の案内",
+   "source": "KENCOPA",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "工程表"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "工程と積算のAIエージェントの実演を含む対談番組の案内。自社発信で効果の数値も自社推定を含む。古い発表のため使わず。"
+  },
+  {
+   "url": "https://aecmag.com/bim/qonic-ai-launches-inside-bim-platform/",
+   "title": "Qonic、BIMモデル内で動くAIを発表",
+   "source": "Qonic",
+   "published": "2026-11-05",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "AIエージェント"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "BIMモデルの中でエージェントが要素の検索や修正をする機能。外部のAIアシスタントから使えるMCPサーバーも公開。発表から1か月以上たつため使わず。"
+  },
+  {
+   "url": "https://aiproptechnews.com/article/athena-raises-2-5m-in-a-pre-seed-round-to-scale-ai-agents/",
+   "title": "米Athena、不動産取引の契約審査AIで資金調達",
+   "source": "Athena",
+   "published": "2026-11-16",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "商業不動産取引の契約書をAIが照合し、弁護士が確認する法務サービスの資金調達記事。古い記事のため使わず。"
+  },
+  {
+   "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026015.html",
+   "title": "清水建設、カメラ映像から施工状況を判定するAI施工管理システム",
+   "source": "清水建設",
+   "published": "2026-05-20",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "クラウドカメラの映像と独自AIで山留め杭工事の作業段階を自動判定し、BIM/CIMや工程管理ソフトと連携する。5月の発表で古いため使わず。"
+  }
+ ]
+}
