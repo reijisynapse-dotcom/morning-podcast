@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-17",
+ "seen": [
+  {
+   "term": "建設3Dプリンター",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/road01_hh_002181.html"
+  },
+  {
+   "term": "建設3Dプリンター",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001309.html"
+  },
+  {
+   "term": "無人化施工",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/road01_hh_002182.html"
+  },
+  {
+   "term": "墨出し",
+   "theme": "建設DX・AX",
+   "source": "Holman",
+   "url": "https://www.worktruckonline.com/news/holman-partners-with-dusty-robotics-to-bring-layout-robots-to-construction-jobsites"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "Holman",
+   "url": "https://www.worktruckonline.com/news/holman-partners-with-dusty-robotics-to-bring-layout-robots-to-construction-jobsites"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "Construction Dive",
+   "url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/"
+  },
+  {
+   "term": "進捗管理",
+   "theme": "建設DX・AX",
+   "source": "AI Clearing",
+   "url": "https://globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html"
+  },
+  {
+   "term": "ドローン監視",
+   "theme": "建設DX・AX",
+   "source": "AI Clearing",
+   "url": "https://globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html"
+  },
+  {
+   "term": "価格推定",
+   "theme": "不動産・ビル管理DX",
+   "source": "エステートテクノロジーズ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000080.000050271.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "ジョンソンコントロールズ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/15/news072.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "ジョンソンコントロールズ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/15/news072.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "清水建設",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "清水建設",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "不動産・ビル管理DX",
+   "source": "スペースデータ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/16/news062.html"
+  },
+  {
+   "term": "シミュレーション",
+   "theme": "不動産・ビル管理DX",
+   "source": "スペースデータ",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/16/news062.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.mlit.go.jp/report/press/road01_hh_002181.html",
+   "title": "国交省、コンクリート構造物の3Dプリンティング技術情報を募集",
+   "source": "国土交通省",
+   "published": "2026-12-15",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設3Dプリンター"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "無筋構造物と橋梁下部工の埋設型枠などに使う技術を2027年1月28日まで募集。認定ではなく、審査して選定結果を公表する。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001309.html",
+   "title": "国交省、3Dプリンタ造形物の出来形と品質確認の参考資料を策定",
+   "source": "国土交通省",
+   "published": "2026-03-16",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設3Dプリンター"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "直轄土木工事での適用増を受け、監督職員向けの確認の考え方を整理。JISがないことや強度確認の方法を示し、巻末に事例を載せる。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/road01_hh_002182.html",
+   "title": "国交省、山岳トンネル施工の自動化・遠隔化技術を公募",
+   "source": "国土交通省",
+   "published": "2026-12-15",
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "切羽付近の災害リスクと熟練者依存を背景に、掘削や支保工などの技術を2027年1月28日まで募集する。"
+  },
+  {
+   "url": "https://www.worktruckonline.com/news/holman-partners-with-dusty-robotics-to-bring-layout-robots-to-construction-jobsites",
+   "title": "米Holman、墨出しロボットのDusty Roboticsに出資し提携",
+   "source": "Holman",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "墨出し",
+    "建設ロボット"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "墨出しロボットのリース、配備、運用支援を一括で提供する。出資額と料金は非公表。手戻り削減の数値は比較基準が示されていない。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/",
+   "title": "米DPRの建設ロボット導入担当者インタビュー",
+   "source": "Construction Dive",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "大手施工会社の現場ロボット導入の重点は墨出しと現場記録の機器。自律重機は大規模な利用に至っていないと述べる。"
+  },
+  {
+   "url": "https://globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html",
+   "title": "AI Clearing、インフラ工事の進捗確認AIで3200万ドルを調達",
+   "source": "AI Clearing",
+   "published": "2026-12-15",
+   "theme": "建設DX・AX",
+   "terms": [
+    "進捗管理",
+    "ドローン監視"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "ドローンや衛星などのデータを設計や工程と照合し、出来高と計画との差を示す。米事業の成長は自社発表で、顧客名は非公表。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000080.000050271.html",
+   "title": "不動産のAI価格推定に中小事業者向けプラン",
+   "source": "エステートテクノロジーズ",
+   "published": "2026-12-15",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "価格推定"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "全国のマンション、戸建て、土地が対象で月5万円から（税別、初期費用別）。11月から提供。精度の数値は示されていない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/15/news072.html",
+   "title": "ビル自動制御システムMetasys 16の国内販売開始",
+   "source": "ジョンソンコントロールズ",
+   "published": "2026-12-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "設備管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "サーバー冗長化と機器認証を備えた新版。対応する既存資産を引き継いで段階的に移行できる。価格の記載はない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/11/news094.html",
+   "title": "清水建設、現場を巡回する4足歩行ロボットを開発",
+   "source": "清水建設",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "事前の3Dデータを使い自律巡回して進捗や安全を確認する。月額30万円程度で、汎用版は2027年4月から提供予定。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/16/news062.html",
+   "title": "物流施設の設計と運用にフィジカルAI、3拠点で共同研究",
+   "source": "スペースデータ",
+   "published": "2026-11-20",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "フィジカルAI",
+    "シミュレーション"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "霞ヶ関キャピタルと、仮想空間で設備配置や停止時の対応を事前に検証する共同研究を始めた。成果はこれから。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/15/news089.html",
+   "title": "名古屋の新アリーナ建設で施工BIMなどを公開",
+   "source": "三井不動産",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "大林組が設計施工する約1万人収容のアリーナの現場を公開。施工BIMなどを使い、2028年1月の開業を予定する。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/15/news087.html",
+   "title": "プラント定期修理の情報を地図で一元管理",
+   "source": "センシンロボティクス",
+   "published": "2026-12-07",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "レイズネクストの定期修理工事で、通行止めや火気作業などを地図上で共有するツールを本格利用。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html",
+   "title": "ビルメンテナンス会社向けAIサービスを提供開始",
+   "source": "ノブシテック",
+   "published": "2026-11-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "検針"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "AIをメールや予定、検針記録につなぎ、作業割り当てや検針を支援する。送信は利用者の承認後。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html",
+   "title": "建設向けAI基盤「現場ドック」を発表",
+   "source": "Arent",
+   "published": "2026-11-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "現場の大まかな報告から各ツールへの入力案をAIが作り、担当者が承認する。製品は順次提供の予定。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000042.000046040.html",
+   "title": "不動産会社向けSaaSにAIエージェント機能",
+   "source": "カナリー",
+   "published": "2025-12-03",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント",
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "顧客情報の更新や物件確認、返信文作成を支援する機能。2025年の発表で、今回は扱わない。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/mastec-partners-gritt-physical-ai-renewables-projects/875015/",
+   "title": "米MasTec、太陽光工事に建機用のAIロボットを導入",
+   "source": "Gritt",
+   "published": "2026-11-18",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "フィジカルAI"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "建機に取り付けるAIロボット装置を大規模太陽光の現場に展開する提携。取引額は非公表。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/suffolk-gilead-lab-contech-california-construction/875068/",
+   "title": "米Suffolk、研究施設の建設で複数の建設テックを活用",
+   "source": "Suffolk Construction",
+   "published": "2026-11-17",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "墨出し"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "Gileadの研究施設で、360度撮影による進捗確認、墨出しロボット、調達追跡などを使った。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/tofu-releases-ai-estimates-that-turns-a-photo-and-a-few-words-into-a-quote-302960496.html",
+   "title": "米Tofu、写真と短い説明から見積もりを作るAI",
+   "source": "Tofu",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "見積"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "小規模な工事業者向けに、材料費と労務費を分けた見積書案を作る。数値は自社発表。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/rentec-direct-integrates-with-weblo-for-247-ai-powered-property-management-support-302960048.html",
+   "title": "米の賃貸管理ソフトがAI対応サービスと連携",
+   "source": "Rentec Direct",
+   "published": "2026-12-08",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "入居者や見込み客への電話やメッセージにAIが対応し、修繕依頼を作業指示にする。"
+  },
+  {
+   "url": "https://bricks-bytes.com/daily-blueprint/16-dec-2026",
+   "title": "海外の建設業界ニュースまとめ（12/16）",
+   "source": "Bricks & Bytes",
+   "published": "2026-12-16",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "Trimbleの運輸・物流事業の売却合意や、英HS2の長期の調達方式の検討などを紹介する日次のまとめ記事。"
+  }
+ ]
+}
