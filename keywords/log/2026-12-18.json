@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-18",
+ "seen": [
+  {
+   "term": "要件定義",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "富士通",
+   "url": "https://ai.watch.impress.co.jp/docs/news/2165324.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "富士通",
+   "url": "https://ai.watch.impress.co.jp/docs/news/2165324.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Yardi",
+   "url": "https://news.apps.myallies.com/article/660329/yardi-launches-ai-powered-month-end-close-agent-for-property-management"
+  },
+  {
+   "term": "月次決算",
+   "theme": "不動産・ビル管理DX",
+   "source": "Yardi",
+   "url": "https://news.apps.myallies.com/article/660329/yardi-launches-ai-powered-month-end-close-agent-for-property-management"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "イタンジ",
+   "url": "https://www.zaikei.co.jp/releases/3770976/"
+  },
+  {
+   "term": "賃料査定",
+   "theme": "不動産・ビル管理DX",
+   "source": "イタンジ",
+   "url": "https://www.zaikei.co.jp/releases/3770976/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "パナソニックEW",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news051.html"
+  },
+  {
+   "term": "照度測定",
+   "theme": "建設DX・AX",
+   "source": "パナソニックEW",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news051.html"
+  },
+  {
+   "term": "画面操作",
+   "theme": "AIエージェントの業務活用",
+   "source": "テックタッチ",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2164171.html"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "Productive codes",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news074.html"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "KK Generation",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news058.html"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.decn.co.jp/?p=191653"
+  },
+  {
+   "term": "仕様駆動開発",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "source": "SpecDD",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/specdd-launches-the-missing-context-layer-for-ai-coding-1172046"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://ai.watch.impress.co.jp/docs/news/2165324.html",
+   "title": "富士通、AIでSAPシステムの開発・運用を高度化する新モデル",
+   "source": "富士通",
+   "published": "2026-12-16",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "要件定義",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "要件定義から運用保守までAIを使う。工程ごとの20〜40%短縮は目標で、社内検証では新規開発時間が約50%減。2027年1月から提供。"
+  },
+  {
+   "url": "https://support.sap.com/ja/release-upgrade-maintenance/maintenance-information/maintenance-strategy/s4hana-business-suite7.html",
+   "title": "SAP Business Suite 7の保守期限と延長保守",
+   "source": "SAP",
+   "published": null,
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "要件定義"
+   ],
+   "region": "その他",
+   "used": "主な話題",
+   "summary": "標準保守は2027年末まで、追加料金の延長保守は2030年末までと示している。"
+  },
+  {
+   "url": "https://news.apps.myallies.com/article/660329/yardi-launches-ai-powered-month-end-close-agent-for-property-management",
+   "title": "ヤーディ、不動産管理の月次決算を手伝うAIエージェント",
+   "source": "Yardi",
+   "published": "2026-12-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント",
+    "月次決算"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "100超の作業を自動化し、毎日の例外点検で誤りを示す。集合住宅向けに提供中で、商業用への拡大は時期未定。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3770976/",
+   "title": "イタンジ、賃貸管理システムに賃料査定機能を追加",
+   "source": "イタンジ",
+   "published": "2026-12-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "賃料査定"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "賃貸のビッグデータとAI査定で募集賃料を推定し、家主への提案を支援。精度と料金は示されていない。"
+  },
+  {
+   "url": "https://www.athome.co.jp/corporate/news/data/market/chintai-yachin-202610/",
+   "title": "2026年10月の全国主要都市の募集家賃動向",
+   "source": "アットホーム",
+   "published": "2026-11-25",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "マンションは13エリア中10エリアで全面積帯が前年を上回り、東京23区のカップル向けは2015年以降の最高。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news051.html",
+   "title": "照明の照度測定を台車と四足ロボットで自動化",
+   "source": "パナソニックEW",
+   "published": "2026-12-17",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "照度測定"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "トンネルでは4人90分の作業が2人約20分に。開発中で、社内と協力会社向け。日付は専門メディアの掲載日。"
+  },
+  {
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2164171.html",
+   "title": "テックタッチ、業務画面を操作するAIエージェント機能",
+   "source": "テックタッチ",
+   "published": "2026-12-11",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "画面操作"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "接続窓口のないシステムの画面に入力する拡張機能。最終確定は人が確認し、顧客のエージェントとの連携は試験版。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news074.html",
+   "title": "建設向け積算AIに、作り込み不要の標準プラン",
+   "source": "Productive codes",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "図面から項目と数量を抽出し、人が確認する。52業種対応で初年度25万円、税別。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/17/news058.html",
+   "title": "2次元図面からBIMを作る建設特化AIの基盤を展示会で紹介",
+   "source": "KK Generation",
+   "published": "2026-12-17",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "図面解析",
+    "積算"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "BIM作成300時間が24時間になった例などは同社資料の数値。一部機能は開発・検証中。日付は専門メディアの掲載日。"
+  },
+  {
+   "url": "https://www.decn.co.jp/?p=191653",
+   "title": "国交省、施工管理の実態調査の分析を開始",
+   "source": "国土交通省",
+   "published": "2026-12-17",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "技術者2037人と企業側の1379件が回答。技術者の半数超が50歳以上。日付は専門紙の掲載日。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/jobplanner-launches-new-developer-portal-to-power-custom-construction-workflows-and-ai-integrations-302966614.html",
+   "title": "米ジョブプランナー、施工管理データの開発者向けポータルを公開",
+   "source": "JobPlanner",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "短信",
+   "summary": "日報や工程、予算などをAPIで利用可能に。AI接続の規格MCPへの対応は2027年1〜3月の目標。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000024.000143310.html",
+   "title": "KK Generation、2D図面からのBIM生成の精度比較を公表",
+   "source": "KK Generation",
+   "published": "2026-08-06",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "自社定義の指標で汎用AIと比較した結果。対象は1棟で、改良後の値は試算。"
+  },
+  {
+   "url": "https://prtimes.jp/main/html/rd/p/000000423.000014691.html",
+   "title": "イタンジ、修繕の見積もりを過去履歴と照合する機能",
+   "source": "イタンジ",
+   "published": "2026-07-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕受付"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "業者の見積もりを過去の修繕記録と比べ、単価差や重複を示すベータ機能。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/16/news062.html",
+   "title": "物流施設の設計と運用をフィジカルAIで検証する共同研究",
+   "source": "スペースデータ",
+   "published": "2026-11-20",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "シミュレーション"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "デジタルツインで自動倉庫の配置や動線を検証する共同研究。3施設が対象で、成果はこれから。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/15/news089.html",
+   "title": "ららアリーナ名古屋の建設現場を公開、施工BIMなどを導入",
+   "source": "三井不動産",
+   "published": "2026-11-26",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "約1万人規模の多目的アリーナを大林組が設計施工。2027年10月の完成予定。"
+  },
+  {
+   "url": "https://news.sap.com/2026/10/beyond-2030-sap-business-suite-7-sap-netweaver-customers-third-party-databases-java/",
+   "title": "SAP、2030年より後の旧製品利用者向けの注意点を説明",
+   "source": "SAP",
+   "published": "2026-10-07",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "延長保守の期限は変わらず、2030年末で他社データベースなどへの対応が終わると説明。"
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/alliv-introduces-a-new-era-of-intelligent-property-and-community-management-302969801.html",
+   "title": "米Alliv、不動産と管理組合向けの統合管理ソフトを紹介",
+   "source": "Alliv",
+   "published": "2026-12-16",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "PM/BM"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "会計や修繕依頼などを一つにまとめ、管理規約を読むAIを備える。事務負担の削減率は目標値。"
+  },
+  {
+   "url": "https://www.einpresswire.com/article/962515603/project-aidra-shows-growing-recognition-of-ai-s-role-in-facilities-management",
+   "title": "米Project Aidra、施設管理AIがイベントで選出",
+   "source": "Project Aidra",
+   "published": "2026-12-15",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "新興企業の発表枠に選ばれたという告知。機能や実績の数値はない。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html",
+   "title": "米Miter、建設会社の給与や原価データを扱うAI機能",
+   "source": "Miter",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "労務や原価のデータを基に回答と操作を行い、変更前に利用者の承認を求める。"
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/ai/articles/shackleton-ai-unveils-agentic-operating-130000838.html",
+   "title": "米Shackleton AI、建設向けのエージェント基盤を公表",
+   "source": "Shackleton AI",
+   "published": "2026-11-04",
+   "theme": "建設DX・AX",
+   "terms": [
+    "プロジェクト管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "入札や工程、財務をまとめる基盤。500万ドルを調達し、効果の数値は自社申告。"
+  },
+  {
+   "url": "https://www.devopsdigest.com/atlassian-announces-system-for-ai-native-software-development-in-jira",
+   "title": "アトラシアン、AIエージェントと開発を進めるJiraの機能",
+   "source": "Atlassian",
+   "published": "2026-07-16",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "仕様駆動開発",
+    "AIエージェント"
+   ],
+   "region": "その他",
+   "used": "未使用",
+   "summary": "仕様書の生成やエージェントへの作業割り当ての機能を発表。"
+  },
+  {
+   "url": "https://www.smartsheet.com/content-center/news/smartsheet-adds-new-ai-agents-integrations-and-security-advancements-engage",
+   "title": "Smartsheet、プロジェクト作成などのAIエージェントを追加",
+   "source": "Smartsheet",
+   "published": "2026-11-04",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "プロジェクト管理",
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "平易な指示から定型作業やプロジェクトを組み立てる機能などを発表。"
+  },
+  {
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/specdd-launches-the-missing-context-layer-for-ai-coding-1172046",
+   "title": "SpecDD、仕様を先に固めるAI開発の公開枠組み",
+   "source": "SpecDD",
+   "published": "2026-06-01",
+   "theme": "AI駆動のプロジェクト管理・要件定義",
+   "terms": [
+    "仕様駆動開発"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "意図や制約を文書化してAIに渡すオープンソースの枠組み。効果は社内テストの値。"
+  }
+ ]
+}
