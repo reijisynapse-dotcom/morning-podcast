@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-20",
+ "seen": [
+  {
+   "term": "施工計画書",
+   "theme": "建設DX・AX",
+   "source": "メタモジ",
+   "url": "https://b.kyodo.co.jp/business/2026-12-18_8450826/"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "メタモジ",
+   "url": "https://b.kyodo.co.jp/business/2026-12-18_8450826/"
+  },
+  {
+   "term": "自動運転トラック",
+   "theme": "建設DX・AX",
+   "source": "Waabi",
+   "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "清水建設",
+   "url": "https://gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "鹿島建設",
+   "url": "https://aismiley.co.jp/ai_news/kajima-physical-ai-robot/"
+  },
+  {
+   "term": "点群",
+   "theme": "建設DX・AX",
+   "source": "鹿島建設",
+   "url": "https://aismiley.co.jp/ai_news/kajima-physical-ai-robot/"
+  },
+  {
+   "term": "進捗管理",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://voix.jp/biz/?p=182735"
+  },
+  {
+   "term": "検針",
+   "theme": "不動産・ビル管理DX",
+   "source": "ノブシテック",
+   "url": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/329278.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "Miter",
+   "url": "https://techintelpro.com/AI/Enterprise-AI/miter-launches-miter-intelligence-for-construction"
+  },
+  {
+   "term": "エージェントの権限管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "Miter",
+   "url": "https://techintelpro.com/AI/Enterprise-AI/miter-launches-miter-intelligence-for-construction"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://b.kyodo.co.jp/business/2026-12-18_8450826/",
+   "title": "メタモジ、施工計画書づくりを助ける建設向けAIの構想",
+   "source": "共同通信",
+   "published": "2026-12-18",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工計画書",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "12月10日の会見で構想と試作版を公開。施工管理アプリへの機能追加を予定。発売日と価格は未発表で、検証に協力する企業を募集。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/",
+   "title": "自動運転トラックがデータセンター工事のセメントを輸送",
+   "source": "Construction Dive",
+   "published": "2026-12-18",
+   "theme": "建設DX・AX",
+   "terms": [
+    "自動運転トラック"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "Waabiが安全運転手つきの自動運転トラックで、ダラスと西テキサスの現場の間でセメントを輸送。台数や量は非公表。"
+  },
+  {
+   "url": "https://techintelpro.com/AI/Enterprise-AI/miter-launches-miter-intelligence-for-construction",
+   "title": "ミター、建設会社向け人事・給与管理にAI機能を追加",
+   "source": "Miter",
+   "published": "2026-12-10",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェントの権限管理"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "給与や工数のデータに質問し、承認後に修正できるAIを全契約者へ追加費用なしで提供。数字はなく、すべて企業の説明。"
+  },
+  {
+   "url": "https://gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew",
+   "title": "清水建設、4足歩行の巡回ロボットを月額30万円程度で",
+   "source": "ギズモード・ジャパン",
+   "published": "2026-12-08",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "清水建設が12月1日に発表。年内にも自社現場へ導入。他社向けは2027年4月からの予定。48〜72時間の範囲外。"
+  },
+  {
+   "url": "https://aismiley.co.jp/ai_news/kajima-physical-ai-robot/",
+   "title": "鹿島建設、完全自律移動ロボットを建設現場に導入",
+   "source": "AIsmiley",
+   "published": "2026-11-13",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "点群"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "米FieldAIの技術を使う巡回ロボットを国内10か所以上の現場に展開。第三者の検証はない。範囲外のため未使用。"
+  },
+  {
+   "url": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/329278.html",
+   "title": "ビルメンNEXT、ビルメンテナンス会社向けAI活用サービス",
+   "source": "ノブシテック",
+   "published": "2026-11-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "検針"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "作業管理と検針のアプリを提供開始。検針は100メーターあたり初期30,000円、月額3,000円。範囲外のため未使用。"
+  },
+  {
+   "url": "https://voix.jp/biz/?p=182735",
+   "title": "Arent、現場の転記をAIが提案する基盤を12月開始",
+   "source": "VOIX",
+   "published": "2026-11-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "進捗管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "チャットの報告から工程管理ツールの更新をAIが提案し、承認で反映する基盤。12月から順次提供の予定。範囲外のため未使用。"
+  },
+  {
+   "url": "https://www.jll.com/en-us/newsroom/jll-transforming-building-operations-with-powerful-new-ai-capabilities",
+   "title": "JLL、ビル運営基盤PrismにAI機能を追加",
+   "source": "JLL",
+   "published": "2025-08-13",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "文書の検索や依頼傾向の分析などを加えるAI。1年以上前の発表で、効果の数字はない。未使用。"
+  }
+ ]
+}
