@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-21",
+ "seen": [
+  {"term": "設備設計計算", "theme": "建設DX・AX", "source": "竹中工務店", "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news065.html"},
+  {"term": "シミュレーション", "theme": "建設DX・AX", "source": "竹中工務店", "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news065.html"},
+  {"term": "AIエージェント", "theme": "AIエージェントの業務活用", "source": "Nemetschek", "url": "https://www.nemetschek.com/en/news-media/ngroup-bau-2027"},
+  {"term": "BIM", "theme": "建設DX・AX", "source": "Nemetschek", "url": "https://www.nemetschek.com/en/news-media/ngroup-bau-2027"},
+  {"term": "図面解析", "theme": "建設DX・AX", "source": "Nemetschek", "url": "https://www.nemetschek.com/en/news-media/ngroup-bau-2027"},
+  {"term": "施工管理", "theme": "建設DX・AX", "source": "スパイダープラス", "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news106.html"},
+  {"term": "施工計画書", "theme": "建設DX・AX", "source": "MetaMoJi", "url": "https://cloud.watch.impress.co.jp/docs/news/2163844.html"},
+  {"term": "技能継承", "theme": "建設DX・AX", "source": "MetaMoJi", "url": "https://cloud.watch.impress.co.jp/docs/news/2163844.html"},
+  {"term": "AIエージェント", "theme": "AIエージェントの業務活用", "source": "Procore", "url": "https://www.procore.com/press/procore-launches-voice-first-ai-mobile-app-built-for-the-jobsite"},
+  {"term": "エージェントの権限管理", "theme": "AIエージェントの業務活用", "source": "Trimble", "url": "https://www.unite.ai/trimble-expands-connect-with-construction-ai-and-agentic-scheduling/"},
+  {"term": "点群", "theme": "建設DX・AX", "source": "Trimble", "url": "https://www.unite.ai/trimble-expands-connect-with-construction-ai-and-agentic-scheduling/"},
+  {"term": "BIM図面審査", "theme": "建設DX・AX", "source": "国土交通省", "url": "https://www.mlit.go.jp/report/press/content/002050086.pdf"}
+ ],
+ "articles": [
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news065.html",
+   "title": "竹中工務店、将来気象データ「Met.box」に設備設計用と極端気象用を追加",
+   "source": "竹中工務店",
+   "published": "2026-12-18",
+   "theme": "建設DX・AX",
+   "terms": ["設備設計計算", "シミュレーション"],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "12月16日の発表を伝える記事。全国80地点の設備設計向けと極端気象向けのデータを追加。価格や公開時期は記事になく、検証結果も示されていない。"
+  },
+  {
+   "url": "https://www.nemetschek.com/en/news-media/ngroup-bau-2027",
+   "title": "ネメチェック、見本市BAU 2027でAI基盤と上位版製品を披露",
+   "source": "Nemetschek",
+   "published": "2026-12-17",
+   "theme": "AIエージェントの業務活用",
+   "terms": ["AIエージェント", "BIM", "図面解析"],
+   "region": "欧州",
+   "used": "主な話題",
+   "summary": "2027年1月の見本市に向け、共通AI基盤の上に載せた3製品の上位版を紹介。価格と提供時期は未発表で、性能の数字もない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news106.html",
+   "title": "スパイダープラス、施工管理アプリ「SPIDER+」を全面刷新",
+   "source": "スパイダープラス",
+   "published": "2026-12-18",
+   "theme": "建設DX・AX",
+   "terms": ["施工管理"],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "11月19日の発表を伝える記事。オフライン対応と複数人の同時編集を追加。iOSのみで価格や効果の数字はない。"
+  },
+  {
+   "url": "https://www.procore.com/press/procore-launches-voice-first-ai-mobile-app-built-for-the-jobsite",
+   "title": "プロコア、現場向けの音声AIアプリを公開",
+   "source": "Procore",
+   "published": "2026-10-21",
+   "theme": "AIエージェントの業務活用",
+   "terms": ["AIエージェント"],
+   "region": "米国",
+   "used": "短信",
+   "summary": "音声で現場のデータに質問できるアプリを北米でオープンベータ提供。AIグラス連携は限定ベータ。12月17日の記事は再報道で、新しい発表は確認できなかった。"
+  },
+  {
+   "url": "https://www.intelligentbuild.tech/2026/12/17/procore-introduces-voice-controlled-ai-technology-for-construction-workers/",
+   "title": "プロコアの音声AI技術を伝える業界メディアの記事",
+   "source": "Intelligent Build.tech",
+   "published": "2026-12-17",
+   "theme": "AIエージェントの業務活用",
+   "terms": ["AIエージェント"],
+   "region": "米国",
+   "used": "短信",
+   "summary": "プロコアの音声AIアプリとメタのAIグラス連携を紹介する短い記事。週2〜6時間という数字は別の報告書の引用。"
+  },
+  {
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2163844.html",
+   "title": "MetaMoJi、建設AI「DEKKKAI」の開発構想を公開",
+   "source": "MetaMoJi",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": ["施工計画書", "技能継承"],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "12月10日の発表。2027年1月に試験向けの初期版を提供予定。12月20日の回で扱い済みのため未使用。"
+  },
+  {
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2160881.html",
+   "title": "日立ソリューションズ、建設業向けAIエージェントの文書作成支援を拡充",
+   "source": "日立ソリューションズ",
+   "published": "2026-12-02",
+   "theme": "AIエージェントの業務活用",
+   "terms": ["AIエージェント"],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "12月2日に販売開始。帳票の転記提案と、根拠の表示機能を追加。価格は記事になく、期間外のため未使用。"
+  },
+  {
+   "url": "https://www.unite.ai/trimble-expands-connect-with-construction-ai-and-agentic-scheduling/",
+   "title": "トリンブル、建設プラットフォームにAIとスケジュール調整機能を追加",
+   "source": "Unite.AI",
+   "published": "2026-11-09",
+   "theme": "建設DX・AX",
+   "terms": ["エージェントの権限管理", "点群"],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "11月9日の発表を伝える二次報道。複数機能は提供範囲が限定的。期間外のため未使用。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/content/002050086.pdf",
+   "title": "国土交通省、第26回建築BIM環境整備部会の開催案内",
+   "source": "国土交通省",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": ["BIM図面審査"],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "12月15日の会議の事前案内で、結果の記載はない。12月13日の回で扱い済みのため未使用。"
+  }
+ ]
+}
