@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-22",
+ "seen": [
+  {
+   "term": "ヒューマノイド",
+   "theme": "建設DX・AX",
+   "source": "ドーナッツロボティクス",
+   "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "ドーナッツロボティクス",
+   "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "ドーナッツロボティクス",
+   "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "source": "富士ソフト",
+   "url": "https://prtimes.com/main/html/rd/p/000000263.000061382.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "富士ソフト",
+   "url": "https://prtimes.com/main/html/rd/p/000000263.000061382.html"
+  },
+  {
+   "term": "不動産オープンデータ",
+   "theme": "不動産・ビル管理DX",
+   "source": "TRUSTART",
+   "url": "https://prtimes.com/main/html/rd/p/000000126.000079172.html"
+  },
+  {
+   "term": "オントロジー",
+   "theme": "データ基盤・オントロジー",
+   "source": "Databricks",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every"
+  },
+  {
+   "term": "業務知識グラフ",
+   "theme": "データ基盤・オントロジー",
+   "source": "Databricks",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every"
+  },
+  {
+   "term": "エージェントの権限管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "Databricks",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every"
+  },
+  {
+   "term": "BIM",
+   "theme": "建設DX・AX",
+   "source": "三機工業",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news083.html"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "オートデスク",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news108.html"
+  },
+  {
+   "term": "修繕手配",
+   "theme": "不動産・ビル管理DX",
+   "source": "いい生活",
+   "url": "https://www.es-service.net/topics/square_maintenance/"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "スリー",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/21/news068.html"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "ブラニュー",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news107.html"
+  },
+  {
+   "term": "ドローン監視",
+   "theme": "建設DX・AX",
+   "source": "センシンロボティクス",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/21/news053.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000046.000057944.html",
+   "title": "西松建設とドーナッツロボティクスが資本業務提携、人型ロボで重機操作",
+   "source": "ドーナッツロボティクス",
+   "published": "2026-12-21",
+   "theme": "建設DX・AX",
+   "terms": [
+    "ヒューマノイド",
+    "建設ロボット",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "人型ロボットが運転席に座ってバックホーを操作する方式を共同開発する。自律判断向けのAIは未完成で、示された時期は目標。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/article/20261221/883430.html",
+   "title": "西松建設、建設向け人型ロボを共同開発",
+   "source": "財経新聞",
+   "published": "2026-12-21",
+   "theme": "建設DX・AX",
+   "terms": [
+    "ヒューマノイド",
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "土の積み込みは2027年度中、点検や巡回は2027年度の早い段階の現場導入を目標とすると伝える。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/tec/constplan/sosei_constplan_tk_000049.html",
+   "title": "建設機械施工の自動化・遠隔化技術の協議会と安全ルール",
+   "source": "国土交通省",
+   "published": null,
+   "theme": "建設DX・AX",
+   "terms": [
+    "無人化施工"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "2022年設置の協議会の資料と、自動施工における安全ルールの初版と2025年3月改訂版を掲載する。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000263.000061382.html",
+   "title": "富士ソフトとイクシス、4脚ロボットによる設備操作の自律化で協業",
+   "source": "富士ソフト",
+   "published": "2026-12-21",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携",
+    "設備管理",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "巡回点検の仕組みと腕の制御を組み合わせ、バルブなどの操作まで担うことを目指す。実機検証と実証はこれから。"
+  },
+  {
+   "url": "https://ai.watch.impress.co.jp/docs/news/2166478.html",
+   "title": "富士ソフトとイクシスが4脚ロボで協業",
+   "source": "インプレス",
+   "published": "2026-12-21",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "ロボット連携",
+    "BIM"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "Vision60を使い、BIM/CIMの設備データと連携して点検から操作までを扱う構想で、検証段階と伝える。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000126.000079172.html",
+   "title": "TRUSTART、不動産登記データの共同取得コンソーシアムを設立",
+   "source": "TRUSTART",
+   "published": "2026-12-18",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ",
+    "データ基盤"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "約10社で、一定価格以上の土地や主要なマンションの登記データを共同取得し毎年更新する計画。"
+  },
+  {
+   "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000294998",
+   "title": "不動産登記規則等の改正案の概要",
+   "source": "法務省",
+   "published": null,
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "受付帳の記録事項から登記の目的と不動産所在事項を削り、2026年10月1日に施行するとする案の概要。"
+  },
+  {
+   "url": "https://toukibomanager.com/column/uketsukecho-haishi/",
+   "title": "登記受付帳の2026年10月改正の解説",
+   "source": "登記簿マネージャー",
+   "published": "2026-07-29",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "受付帳は廃止されず開示請求の対象に残る一方、記録事項が減り物件の特定に使えなくなると解説する。"
+  },
+  {
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+   "title": "Databricks、Unity Ontologyを発表しオープンソース化",
+   "source": "Databricks",
+   "published": "2026-12-16",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー",
+    "AIエージェント",
+    "エージェントの権限管理",
+    "業務知識グラフ"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "業務の定義を自動で学び人が公開を決める層を、他社エージェントからも使えるようにした。正答率は自社測定。"
+  },
+  {
+   "url": "https://explainx.ai/blog/databricks-unity-ontology-open-source-unity-catalog-mcp-agents-context-layer-december-2026",
+   "title": "Unity Ontologyの公開範囲の解説",
+   "source": "explainx.ai",
+   "published": "2026-12-16",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "オントロジー"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "オープンソース版は初期の実装で、自動学習の部分が公開されたとは書かれていないと指摘する。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news083.html",
+   "title": "三機工業、BIMデータで施工図の品質を自動チェック",
+   "source": "三機工業",
+   "published": "2026-12-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "設備設計計算"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "BIMの属性と接続情報から判定できる項目を確認し、問題箇所を3次元で示す仕組みを構築した。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news108.html",
+   "title": "オートデスク、クラウドのデータ管理機能の対象を拡大",
+   "source": "オートデスク",
+   "published": "2026-12-14",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM",
+    "データ基盤"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "日韓のAutoCADや各国のLT製品の利用者が、追加料金なしでクラウドの版管理などを使えるようになった。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/daisy-brings-super-intelligence-to-the-frontline-of-property-management-302970204.html",
+   "title": "米Daisy、ビル管理人向けのAI機能を発表",
+   "source": "Daisy",
+   "published": "2026-12-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "PM/BM",
+    "設備管理"
+   ],
+   "region": "米国",
+   "used": "短信",
+   "summary": "建物の履歴や記録をもとに管理人の質問に答える。効果の数値や価格は示していない。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/21/news068.html",
+   "title": "安全教育動画を最大35言語に翻訳するサービス",
+   "source": "スリー",
+   "published": "2026-12-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "自社の日本語動画から多言語の字幕とAI吹き替えを作る。配布前の人の確認を勧めている。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/21/news053.html",
+   "title": "センシンロボティクス、ゼンリン系ファンドから資金調達",
+   "source": "センシンロボティクス",
+   "published": "2026-12-16",
+   "theme": "建設DX・AX",
+   "terms": [
+    "ドローン監視",
+    "点群"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "ドローンやAIと地図情報を組み合わせ、インフラの保守や防災への活用を検討する。金額は非公表。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/18/news107.html",
+   "title": "CAREECON Plusに担当者別の予実管理を追加",
+   "source": "ブラニュー",
+   "published": "2026-12-18",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "担当者ごとの売上と粗利の目標と実績を管理する機能を追加した。価格は記載がない。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/alliv-introduces-a-new-era-of-intelligent-property-and-community-management-302969801.html",
+   "title": "米Alliv、不動産と管理組合向けの管理ソフトを紹介",
+   "source": "Alliv",
+   "published": "2026-12-16",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "PM/BM",
+    "修繕手配"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "会計や集金、業者への作業指示、管理規約のAI補助などをまとめた製品。効果の数値は自社の見込み。"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/insuremep-breaks-new-ground-in-commercial-property-risk-intelligence-with-ai-powered-frictionless-onboarding-302970313.html",
+   "title": "米InsureMEP、建物設備の情報を取り込む機能を拡充",
+   "source": "InsureMEP",
+   "published": "2026-12-17",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "図面解析"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "平面図の自動整理などで設備情報の登録を簡単にする機能を発表した。数値は自社の説明。"
+  },
+  {
+   "url": "https://www.es-service.net/topics/square_maintenance/",
+   "title": "いい生活、原状回復と修繕をつなぐサービスを開始",
+   "source": "いい生活",
+   "published": "2026-11-24",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "修繕手配",
+    "入退去点検"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "管理会社と工事会社を結び、退去時の精算や相見積もりを扱う。一部機能は今後提供する。"
+  }
+ ]
+}
