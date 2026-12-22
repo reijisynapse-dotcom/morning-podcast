@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-23",
+ "seen": [
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "ゴーレム",
+   "url": "https://prtimes.com/main/html/rd/p/000000018.000148643.html"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "ゴーレム",
+   "url": "https://prtimes.com/main/html/rd/p/000000018.000148643.html"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "source": "ゴーレム",
+   "url": "https://prtimes.com/main/html/rd/p/000000018.000148643.html"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "ゴーレム",
+   "url": "https://prtimes.com/main/html/rd/p/000000018.000148643.html"
+  },
+  {
+   "term": "ヒューマノイド",
+   "theme": "建設DX・AX",
+   "source": "ソフトバンク、大和ハウス工業",
+   "url": "https://news.mynavi.jp/techplus/article/20261222-5584451/"
+  },
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "ソフトバンク、大和ハウス工業",
+   "url": "https://news.mynavi.jp/techplus/article/20261222-5584451/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "ソフトバンク、大和ハウス工業",
+   "url": "https://news.mynavi.jp/techplus/article/20261222-5584451/"
+  },
+  {
+   "term": "シミュレーション",
+   "theme": "建設DX・AX",
+   "source": "ソフトバンク、大和ハウス工業",
+   "url": "https://www.techno-edge.net/article/2026/12/22/6100.html"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "イチエン不動産",
+   "url": "https://prtimes.com/main/html/rd/p/000000005.000194108.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "SQUEEZE",
+   "url": "https://prtimes.com/main/html/rd/p/000000277.000015235.html"
+  },
+  {
+   "term": "価格推定",
+   "theme": "不動産・ビル管理DX",
+   "source": "SQUEEZE",
+   "url": "https://prtimes.com/main/html/rd/p/000000277.000015235.html"
+  },
+  {
+   "term": "AI警備",
+   "theme": "不動産・ビル管理DX",
+   "source": "三井不動産",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/22/news069.html"
+  },
+  {
+   "term": "原価管理",
+   "theme": "建設DX・AX",
+   "source": "アルダグラム",
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/22/news098.html"
+  },
+  {
+   "term": "施工計画書",
+   "theme": "建設DX・AX",
+   "source": "MetaMoJi",
+   "url": "https://macfan.book.mynavi.jp/business/article/119563/"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "MetaMoJi",
+   "url": "https://macfan.book.mynavi.jp/business/article/119563/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000018.000148643.html",
+   "title": "GORLEMが建設業務をまたぐAIエージェントを2027年1月に提供へ",
+   "source": "ゴーレム",
+   "published": "2026-12-22",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "積算",
+    "見積",
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "建設データ基盤にAIエージェントを加え、図面確認から数量拾い出し、見積、排出量算定までをつなぐ予告。提供開始は2027年1月4日。価格と成果は未公表。"
+  },
+  {
+   "url": "https://news.mynavi.jp/techplus/article/20261222-5584451/",
+   "title": "ソフトバンクと大和ハウス工業、ヒューマノイドで床の支柱作業の共同検証",
+   "source": "ソフトバンク、大和ハウス工業",
+   "published": "2026-12-22",
+   "theme": "建設DX・AX",
+   "terms": [
+    "ヒューマノイド",
+    "フィジカルAI",
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "仮想空間と遠隔操作の2系統でデータを集め、ヒューマノイドに内装工事の支柱作業を学習させる検証。時期や導入日は未公表。"
+  },
+  {
+   "url": "https://www.techno-edge.net/article/2026/12/22/6100.html",
+   "title": "床の支柱作業をヒューマノイドに学習、ソフトバンクと大和ハウスが共同検証",
+   "source": "テクノエッジ",
+   "published": "2026-12-22",
+   "theme": "建設DX・AX",
+   "terms": [
+    "ヒューマノイド",
+    "シミュレーション"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "同じ共同検証を報じた記事。現場の3次元データから仮想空間を作り、遠隔操作のデータと合わせてAIを育てる点を補足している。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000005.000194108.html",
+   "title": "イチエン不動産、賃貸のAI相談で指示文を全文公開",
+   "source": "イチエン不動産",
+   "published": "2026-12-22",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理",
+    "AIエージェント"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "東京23区の区別の指示文をギットハブで公開。AIは希望整理と検索、空室と費用の確認や重要事項説明は人が担当。効果の数字は未公表。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000277.000015235.html",
+   "title": "SQUEEZE、スイートブックでAIが宿泊料金の変更を実行",
+   "source": "SQUEEZE",
+   "published": "2026-12-22",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "価格推定"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "宿泊施設向けの価格調整機能を強化。自社運営施設の1週間で料金変更約2万件のうち約8割をAIが実行したとする会社集計。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/22/news069.html",
+   "title": "三井不動産、8拠点に警備ロボとAIカメラを順次導入",
+   "source": "三井不動産",
+   "published": "2026-12-22",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AI警備"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "日本橋三井タワーなど8拠点で警備ロボットとAIカメラを段階導入。対応の判断は防災センターの人が行う。費用は未公表。"
+  },
+  {
+   "url": "https://built.itmedia.co.jp/bt/articles/2612/22/news098.html",
+   "title": "アルダグラム、KANNAに見積から粗利管理までの機能",
+   "source": "アルダグラム",
+   "published": "2026-12-22",
+   "theme": "建設DX・AX",
+   "terms": [
+    "原価管理",
+    "見積"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "見積、発注、粗利を案件単位でまとめる機能を12月10日に開始。パソコンのブラウザのみで、紙やエクセルの見積のAI取り込みは今後の予定。"
+  },
+  {
+   "url": "https://macfan.book.mynavi.jp/business/article/119563/",
+   "title": "MetaMoJi、施工計画書を支える建設AI DEKKKAIの構想",
+   "source": "MetaMoJi",
+   "published": "2026-12-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工計画書",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "次期の現場管理アプリ向けに、施工計画書の作成支援などを行う構想。2027年1月に試行を始める予定で、価格と時期は未定。"
+  }
+ ]
+}
