@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-24",
+ "seen": [
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://news.build-app.jp/article/44759"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://news.build-app.jp/article/44759"
+  },
+  {
+   "term": "電子黒板",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://news.build-app.jp/article/44759"
+  },
+  {
+   "term": "写真判定",
+   "theme": "建設DX・AX",
+   "source": "Arent",
+   "url": "https://news.build-app.jp/article/44759"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "フィックス",
+   "url": "https://buildynote.com/news/news1/"
+  },
+  {
+   "term": "見積",
+   "theme": "建設DX・AX",
+   "source": "フィックス",
+   "url": "https://buildynote.com/news/news1/"
+  },
+  {
+   "term": "工程表",
+   "theme": "建設DX・AX",
+   "source": "フィックス",
+   "url": "https://buildynote.com/news/news1/"
+  },
+  {
+   "term": "施工管理",
+   "theme": "建設DX・AX",
+   "source": "クラスフォックス",
+   "url": "https://prtimes.com/main/html/rd/p/000000011.000075374.html"
+  },
+  {
+   "term": "技能継承",
+   "theme": "建設DX・AX",
+   "source": "クラスフォックス",
+   "url": "https://prtimes.com/main/html/rd/p/000000011.000075374.html"
+  },
+  {
+   "term": "許認可",
+   "theme": "建設DX・AX",
+   "source": "Pulley",
+   "url": "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+  },
+  {
+   "term": "契約書の照合",
+   "theme": "建設DX・AX",
+   "source": "Iconic",
+   "url": "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+  },
+  {
+   "term": "オフサイト建築",
+   "theme": "建設DX・AX",
+   "source": "Promise Robotics",
+   "url": "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "イタンジ",
+   "url": "https://www.ga-tech.co.jp/news/s4ataxgdqe5zq2il/"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "住宅開発庁",
+   "url": "https://www.archyde.com/hdb-to-scale-up-robotics-and-automation-to-boost-construction-productivity-at-bto-sites/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://news.build-app.jp/article/44759",
+   "title": "Arent、現場ドックの建築積算見積と土木工事写真管理のWEB版を提供開始",
+   "source": "Arent",
+   "published": "2026-12-22",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "見積",
+    "電子黒板"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "AIが入力案を示し担当者が承認する積算見積と、設計書から撮影一覧を作る土木の写真管理のWEB版を開始。スマホアプリは2027年1月、価格と効果の数字は記載なし。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000011.000075374.html",
+   "title": "クラスフォックス、建築管理基盤「結」の開発事例を公開",
+   "source": "クラスフォックス",
+   "published": "2026-12-23",
+   "theme": "建設DX・AX",
+   "terms": [
+    "施工管理",
+    "技能継承"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "元請けから職人、施主までが工程や日報、請求、入退場を共有する基盤の事例紹介。AI機能は開発予定で現行版には含まれず、価格や導入実績は記載なし。"
+  },
+  {
+   "url": "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/",
+   "title": "米国の建設スタートアップ6社が合計約1億8,800万ドルを調達",
+   "source": "Construction Dive",
+   "published": "2026-12-23",
+   "theme": "建設DX・AX",
+   "terms": [
+    "許認可",
+    "契約書の照合",
+    "オフサイト建築"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "許認可管理AIや契約書の矛盾検出AI、住宅部材の工場生産などの資金調達をまとめた記事。各社の数字は企業側の説明で、記事は検証していない。"
+  },
+  {
+   "url": "https://buildynote.com/news/news1/",
+   "title": "BUILDY NOTE、AIオプションと見積作成機能の公開予定の変更",
+   "source": "フィックス",
+   "published": "2026-11-01",
+   "theme": "建設DX・AX",
+   "terms": [
+    "AIエージェント",
+    "見積",
+    "工程表"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "協力会社の見積書や請求書をAIが読み取るオプションを11月に開始。歩掛を使った見積作成の公開は12月20日の追記で2027年1月に変更された。"
+  },
+  {
+   "url": "https://www.digitaljournal.com/pr/news/access-newswire/zutec-launches-building-ai-turning-1481584114.html",
+   "title": "Zutec、建物の文書に質問できるAIをベータ版で発表（英国）",
+   "source": "Zutec",
+   "published": "2026-02-18",
+   "theme": "不動産・ビル管理DX",
+   "terms": [],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "建物の維持管理に関する文書をAIで検索し、出典つきで回答する機能のベータ版。発表は2月で、今回の期間より前。"
+  },
+  {
+   "url": "https://www.ga-tech.co.jp/news/s4ataxgdqe5zq2il/",
+   "title": "イタンジ、賃貸管理の修繕でAIオーナー説明サジェストを発表",
+   "source": "GA technologies",
+   "published": "2026-07-28",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "修繕の見積を過去の案件と照合し、オーナーへの説明材料を示す機能。発表は7月で、今回の期間より前。"
+  },
+  {
+   "url": "https://www.archyde.com/hdb-to-scale-up-robotics-and-automation-to-boost-construction-productivity-at-bto-sites/",
+   "title": "シンガポール住宅開発庁、集合住宅の建設現場でロボットと自動化を拡大へ",
+   "source": "住宅開発庁",
+   "published": "2026-09-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット"
+   ],
+   "region": "アジア",
+   "used": "未使用",
+   "summary": "2027年から床均しロボットやスマートホイストを集合住宅の現場で広げる方針。報じられたのは9月で、今回の期間より前。"
+  }
+ ]
+}
