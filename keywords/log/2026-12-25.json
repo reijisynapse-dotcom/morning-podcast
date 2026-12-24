@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-25",
+ "seen": [
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "マツリカ",
+   "url": "https://prtimes.com/main/html/rd/p/000000247.000015189.html"
+  },
+  {
+   "term": "エージェントの権限管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "マツリカ",
+   "url": "https://prtimes.com/main/html/rd/p/000000247.000015189.html"
+  },
+  {
+   "term": "エージェント費用管理",
+   "theme": "AIエージェントの業務活用",
+   "source": "マツリカ",
+   "url": "https://prtimes.com/main/html/rd/p/000000247.000015189.html"
+  },
+  {
+   "term": "データ基盤",
+   "theme": "データ基盤・オントロジー",
+   "source": "社会基盤情報流通推進協議会",
+   "url": "https://prtimes.com/main/html/rd/p/000000034.000069280.html"
+  },
+  {
+   "term": "不動産オープンデータ",
+   "theme": "不動産・ビル管理DX",
+   "source": "社会基盤情報流通推進協議会",
+   "url": "https://prtimes.com/main/html/rd/p/000000034.000069280.html"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "帝国不動産",
+   "url": "https://www.zaikei.co.jp/releases/3783105/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "帝国不動産",
+   "url": "https://www.zaikei.co.jp/releases/3783105/"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "エプチュラ",
+   "url": "https://proptechconnect.com/eptura-adds-ai-maintenance-and-analytics-tools-to-archibus-platform/"
+  },
+  {
+   "term": "PM/BM",
+   "theme": "不動産・ビル管理DX",
+   "source": "エプチュラ",
+   "url": "https://proptechconnect.com/eptura-adds-ai-maintenance-and-analytics-tools-to-archibus-platform/"
+  },
+  {
+   "term": "AIエージェント",
+   "theme": "AIエージェントの業務活用",
+   "source": "DoorLoop",
+   "url": "https://www.doorloop.com/blog/doorloop-launches-mcp-connector-ask-your-ai-assistant-doorloop-gets-it-done"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "DoorLoop",
+   "url": "https://www.doorloop.com/blog/doorloop-launches-mcp-connector-ask-your-ai-assistant-doorloop-gets-it-done"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "ビーイング",
+   "url": "https://bi-media.jp/6483/"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000247.000015189.html",
+   "title": "マツリカ、AIエージェント基盤にモデル制限と利用状況分析の管理機能",
+   "source": "マツリカ",
+   "published": "2026-12-23",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "エージェントの権限管理",
+    "エージェント費用管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "AIエージェント基盤で、使えるAIモデルの提供元の制限、メンバー別の利用分析、アプリ操作の権限設定に対応。個人情報のマスキングは今後の予定。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000034.000069280.html",
+   "title": "G空間情報センター、データ検索のAIアシスタントを刷新",
+   "source": "社会基盤情報流通推進協議会",
+   "published": "2026-12-23",
+   "theme": "データ基盤・オントロジー",
+   "terms": [
+    "データ基盤",
+    "不動産オープンデータ"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "ログインで回数上限をなくし、履歴の30日保存とクレジット確認に対応。2027年3月末まで無料で、2027年度から有料化を予定。MCPサービスは準備中。"
+  },
+  {
+   "url": "https://www.zaikei.co.jp/releases/3783105/",
+   "title": "帝国不動産、入居審査などでの生成AI活用と社内利用率を公表",
+   "source": "帝国不動産",
+   "published": "2026-12-24",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "AIエージェント",
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "11月の講演内容として、約25のAIエージェントが稼働し、入居審査の1件あたり作業時間が60分から18分になったと説明。数字は社内集計。"
+  },
+  {
+   "url": "https://proptechconnect.com/eptura-adds-ai-maintenance-and-analytics-tools-to-archibus-platform/",
+   "title": "エプチュラ、施設管理ソフトのアーキバスにAI保守と分析機能を追加（英語）",
+   "source": "プロップテック・コネクト",
+   "published": "2026-12-23",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "PM/BM"
+   ],
+   "region": "米国",
+   "used": "主な話題",
+   "summary": "マニュアルから保守手順の案を作る機能と、データへの自然言語での質問機能を追加。交換時期の予測はプレビュー。提供時期と効果の数字は記事にない。"
+  },
+  {
+   "url": "https://www.doorloop.com/blog/doorloop-launches-mcp-connector-ask-your-ai-assistant-doorloop-gets-it-done",
+   "title": "ドアループ、AIアシスタントから賃貸管理ソフトを操作できる接続機能（英語）",
+   "source": "DoorLoop",
+   "published": "2026-12-08",
+   "theme": "AIエージェントの業務活用",
+   "terms": [
+    "AIエージェント",
+    "賃貸管理"
+   ],
+   "region": "米国",
+   "used": "未使用",
+   "summary": "MCPという仕組みで、AIアシスタントから作業依頼の作成やレポート取得ができる。変更は利用者の承認後に反映。一部機能はベータ版。発表から日が経っているため未使用。"
+  },
+  {
+   "url": "https://bi-media.jp/6483/",
+   "title": "ビーイング、AI搭載の土木積算システム「ガイア・アクセル」を2027年2月に発売予定",
+   "source": "ビーイング",
+   "published": "2026-12-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "公共工事の設計書をAIが読み、条件の選択から内訳書の作成までを自動化するシステム。発売は2027年2月の予定で、画面は開発中のイメージ。発表から日が経っているため未使用。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
+   "title": "国土交通省、令和8年度インフラDX大賞の受賞者35団体を発表",
+   "source": "国土交通省",
+   "published": "2026-12-17",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "大臣賞4件、優秀賞30件、スタートアップ奨励賞1件を選定。表彰式は1月15日の予定。発表から日が経っているため未使用。"
+  }
+ ]
+}
