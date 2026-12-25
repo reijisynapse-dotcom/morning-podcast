@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-26",
+ "seen": [
+  {
+   "term": "フィジカルAI",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001374.html"
+  },
+  {
+   "term": "建設ロボット",
+   "theme": "建設DX・AX",
+   "source": "大和インフラロボティクス",
+   "url": "https://prtimes.com/main/html/rd/p/000000007.000160541.html"
+  },
+  {
+   "term": "写真判定",
+   "theme": "建設DX・AX",
+   "source": "大和インフラロボティクス",
+   "url": "https://prtimes.com/main/html/rd/p/000000007.000160541.html"
+  },
+  {
+   "term": "修繕手配",
+   "theme": "不動産・ビル管理DX",
+   "source": "いい生活",
+   "url": "https://voix.jp/biz/?p=182681"
+  },
+  {
+   "term": "入退去点検",
+   "theme": "不動産・ビル管理DX",
+   "source": "いい生活",
+   "url": "https://voix.jp/biz/?p=182681"
+  },
+  {
+   "term": "積算",
+   "theme": "建設DX・AX",
+   "source": "ビーイング",
+   "url": "https://bi-media.jp/6483/"
+  },
+  {
+   "term": "図面解析",
+   "theme": "建設DX・AX",
+   "source": "ビーイング",
+   "url": "https://bi-media.jp/6483/"
+  },
+  {
+   "term": "橋梁点検",
+   "theme": "建設DX・AX",
+   "source": "大和インフラロボティクス",
+   "url": "https://prtimes.com/main/html/rd/p/000000007.000160541.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001374.html",
+   "title": "国土交通省、フィジカルAIコンソーシアムの設立総会を案内",
+   "source": "国土交通省",
+   "published": "2026-11-27",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "建設ロボット"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "土木分野でフィジカルAIの社会実装を進める産学官の枠組みの設立総会を12月1日に開くと案内。11月25日現在の登録は213者。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001367.html",
+   "title": "国土交通省、フィジカルAIコンソーシアムの会員を募集",
+   "source": "国土交通省",
+   "published": "2026-10-09",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "全体会議、企画運営委員会、プロジェクトチームの3層で運営。会員は一般会員とプロジェクト会員の2種類で、初回公募は11月6日まで。"
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000007.000160541.html",
+   "title": "大和インフラロボティクス、フィジカルAIコンソーシアムの人力作業支援チームに参画",
+   "source": "大和インフラロボティクス",
+   "published": "2026-12-25",
+   "theme": "建設DX・AX",
+   "terms": [
+    "フィジカルAI",
+    "建設ロボット",
+    "写真判定"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "構造物点検などの人力作業を支援するプロジェクトチームにプロジェクト会員として参画。橋梁点検ロボットと診断AIの取り組みを紹介。国の推奨ではない旨も明記。"
+  },
+  {
+   "url": "https://voix.jp/biz/?p=182681",
+   "title": "いい生活、賃貸の退去立会と修繕を一元管理するサービスを提供開始",
+   "source": "いい生活",
+   "published": "2026-11-24",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "修繕手配",
+    "入退去点検"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "賃貸管理会社と協力会社をつなぎ、退去立会から修繕の発注までを一つの仕組みで進める。見積書のAI読み取りは2026年度中の予定。"
+  },
+  {
+   "url": "https://newswitch.jp/p/50969",
+   "title": "清水建設、現場巡回を支援する4足歩行ロボットを年内に導入",
+   "source": "日刊工業新聞社",
+   "published": "2026-12-02",
+   "theme": "建設DX・AX",
+   "terms": [
+    "建設ロボット",
+    "フィジカルAI"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "図面や安全資料を学習した4足歩行ロボットで現場巡回を支援。3Dスキャンデータで自己位置を認識し、1回の充電で最大4時間動く。"
+  },
+  {
+   "url": "https://bi-media.jp/6483/",
+   "title": "ビーイング、土木積算にAIを使う新製品を2027年2月に発売",
+   "source": "ビーイング",
+   "published": "2026-12-10",
+   "theme": "建設DX・AX",
+   "terms": [
+    "積算",
+    "図面解析"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "公共土木工事の設計書をAIが解析し、積算条件の選択から内訳書の作成までを自動化する新製品。画面は開発中のイメージ。"
+  },
+  {
+   "url": "https://finance.yahoo.com/news/zutec-launches-building-ai-turning-101500703.html",
+   "title": "英Zutec、建物の文書に質問できるAIをベータ版で公開（英語）",
+   "source": "Zutec",
+   "published": "2026-02-18",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理"
+   ],
+   "region": "欧州",
+   "used": "未使用",
+   "summary": "保守マニュアルや図面など建物の文書から出典付きで回答する機能。ベータ版で、効果の数値は示されていない。日付が古いため扱わなかった。"
+  }
+ ]
+}
