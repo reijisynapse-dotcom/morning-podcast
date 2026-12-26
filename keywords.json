@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "themes": [
   "建設DX・AX",
   "不動産・ビル管理DX",
@@ -18,7 +18,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-26",
    "status": "active"
   },
   {
@@ -26,7 +26,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-24",
    "status": "active"
   },
   {
@@ -34,7 +34,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "status": "active"
   },
   {
@@ -42,7 +42,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "status": "active"
   },
   {
@@ -50,7 +50,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-22",
    "status": "active"
   },
   {
@@ -58,7 +58,7 @@
    "theme": "建設DX・AX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-24",
    "status": "active"
   },
   {
@@ -66,7 +66,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-25",
    "status": "active"
   },
   {
@@ -74,7 +74,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-27",
    "status": "active"
   },
   {
@@ -82,7 +82,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-27",
    "status": "active"
   },
   {
@@ -90,7 +90,7 @@
    "theme": "AIエージェントの業務活用",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "status": "active"
   },
   {
@@ -98,7 +98,7 @@
    "theme": "データ基盤・オントロジー",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-25",
    "status": "active"
   },
   {
@@ -106,7 +106,7 @@
    "theme": "データ基盤・オントロジー",
    "kind": "base",
    "added": "2026-11-28",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-22",
    "status": "active"
   },
   {
@@ -139,7 +139,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-27",
    "status": "active",
    "initial": true
   },
@@ -157,7 +157,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-26",
    "status": "active",
    "initial": true
   },
@@ -176,7 +176,7 @@
    "kind": "added",
    "added": "2026-11-28",
    "last_seen": "2026-11-28",
-   "status": "active",
+   "status": "paused",
    "initial": true
   },
   {
@@ -192,7 +192,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-27",
    "status": "active"
   },
   {
@@ -200,7 +200,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-26",
    "status": "active"
   },
   {
@@ -216,7 +216,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-25",
    "status": "active"
   },
   {
@@ -224,7 +224,7 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-12-13",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-26",
    "status": "active"
   },
   {
@@ -240,7 +240,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-27",
    "status": "active"
   },
   {
@@ -248,7 +248,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-26",
    "status": "active"
   },
   {
@@ -256,7 +256,7 @@
    "theme": "AIエージェントの業務活用",
    "kind": "added",
    "added": "2026-12-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-25",
    "status": "active"
   },
   {
@@ -272,7 +272,7 @@
    "theme": "AIエージェントの業務活用",
    "kind": "added",
    "added": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "status": "active"
   },
   {
@@ -280,7 +280,7 @@
    "theme": "不動産・ビル管理DX",
    "kind": "added",
    "added": "2026-12-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-26",
    "status": "active"
   },
   {
@@ -296,7 +296,47 @@
    "theme": "建設DX・AX",
    "kind": "added",
    "added": "2026-12-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-24",
+   "status": "active"
+  },
+  {
+   "term": "AI警備",
+   "theme": "不動産・ビル管理DX",
+   "kind": "added",
+   "added": "2026-12-27",
+   "last_seen": "2026-12-23",
+   "status": "active"
+  },
+  {
+   "term": "ビル遠隔監視",
+   "theme": "不動産・ビル管理DX",
+   "kind": "added",
+   "added": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "status": "active"
+  },
+  {
+   "term": "点群",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-12-27",
+   "last_seen": "2026-12-21",
+   "status": "active"
+  },
+  {
+   "term": "写真判定",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-12-27",
+   "last_seen": "2026-12-26",
+   "status": "active"
+  },
+  {
+   "term": "施工計画書",
+   "theme": "建設DX・AX",
+   "kind": "added",
+   "added": "2026-12-27",
+   "last_seen": "2026-12-23",
    "status": "active"
   }
  ]
