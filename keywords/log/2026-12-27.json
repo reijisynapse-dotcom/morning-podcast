@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-27",
+ "seen": [
+  {
+   "term": "ビル遠隔監視",
+   "theme": "不動産・ビル管理DX",
+   "source": "LiLz・ジェイアール西日本総合ビルサービス",
+   "url": "https://prtimes.com/main/html/rd/p/000000087.000042105.html"
+  },
+  {
+   "term": "設備管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "LiLz・ジェイアール西日本総合ビルサービス",
+   "url": "https://prtimes.com/main/html/rd/p/000000087.000042105.html"
+  },
+  {
+   "term": "スマートビル",
+   "theme": "不動産・ビル管理DX",
+   "source": "GovTech Singapore・Singtel",
+   "url": "https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/"
+  },
+  {
+   "term": "ロボット連携",
+   "theme": "不動産・ビル管理DX",
+   "source": "GovTech Singapore・Singtel",
+   "url": "https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/"
+  },
+  {
+   "term": "賃貸管理",
+   "theme": "不動産・ビル管理DX",
+   "source": "くるみバディ",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html"
+  },
+  {
+   "term": "BIM図面審査",
+   "theme": "建設DX・AX",
+   "source": "国土交通省",
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001172.html"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000087.000042105.html",
+   "title": "ビル管理会社とLiLz、設備のAI遠隔点検システムを共同開発",
+   "source": "LiLz・ジェイアール西日本総合ビルサービス",
+   "published": "2026-12-22",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "設備管理",
+    "ビル遠隔監視"
+   ],
+   "region": "日本",
+   "used": "主な話題",
+   "summary": "AIカメラで設備の状態を遠隔確認し、図面や点検・修理履歴も一元管理するシステムを共同開発する。駅ビルから実装し、将来は状態基準保全を目指すとする。"
+  },
+  {
+   "url": "https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/",
+   "title": "シンガポールの政府技術庁とSingtel、ロボットとビルをつなぐ基盤を新本社に導入へ",
+   "source": "GovTech Singapore・Singtel",
+   "published": "2026-11-26",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "スマートビル",
+    "ロボット連携"
+   ],
+   "region": "アジア",
+   "used": "主な話題",
+   "summary": "ロボットやビル設備を共通の窓口でつなぐ基盤を、2028年末完成予定の新本社ビルに導入し、AI活用を検討する覚書を結んだ。基盤自体はAIではないと説明している。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001377.html",
+   "title": "国土交通省、令和8年度インフラDX大賞の受賞者35団体を発表",
+   "source": "国土交通省",
+   "published": "2026-12-17",
+   "theme": "建設DX・AX",
+   "terms": [],
+   "region": "日本",
+   "used": "短信",
+   "summary": "国土交通大臣賞4、優秀賞30、スタートアップ奨励賞1の計35団体を決定した。授与式は1月15日の予定。受賞者の一覧は別紙で、内容は未確認。"
+  },
+  {
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+   "title": "不動産仲介・賃貸管理32社のAI活用事例集が無料公開",
+   "source": "くるみバディ（＠ITが紹介）",
+   "published": "2026-12-21",
+   "theme": "不動産・ビル管理DX",
+   "terms": [
+    "賃貸管理"
+   ],
+   "region": "日本",
+   "used": "短信",
+   "summary": "国内外32社の事例を42ページにまとめた資料を12月1日から無料提供。各事例に測定期間や効果の測定条件がある。入手にはフォーム入力が必要。"
+  },
+  {
+   "url": "https://www.mlit.go.jp/report/press/house05_hh_001172.html",
+   "title": "国土交通省、第26回建築BIM環境整備部会の開催を案内",
+   "source": "国土交通省",
+   "published": "2026-12-11",
+   "theme": "建設DX・AX",
+   "terms": [
+    "BIM図面審査"
+   ],
+   "region": "日本",
+   "used": "未使用",
+   "summary": "12月15日にWeb開催。議題はBIMデータ審査導入に向けた取組と、BIMデータ等の標準化に向けた取組の報告など。開催案内で、議論の結果は載っていない。"
+  }
+ ]
+}
